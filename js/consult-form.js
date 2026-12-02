@@ -128,6 +128,35 @@
       });
   });
 
+  // CTA w kartach usług: wybiera usługę i przenosi do formularza (krok 2).
+  // Bez JS link #form po prostu przewija do formularza.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-service]");
+    if (!a) return;
+    e.preventDefault();
+    var service = a.getAttribute("data-service");
+    if (!form.classList.contains("is-sent")) {
+      var r = form.querySelector('input[name="service"]');
+      var all = form.querySelectorAll('input[name="service"]');
+      for (var i = 0; i < all.length; i++) {
+        if (all[i].value === service) r = all[i];
+      }
+      if (r && r.value === service) {
+        r.checked = true;
+        begin();
+        show(2, false);
+      }
+    }
+    track("service_cta_click", { service: service });
+    var target = document.getElementById("form") || form;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    setTimeout(function () {
+      var active = form.classList.contains("is-sent") ? doneBox : steps[current - 1];
+      active.focus({ preventScroll: true });
+    }, reduce ? 0 : 600);
+  });
+
   function finish() {
     form.classList.add("is-sent");
     if (progress) progress.hidden = true;

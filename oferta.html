@@ -610,6 +610,38 @@
         text-decoration: underline;
       }
 
+      .serviceCta {
+        align-self: stretch;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 20px;
+        padding: 10px 16px;
+        white-space: nowrap;
+        border: 1px solid var(--accent);
+        border-radius: 40px;
+        color: var(--accent);
+        font-size: 13.5px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+      }
+
+      .serviceCta:hover {
+        background: color-mix(in srgb, var(--accent) 12%, transparent);
+        transform: translateY(-1px);
+      }
+
+      .serviceCta:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        outline-offset: 3px;
+      }
+
+      #form {
+        scroll-margin-top: 90px;
+      }
+
       /* =========================
    PROCESS SECTION
 ========================= */
@@ -1410,6 +1442,12 @@
         color: var(--text-heading);
       }
 
+      /* Podpisy pól: więcej oddechu między podpisem a ramką inputa */
+      .form-step > label[for] {
+        display: block;
+        margin-bottom: 10px;
+      }
+
       /* Z JS pokazujemy jeden krok naraz; bez JS wszystkie są widoczne i
          formularz wysyła się zwykłym POST-em. */
       .is-stepped .form-step {
@@ -1472,7 +1510,7 @@
       .step-count {
         margin: 8px 0 0;
         font-size: 0.8rem;
-        color: var(--text-muted);
+        color: var(--text-secondary);
       }
 
       /* Kafelki wyboru (radio) */
@@ -1977,6 +2015,10 @@
               >Aplikacja Mobilna Monexo ➚</a
             >
           </div>
+          <a class="serviceCta" href="#form" data-service="Strona internetowa">
+            <span data-i18n="form_button">Umów darmową konsultację</span>
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
 
         <div class="serviceCard">
@@ -2010,6 +2052,10 @@
               >Customer Journey Betfan ➚</a
             >
           </div>
+          <a class="serviceCta" href="#form" data-service="Audyt UX / redesign">
+            <span data-i18n="form_button">Umów darmową konsultację</span>
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
 
         <div class="serviceCard">
@@ -2043,6 +2089,10 @@
               >Strona Internetowa PlanetRoad ➚</a
             >
           </div>
+          <a class="serviceCta" href="#form" data-service="Google Ads i SEO">
+            <span data-i18n="form_button">Umów darmową konsultację</span>
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
       </section>
       <section id="proces-wspolpracy" class="processSection">
