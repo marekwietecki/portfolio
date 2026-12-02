@@ -10,6 +10,7 @@ const translations = {
     nav_offer: "Oferta",
     nav_about: "O mnie",
     nav_projects: "Projekty",
+    nav_cta: "Umów konsultację",
 
     // cookies
     cookies_text:
@@ -2389,6 +2390,7 @@ const translations = {
     nav_offer: "Offer",
     nav_about: "About me",
     nav_projects: "Projects",
+    nav_cta: "Book a consultation",
 
     cookies_text:
       "🍪 I use cookies to analyze traffic and to continuously improve the website.",

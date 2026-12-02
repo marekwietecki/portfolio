@@ -49,4 +49,13 @@
     });
   
     updatePadding();
+  
+    // Zdarzenie GA4 po kliknięciu CTA w nagłówku (respektuje zgodę cookies)
+    document.querySelectorAll(".headerCta").forEach((cta) => {
+      cta.addEventListener("click", () => {
+        if (typeof gtag === "function") {
+          gtag("event", "header_cta_click", { page: location.pathname });
+        }
+      });
+    });
   })();
