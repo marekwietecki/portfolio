@@ -22,7 +22,7 @@
     { cover: P + "dobra-strategia-zla-strategia.webp", title: "Dobra strategia, zła strategia", short: "Dobra strategia zła strategia", author: "Richard P. Rumelt", size: "medium", spine: "#17130f" },
     { cover: P + "tak-60-sekretow-perswazji.webp", title: "TAK! 60 sekretów nauki perswazji", short: "TAK! 60 sekretów nauki perswazji", author: "Cialdini, Goldstein, Martin", size: "thick", spine: "#1e1e20" },
     { cover: P + "potega-podswiadomosci.webp", title: "Potęga podświadomości", author: "Joseph Murphy", size: "medium" },
-    { cover: P + "mapa-agile-scrum.webp", title: "Mapa Agile & Scrum. Jak się odnaleźć jako Scrum Master", short: "Mapa Agile & Scrum", author: "Mateusz Żeromski i in.", size: "thick", spine: "#2f6f73" },
+    { cover: P + "mapa-agile-scrum.webp", title: "Mapa Agile & Scrum. Jak się odnaleźć jako Scrum Master", short: "Mapa Agile & Scrum", author: "Mateusz Żeromski i in.", size: "thin", spine: "#f7f6f3" },
     { cover: P + "ux-dla-biznesu.webp", title: "UX dla biznesu", author: "Joel Marsh", size: "thin" },
     { cover: P + "typographic-design.webp", title: "Typographic Design: Form and Communication", short: "Typographic Design", author: "Rob Carter i in.", size: "thick" },
     { cover: P + "cognitive-science.webp", title: "Cognitive Science", author: "José Luis Bermúdez", size: "thick", lying: true },
@@ -74,6 +74,14 @@
     return cache[url];
   }
 
+  // Czarny lub biały tekst na grzbiecie zależnie od jasności koloru (#rrggbb)
+  function inkFor(hex) {
+    var m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex);
+    if (!m) return "#fff";
+    var lum = (0.299 * parseInt(m[1], 16) + 0.587 * parseInt(m[2], 16) + 0.114 * parseInt(m[3], 16)) / 255;
+    return lum > 0.6 ? "#1c1d21" : "#fff";
+  }
+
   function face(cls) {
     var el = document.createElement("div");
     el.className = "face " + cls;
@@ -120,7 +128,7 @@
     loadCover(data.cover).then(function (info) {
       el.style.setProperty("--ar", info.ar);
       el.style.setProperty("--spine", data.spine || info.spine || "#2b2d33");
-      el.style.setProperty("--spine-ink", info.ink);
+      el.style.setProperty("--spine-ink", data.spine ? inkFor(data.spine) : info.ink);
     });
 
     function show() {
