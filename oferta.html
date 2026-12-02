@@ -652,6 +652,13 @@
         /* padding: clamp(80px, 10vw, 140px) 0; */
       }
 
+      /* Duże ekrany: węższa kolumna (Jak pracuję + Project Hub), łatwiej się czyta */
+      @media (min-width: 1000px) {
+        .processSection {
+          padding-inline: max(9vw, calc((100% - 1200px) / 2));
+        }
+      }
+
       .processHeader {
         max-width: 820px;
         margin-bottom: clamp(40px, 6vw, 72px);
@@ -1191,18 +1198,18 @@
       }
 
       .formWrapper {
-        padding: 12vw 6vw;
+        padding: clamp(24px, 5vh, 56px) 6vw clamp(48px, 10vh, 120px);
         display: flex;
         justify-content: center;
         align-items: center;
       }
 
       form {
-        max-width: 480px;
+        max-width: 540px;
         width: 100%;
         margin: auto;
         background: var(--bg-card);
-        padding: 56px;
+        padding: 44px 48px;
         border-radius: 32px;
         border: 1px solid var(--border-subtle);
         box-shadow: var(--shadow-header);
@@ -1214,7 +1221,7 @@
 
       .formHeading {
         margin-top: 0;
-        margin-bottom: 36px;
+        margin-bottom: 24px;
         font-size: 28px;
         align-self: flex-start;
         color: var(--text-heading);
@@ -2018,7 +2025,7 @@
               >Aplikacja Mobilna Monexo ➚</a
             >
           </div>
-          <a class="serviceCta" href="#form" data-service="Strona internetowa">
+          <a class="serviceCta" href="#form" data-service="Tworzenie / redesign strony">
             <span data-i18n="form_button">Umów darmową konsultację</span>
             <span aria-hidden="true">→</span>
           </a>
@@ -2055,7 +2062,7 @@
               >Customer Journey Betfan ➚</a
             >
           </div>
-          <a class="serviceCta" href="#form" data-service="Audyt UX / redesign">
+          <a class="serviceCta" href="#form" data-service="Audyt UX / badania">
             <span data-i18n="form_button">Umów darmową konsultację</span>
             <span aria-hidden="true">→</span>
           </a>
@@ -2323,7 +2330,7 @@
       </section>
 
       <!-- FORM -->
-      <section id="form" style="margin-bottom: 6shv; padding-top: 4svh">
+      <section id="form">
         <div class="formWrapper">
           <form
             id="consultForm"
@@ -2378,10 +2385,10 @@
               <legend data-i18n="form_step1_title">Czego potrzebujesz?</legend>
               <div class="choice-grid">
                 <label class="choice">
-                  <input type="radio" name="service" value="Strona internetowa" required />
+                  <input type="radio" name="service" value="Tworzenie / redesign strony" required />
                   <span class="choice-text"
                     ><span class="choice-emoji" aria-hidden="true">🌐</span
-                    ><span data-i18n="form_service_web">Strona internetowa</span></span
+                    ><span data-i18n="form_service_web">Tworzenie / redesign strony</span></span
                   >
                 </label>
                 <label class="choice">
@@ -2392,10 +2399,10 @@
                   >
                 </label>
                 <label class="choice">
-                  <input type="radio" name="service" value="Audyt UX / redesign" />
+                  <input type="radio" name="service" value="Audyt UX / badania" />
                   <span class="choice-text"
                     ><span class="choice-emoji" aria-hidden="true">🔍</span
-                    ><span data-i18n="form_service_ux">Audyt UX / redesign</span></span
+                    ><span data-i18n="form_service_ux">Audyt UX / badania</span></span
                   >
                 </label>
                 <label class="choice">
