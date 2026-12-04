@@ -121,9 +121,11 @@ const translations = {
 
     cv_about_h2: "O mnie",
     cv_about_p1:
-      "Jestem <strong>UX & Product Designerem</strong> oraz inżynierem informatyki z ukończonymi specjalizacjami User Experience i zarządzanie projektami oraz Projektowanie Aplikacji Mobilnych. Wiedzę dotyczącą <strong>projektowania produktów cyfrowych</strong> łączę ze znajomością podstaw <strong>programowania</strong> oraz <strong>marketingu internetowego</strong>, co pozwala mi całościowo rozumieć produkty cyfrowe.",
+      "Jestem <strong>UX & Product Designerem</strong> oraz inżynierem informatyki z ukończonymi specjalizacjami User Experience i zarządzanie projektami oraz Projektowanie Aplikacji Mobilnych, obecnie na studiach magisterskich w PJATK ze specjalizacją Interaktywne Media.",
+    cv_about_p1b:
+      "Wiedzę dotyczącą <strong>projektowania produktów cyfrowych</strong> łączę ze zrozumieniem <strong>AI</strong> oraz znajomością podstaw <strong>programowania</strong> i <strong>marketingu internetowego</strong>, co pozwala mi całościowo rozumieć produkty cyfrowe i proces ich wytwarzania.",
     cv_about_p2:
-      "Od małego pracuję w <strong>zespołach</strong> - od projektów inżynierskich przez sporty zespołowe po różnorodne inicjatywy grupowe. Nauczyło mnie to dbania o relacje i zaufanie w zespołach, klarownej komunikacji oraz odpowiedzialności za wspólny wynik.",
+      "Od małego działam w <strong>zespołach</strong> - od projektów inżynierskich przez sporty zespołowe po różnorodne inicjatywy grupowe. Nauczyło mnie to dbania o relacje i zaufanie w zespołach, klarownej komunikacji oraz odpowiedzialności za wspólny wynik.",
 
     cv_details_h2: "Kontakt",
     cv_details_portfolio_label: "PORTFOLIO",
@@ -152,7 +154,6 @@ const translations = {
     cv_skill_git: "Git",
     cv_skill_mobile_design: "Mobile Design (iOS i Android)",
     cv_skill_motion_design: "Motion Design",
-    cv_skill_axure: "Axure",
     cv_skill_rwd: "Responsive Design (Mobile First)",
     cv_skill_web_performance: "Web Performance (Lighthouse)",
     cv_skill_accessibility_wcag: "Accessibility (WCAG)",
@@ -183,7 +184,7 @@ const translations = {
     cv_exp1_date: "Czerwiec 2025 - Obecnie",
     cv_exp1_location: "Warszawa",
 
-    cv_exp2_title: "UX & Web Designer, PlanetRoad",
+    cv_exp2_title: "UX & Web Designer (niepełny etat), PlanetRoad",
     cv_exp2_item1:
       "Analiza konkurencji, określanie grup docelowych, analiza potrzeb biznesowych i celów klienta.",
     cv_exp2_item2:
@@ -196,11 +197,13 @@ const translations = {
       "Iteracyjne usprawnianie projektu na podstawie testów użyteczności i wymagań klienta.",
     cv_exp2_item6:
       "Tworzenie identyfikacji wizualnej marki, projektowanie grafik na potrzeby firmy, założenie i konfiguracja firmowych kanałów Social Media.",
+    cv_exp2_item7:
+      "Obecnie: utrzymanie i dalszy rozwój strony oraz bieżące wsparcie graficzne firmy.",
     cv_exp2_date: "Maj 2024 - Obecnie",
     cv_exp2_location: "Warszawa",
 
     cv_exp3_title:
-      "Prowadzenie indywidualnych zajęć edukacyjnych (Matematyka i j. Angielski)",
+      "Prowadzenie indywidualnych zajęć edukacyjnych (Matematyka, j. Angielski i Informatyka)",
     cv_exp3_item1:
       "Rozwijanie umiejętności przystępnego tłumaczenia skomplikowanych i abstrakcyjnych zagadnień.",
     cv_exp3_item2:
@@ -2499,9 +2502,11 @@ const translations = {
 
     cv_about_h2: "About Me",
     cv_about_p1:
-      "I'm a <strong>UX & Product Designer</strong> and computer science engineer with completed specializations in User Experience & Project Management and Mobile App Design. I combine knowledge of <strong>digital product design</strong> with a grounding in <strong>programming</strong> and <strong>online marketing</strong>, which lets me understand digital products holistically.",
+      "I'm a <strong>UX & Product Designer</strong> and computer science engineer with completed specializations in User Experience & Project Management and Mobile App Design, currently pursuing a master's degree at PJATK with a specialization in Interactive Media.",
+    cv_about_p1b:
+      "I combine knowledge of <strong>digital product design</strong> with an understanding of <strong>AI</strong> as well as a grounding in <strong>programming</strong> and <strong>online marketing</strong>, which lets me holistically understand digital products and the process of building them.",
     cv_about_p2:
-      "I have worked in <strong>teams</strong> since childhood - from engineering projects through team sports to a variety of group initiatives. It has taught me to nurture relationships and trust within teams, communicate clearly, and take responsibility for the shared outcome.",
+      "I have been active in <strong>teams</strong> since childhood - from engineering projects through team sports to a variety of group initiatives. It has taught me to nurture relationships and trust within teams, communicate clearly, and take responsibility for the shared outcome.",
 
     cv_details_h2: "Contact",
     cv_details_portfolio_label: "PORTFOLIO",
@@ -2530,7 +2535,6 @@ const translations = {
     cv_skill_git: "Git",
     cv_skill_mobile_design: "Mobile Design (iOS & Android)",
     cv_skill_motion_design: "Motion Design",
-    cv_skill_axure: "Axure",
     cv_skill_rwd: "Responsive Design (Mobile First)",
     cv_skill_web_performance: "Web Performance (Lighthouse)",
     cv_skill_accessibility_wcag: "Accessibility (WCAG)",
@@ -2561,7 +2565,7 @@ const translations = {
     cv_exp1_date: "June 2025 - Present",
     cv_exp1_location: "Warsaw",
 
-    cv_exp2_title: "UX & Web Designer, PlanetRoad",
+    cv_exp2_title: "UX & Web Designer (part-time), PlanetRoad",
     cv_exp2_item1:
       "Competitor analysis, target audience definition, and analysis of business needs and client goals.",
     cv_exp2_item2:
@@ -2574,10 +2578,12 @@ const translations = {
       "Iteratively improving the design based on usability testing and client requirements.",
     cv_exp2_item6:
       "Building the brand's visual identity, designing graphics for the company, and setting up and configuring the company's social media channels.",
+    cv_exp2_item7:
+      "Currently: maintaining and further developing the website and providing ongoing design support.",
     cv_exp2_date: "May 2024 - Present",
     cv_exp2_location: "Warsaw",
 
-    cv_exp3_title: "Private Tutoring (Mathematics and English)",
+    cv_exp3_title: "Private Tutoring (Mathematics, English and Computer Science)",
     cv_exp3_item1:
       "Developing the ability to explain complex and abstract topics in an accessible way.",
     cv_exp3_item2:
