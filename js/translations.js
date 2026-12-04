@@ -123,7 +123,7 @@ const translations = {
     cv_about_p1:
       "Jestem <strong>UX & Product Designerem</strong> oraz inżynierem informatyki z ukończonymi specjalizacjami User Experience i zarządzanie projektami oraz Projektowanie Aplikacji Mobilnych, obecnie na studiach magisterskich w PJATK ze specjalizacją Interaktywne Media.",
     cv_about_p1b:
-      "Wiedzę dotyczącą <strong>projektowania produktów cyfrowych</strong> łączę ze zrozumieniem <strong>AI</strong> - od zasad działania modeli generatywnych po ich praktyczne zastosowanie w procesie projektowym - oraz ze znajomością podstaw <strong>programowania</strong> i <strong>marketingu internetowego</strong>, co pozwala mi całościowo rozumieć produkty cyfrowe i proces ich wytwarzania.",
+      "Wiedzę dotyczącą <strong>projektowania produktów cyfrowych</strong> łączę z wiedzą o <strong>AI</strong> - od zasad działania modeli generatywnych po ich praktyczne zastosowanie w procesie projektowym - oraz ze znajomością podstaw <strong>programowania</strong> i <strong>marketingu internetowego</strong>, co pozwala mi całościowo rozumieć produkty cyfrowe i proces ich wytwarzania.",
     cv_about_p2:
       "Od małego działam w <strong>zespołach</strong> - od projektów inżynierskich przez sporty zespołowe po różnorodne inicjatywy grupowe. Nauczyło mnie to dbania o relacje i zaufanie w zespołach, klarownej komunikacji oraz odpowiedzialności za wspólny wynik.",
 
