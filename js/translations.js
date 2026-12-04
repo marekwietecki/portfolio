@@ -123,7 +123,7 @@ const translations = {
     cv_about_p1:
       "Jestem <strong>UX & Product Designerem</strong> oraz inżynierem informatyki z ukończonymi specjalizacjami User Experience i zarządzanie projektami oraz Projektowanie Aplikacji Mobilnych, obecnie na studiach magisterskich w PJATK ze specjalizacją Interaktywne Media.",
     cv_about_p1b:
-      "Wiedzę dotyczącą <strong>projektowania produktów cyfrowych</strong> łączę ze zrozumieniem <strong>AI</strong> oraz znajomością podstaw <strong>programowania</strong> i <strong>marketingu internetowego</strong>, co pozwala mi całościowo rozumieć produkty cyfrowe i proces ich wytwarzania.",
+      "Wiedzę dotyczącą <strong>projektowania produktów cyfrowych</strong> łączę ze zrozumieniem <strong>AI</strong> - od zasad działania modeli generatywnych po ich praktyczne zastosowanie w procesie projektowym - oraz ze znajomością podstaw <strong>programowania</strong> i <strong>marketingu internetowego</strong>, co pozwala mi całościowo rozumieć produkty cyfrowe i proces ich wytwarzania.",
     cv_about_p2:
       "Od małego działam w <strong>zespołach</strong> - od projektów inżynierskich przez sporty zespołowe po różnorodne inicjatywy grupowe. Nauczyło mnie to dbania o relacje i zaufanie w zespołach, klarownej komunikacji oraz odpowiedzialności za wspólny wynik.",
 
@@ -2504,7 +2504,7 @@ const translations = {
     cv_about_p1:
       "I'm a <strong>UX & Product Designer</strong> and computer science engineer with completed specializations in User Experience & Project Management and Mobile App Design, currently pursuing a master's degree at PJATK with a specialization in Interactive Media.",
     cv_about_p1b:
-      "I combine knowledge of <strong>digital product design</strong> with an understanding of <strong>AI</strong> as well as a grounding in <strong>programming</strong> and <strong>online marketing</strong>, which lets me holistically understand digital products and the process of building them.",
+      "I combine knowledge of <strong>digital product design</strong> with an understanding of <strong>AI</strong> - from how generative models work to applying them in the design process - as well as a grounding in <strong>programming</strong> and <strong>online marketing</strong>, which lets me holistically understand digital products and the process of building them.",
     cv_about_p2:
       "I have been active in <strong>teams</strong> since childhood - from engineering projects through team sports to a variety of group initiatives. It has taught me to nurture relationships and trust within teams, communicate clearly, and take responsibility for the shared outcome.",
 
