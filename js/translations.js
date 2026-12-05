@@ -354,8 +354,6 @@ const translations = {
     hero_fork_recruiter_desc:
       "Zobacz moje projekty, doświadczenie i poznaj mnie lepiej.",
     hero_fork_recruiter_cta: "Zobacz moje projekty",
-    hero_fork_skip_prefix: "Wolisz rozejrzeć się sam?",
-    hero_fork_skip_link: "Zobacz stronę bez podziału",
     audience_chip_prefix: "Widzisz wersję:",
     hero_fork_switch_short: "Zmień",
 
@@ -2731,8 +2729,6 @@ const translations = {
     hero_fork_recruiter_desc:
       "See my projects, experience, and get to know me better.",
     hero_fork_recruiter_cta: "See my projects",
-    hero_fork_skip_prefix: "Prefer to look around yourself?",
-    hero_fork_skip_link: "See the page without the split",
     audience_chip_prefix: "Showing:",
     hero_fork_switch_short: "Switch",
 

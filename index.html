@@ -477,23 +477,6 @@
         color: var(--accent);
       }
 
-      .forkSkip {
-        margin-top: 24px;
-        font-size: 0.85rem;
-        color: var(--text-muted);
-      }
-
-      .forkSkip a {
-        color: var(--text-secondary);
-        text-decoration: underline;
-        text-underline-offset: 2px;
-        cursor: pointer;
-      }
-
-      .forkSkip a:hover {
-        color: var(--accent);
-      }
-
       /* --- CHIP: "widzisz wersję X · zmień" --- */
       .audienceChip {
         display: none;
@@ -1375,21 +1358,6 @@
               >
             </button>
           </div>
-          <p class="forkSkip">
-            <span data-i18n="hero_fork_skip_prefix"
-              >Wolisz rozejrzeć się sam?</span
-            >
-            <a
-              href="#"
-              onclick="
-                setAudience('general');
-                return false;
-              "
-              ><span data-i18n="hero_fork_skip_link"
-                >Zobacz stronę bez podziału</span
-              ></a
-            >
-          </p>
         </div>
 
         <!-- Treść dopasowana do wybranej ścieżki (albo domyślna, jeśli gość pominął wybór) -->
@@ -1574,24 +1542,32 @@
           </div>
         </a>
 
-        <a href="projects/pwa-HabitBubbl.html">
+        <a href="projects/audyt-wkdzik.html">
           <div class="projectContainer">
             <img
-              src="assets/index/habitbubbl.png"
-              alt="Zdjęcie przedstawia Progresywną Aplikację HabitBubbl"
+              src="assets/projects/audyt-wkdzik/dzik.png"
+              alt="Zdjęcie przedstawia Okładkę mojego projektu Audyt wkdzik.pl"
             />
             <div class="descriptionWrapper">
-              <p class="title" data-i18n="projects_habitbubbl_title">
-                Progresywna Aplikacja HabitBubbl
+              <div>
+                <p class="title" data-i18n="projects_wkdzik_title">
+                  Audyt wkdzik.pl
+                </p>
+                <p class="subtitle" data-i18n="projects_wkdzik_subtitle">
+                  Jak małe poprawki mogą znacznie ulepszyć doświadczenie
+                  użytkownika?
+                </p>
+              </div>
+              <!--
+              <p class="subtitle">
+                Alternatywne wersje logotypu, spójna kolorystyka, typografia i
+                wdrożenie brandingu w mediach społecznościowych.
               </p>
-              <p class="subtitle" data-i18n="projects_habitbubbl_subtitle">
-                Jak stworzyłem aplikację, która pomaga, ludziom pokochać
-                produktywność?
-              </p>
+              -->
               <div class="tagWrapper">
-                <p class="tag">#Mobile Design</p>
-                <p class="tag">#Progressive web app</p>
-                <p class="tag">#Gamification</p>
+                <p class="tag">#Audit</p>
+                <p class="tag">#Optimalisation</p>
+                <p class="tag">#Google Lighthouse</p>
               </div>
             </div>
           </div>
@@ -1649,32 +1625,24 @@
           </div>
         </a>
 
-        <a href="projects/audyt-wkdzik.html">
+        <a href="projects/pwa-HabitBubbl.html">
           <div class="projectContainer">
             <img
-              src="assets/projects/audyt-wkdzik/dzik.png"
-              alt="Zdjęcie przedstawia Okładkę mojego projektu Audyt wkdzik.pl"
+              src="assets/index/habitbubbl.png"
+              alt="Zdjęcie przedstawia Progresywną Aplikację HabitBubbl"
             />
             <div class="descriptionWrapper">
-              <div>
-                <p class="title" data-i18n="projects_wkdzik_title">
-                  Audyt wkdzik.pl
-                </p>
-                <p class="subtitle" data-i18n="projects_wkdzik_subtitle">
-                  Jak małe poprawki mogą znacznie ulepszyć doświadczenie
-                  użytkownika?
-                </p>
-              </div>
-              <!--
-              <p class="subtitle">
-                Alternatywne wersje logotypu, spójna kolorystyka, typografia i
-                wdrożenie brandingu w mediach społecznościowych.
+              <p class="title" data-i18n="projects_habitbubbl_title">
+                Progresywna Aplikacja HabitBubbl
               </p>
-              -->
+              <p class="subtitle" data-i18n="projects_habitbubbl_subtitle">
+                Jak stworzyłem aplikację, która pomaga, ludziom pokochać
+                produktywność?
+              </p>
               <div class="tagWrapper">
-                <p class="tag">#Audit</p>
-                <p class="tag">#Optimalisation</p>
-                <p class="tag">#Google Lighthouse</p>
+                <p class="tag">#Mobile Design</p>
+                <p class="tag">#Progressive web app</p>
+                <p class="tag">#Gamification</p>
               </div>
             </div>
           </div>
