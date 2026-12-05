@@ -1835,6 +1835,18 @@ const translations = {
       "Dzięki temu potencjalni klienci mogą <b>lepiej zrozumieć zakres pracy firmy i zobaczyć finalny efekt inwestycji</b>.",
     project_web_planetroad_fig_title_26:
       "Sekcja przedstawiająca konkretną realizację",
+    project_web_planetroad_iter_h3_6:
+      "Jak udowodnić, że firma naprawdę buduje? — Projekt budowany na żywo",
+    project_web_planetroad_iter_p_22:
+      "Nawet najlepsze zdjęcia „przed i po” pozostają deklaracją. Chciałem dać użytkownikowi coś, co może <b>sprawdzić samodzielnie</b>, dlatego zaproponowałem nową sekcję „Zobacz nasz projekt budowany na żywo”, umieszczoną na stronie głównej między „Kim jesteśmy” a „Czym się zajmujemy”. Pokazuje ona <b>w czasie rzeczywistym</b> przebudowę ronda w Nasielsku, które zaprojektował PlanetRoad.",
+    project_web_planetroad_iter_p_23:
+      "Obok transmisji umieściłem krótką kartę faktów (lokalizacja, droga, parametry ronda, inwestor i projekt drogowy), aby odwiedzający od razu rozumiał, na co patrzy i jaka jest w tym rola firmy.",
+    project_web_planetroad_iter_p_24:
+      "Transmisja pochodzi z zewnętrznego odtwarzacza Gminy Nasielsk, który może korzystać z własnych plików cookies. Dlatego <b>ładuje się dopiero po kliknięciu „Włącz transmisję”</b>, a pod nią znajduje się wyraźna informacja o tym. Jest to spójne z podejściem do transparentności z iteracji dotyczącej RODO.",
+    project_web_planetroad_iter_p_25:
+      "Dzięki temu strona nie tylko mówi, że PlanetRoad projektuje drogi, ale <b>pokazuje, że te projekty właśnie powstają</b>.",
+    project_web_planetroad_fig_title_live:
+      "Nowa sekcja strony głównej - Projekt budowany na żywo",
     project_web_planetroad_final_h2: "Efekt Końcowy",
     project_web_planetroad_final_p_1:
       "✅ Zwiększyłem widoczność firmy w internecie i wygenerowałem zapytania od potencjalnych klientów dzięki przejrzystej prezentacji oferty i portfolio.",
@@ -1844,7 +1856,11 @@ const translations = {
       "✅ Zapewniłem spójność strony z nową identyfikacją wizualną, wzmacniając profesjonalny wizerunek marki B2B.",
     project_web_planetroad_final_p_4:
       "✅ Poprawiłem doświadczenie użytkownika i szanse na konwersję dzięki intuicyjnej nawigacji i łatwemu kontaktowi.",
+    project_web_planetroad_final_p_5:
+      "✅ Dodałem sekcję z transmisją na żywo z budowy ronda zaprojektowanego przez firmę, dzięki czemu wiarygodność jej doświadczenia można sprawdzić na własne oczy.",
     project_web_planetroad_fig_title_27: "Widok strony PlanetRoad",
+    project_web_planetroad_fig_title_scroll:
+      "Przewinięcie całej strony głównej planetroad.pl",
     project_web_planetroad_final_link_text:
       "Stronę w pełnym wymiarze można zobaczyć pod linkiem www.planetroad.pl.",
     project_web_planetroad_thumb_1: "Miniatura 1",
@@ -4187,6 +4203,18 @@ const translations = {
       "As a result, potential clients can <b>better understand the scope of work and see the final result of the investment</b>.",
     project_web_planetroad_fig_title_26:
       "Section showcasing a specific project",
+    project_web_planetroad_iter_h3_6:
+      "How do I prove the company really builds? — A project built live",
+    project_web_planetroad_iter_p_22:
+      "Even the best before-and-after photos remain a claim. I wanted to give users something they can <b>verify themselves</b>, so I proposed a new section, “See our project being built live”, placed on the home page between “Who We Are” and “What We Do”. It shows the reconstruction of a roundabout in Nasielsk, designed by PlanetRoad, <b>in real time</b>.",
+    project_web_planetroad_iter_p_23:
+      "Next to the stream I placed a short fact card (location, road, roundabout parameters, investor and road design), so visitors immediately understand what they are looking at and what the company's role is.",
+    project_web_planetroad_iter_p_24:
+      "The stream comes from an external player run by the Municipality of Nasielsk, which may use its own cookies. That is why it <b>loads only after clicking “Start the stream”</b>, with a clear notice underneath. This is consistent with the transparency approach from the GDPR iteration.",
+    project_web_planetroad_iter_p_25:
+      "As a result, the page does not just say that PlanetRoad designs roads, it <b>shows that these projects are being built right now</b>.",
+    project_web_planetroad_fig_title_live:
+      "New home page section - Project built live",
     project_web_planetroad_final_h2: "Final Outcome",
     project_web_planetroad_final_p_1:
       "✅ Increased company online visibility and generated inquiries from potential clients thanks to a transparent presentation of the offer and portfolio.",
@@ -4196,7 +4224,11 @@ const translations = {
       "✅ Ensured website consistency with the new visual identity, strengthening the professional B2B brand image.",
     project_web_planetroad_final_p_4:
       "✅ Improved user experience and conversion chances through intuitive navigation and easy contact.",
+    project_web_planetroad_final_p_5:
+      "✅ Added a section with a live stream from the construction of a roundabout designed by the company, so the credibility of its experience can be verified first-hand.",
     project_web_planetroad_fig_title_27: "PlanetRoad website view",
+    project_web_planetroad_fig_title_scroll:
+      "Scrolling through the whole planetroad.pl home page",
     project_web_planetroad_final_link_text:
       "The full version of the website can be viewed at www.planetroad.pl.",
     project_web_planetroad_thumb_1: "Thumbnail 1",
