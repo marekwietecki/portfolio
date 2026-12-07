@@ -146,6 +146,12 @@
         line-height: 1.2;
       }
 
+      @media (max-width: 380px) {
+        .ja.typewriter {
+          font-size: 8.6vw;
+        }
+      }
+
       .ja {
         color: var(--accent);
         line-height: 110%;
@@ -166,6 +172,8 @@
         margin-right: auto;
         margin-left: 0;
         width: 0;
+        /* 14ch z animacji bywa szersze niż ekran telefonu i rozpychało stronę */
+        max-width: max-content;
 
         animation:
           typing 2s steps(11) forwards,
@@ -625,6 +633,17 @@
 
       .projectContainer:hover .project-video {
         opacity: 1;
+      }
+
+      /* ekrany dotykowe: o widoczności wideo decyduje scroll, nie :hover */
+      @media (hover: none) {
+        .projectContainer:hover .project-video {
+          opacity: 0;
+        }
+
+        .projectContainer.is-playing .project-video {
+          opacity: 1;
+        }
       }
 
       .projectContainer:hover {
@@ -1464,7 +1483,6 @@
               />
               <video
                 class="project-video"
-                autoplay
                 loop
                 muted
                 playsinline
@@ -2137,36 +2155,97 @@
       </div>
     </footer>
 
-    <!-- video -->
+    <!-- video: desktop = hover, ekrany dotykowe = karta w kadrze -->
     <script>
       document.addEventListener("DOMContentLoaded", () => {
-        const containers = document.querySelectorAll(".projectContainer");
+        const cards = Array.from(
+          document.querySelectorAll(".projectContainer"),
+        ).filter((card) => card.querySelector(".project-video"));
 
-        containers.forEach((container) => {
-          const video = container.querySelector(".project-video");
-
-          if (video) {
-            // Upewniamy się, że Chrome wie, że wideo jest wyciszone
-            video.muted = true;
-
-            container.addEventListener("mouseenter", () => {
-              video.classList.add("is-active");
-
-              const playPromise = video.play();
-              if (playPromise !== undefined) {
-                playPromise.catch((error) => {
-                  console.error("Błąd odtwarzania wideo w Chrome:", error);
-                });
-              }
-            });
-
-            container.addEventListener("mouseleave", () => {
-              video.classList.remove("is-active");
-              video.pause();
-              video.currentTime = 0;
-            });
+        const play = (video) => {
+          // Upewniamy się, że Chrome wie, że wideo jest wyciszone
+          video.muted = true;
+          const playPromise = video.play();
+          if (playPromise !== undefined) {
+            // np. tryb oszczędzania energii: zostaje statyczna okładka
+            playPromise.catch(() => {});
           }
+        };
+
+        const stop = (video) => {
+          video.pause();
+          video.currentTime = 0;
+        };
+
+        if (!window.matchMedia("(hover: none)").matches) {
+          cards.forEach((card) => {
+            const video = card.querySelector(".project-video");
+            card.addEventListener("mouseenter", () => play(video));
+            card.addEventListener("mouseleave", () => stop(video));
+          });
+          return;
+        }
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          return;
+        }
+
+        /* Dotyk: gra tylko jedna karta naraz, ta najbliżej linii
+           na 40% wysokości ekranu (górna połowa) */
+        let active = null;
+
+        const setActive = (card) => {
+          if (card === active) return;
+          if (active) {
+            active.classList.remove("is-playing");
+            stop(active.querySelector(".project-video"));
+          }
+          active = card;
+          if (active) play(active.querySelector(".project-video"));
+        };
+
+        // okładkę zakrywamy dopiero, gdy wideo faktycznie ruszyło
+        cards.forEach((card) => {
+          card.querySelector(".project-video").addEventListener("playing", () => {
+            if (card === active) card.classList.add("is-playing");
+          });
         });
+
+        const pick = () => {
+          const height = window.innerHeight;
+          const line = height * 0.4;
+          let best = null;
+          let bestDistance = Infinity;
+          cards.forEach((card) => {
+            const rect = card
+              .querySelector(".mediaWrapper")
+              .getBoundingClientRect();
+            const center = rect.top + rect.height / 2;
+            if (center < height * 0.1 || center > height * 0.68) return;
+            const distance = Math.abs(center - line);
+            if (distance < bestDistance) {
+              best = card;
+              bestDistance = distance;
+            }
+          });
+          setActive(best);
+        };
+
+        let ticking = false;
+        const schedule = () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(() => {
+            ticking = false;
+            pick();
+          });
+        };
+
+        window.addEventListener("scroll", schedule, { passive: true });
+        window.addEventListener("resize", schedule);
+        // karty po rozdaniu dojeżdżają na miejsce już po ostatnim scrollu
+        document.addEventListener("transitionend", schedule);
+        schedule();
       });
     </script>
 
@@ -2257,6 +2336,11 @@
           return card.classList.contains("disabled-project") ? "0.56" : "";
         }
 
+        /* Mobile: karty w jednej kolumnie (drugi slot leży pod pierwszym) */
+        function isSingleColumn() {
+          return items.length > 1 && items[1].offsetTop > items[0].offsetTop;
+        }
+
         function setupStack() {
           /* Anuluj ewentualne trwające timery rozdawania */
           dealTimers.forEach((t) => clearTimeout(t));
@@ -2264,7 +2348,11 @@
 
           const galleryRect = gallery.getBoundingClientRect();
           const stackCX = galleryRect.left + galleryRect.width / 2;
-          const stackCY = galleryRect.top + galleryRect.height * 0.25;
+          /* W jednej kolumnie galeria ma kilka ekranów wysokości, więc talia
+             leży między pierwszą a drugą kartą, czyli tam, gdzie patrzymy */
+          const stackCY = isSingleColumn()
+            ? items[1].getBoundingClientRect().top
+            : galleryRect.top + galleryRect.height * 0.25;
 
           STACK.forEach(({ idx, z, rot }) => {
             if (!items[idx]) return; // Zabezpieczenie na przypadek mniejszej liczby kart
@@ -2307,9 +2395,13 @@
         }
 
         function isSectionVisible() {
-          const rect = section.getBoundingClientRect();
           const windowHeight =
             window.innerHeight || document.documentElement.clientHeight;
+          /* Mobile: rozdajemy, gdy w kadr wjedzie drugi slot na kartę */
+          if (isSingleColumn()) {
+            return items[1].getBoundingClientRect().top < windowHeight * 0.85;
+          }
+          const rect = section.getBoundingClientRect();
           const visiblePx =
             Math.min(rect.bottom, windowHeight) - Math.max(rect.top, 0);
           return visiblePx / rect.height >= 0.25;
@@ -2318,6 +2410,7 @@
         function attachObserver() {
           if (observer) observer.disconnect();
 
+          const mobile = isSingleColumn();
           observer = new IntersectionObserver(
             (entries) => {
               entries.forEach((entry) => {
@@ -2326,10 +2419,12 @@
                 }
               });
             },
-            { threshold: 0.4 },
+            mobile
+              ? { threshold: 0, rootMargin: "0px 0px -15% 0px" }
+              : { threshold: 0.4 },
           );
 
-          observer.observe(section);
+          observer.observe(mobile ? items[1] : section);
         }
 
         function init() {
