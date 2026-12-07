@@ -1122,6 +1122,42 @@
           animation: none;
         }
       }
+
+      /* karta kontaktu na telefonie: mniej zagnieżdżonych marginesów,
+         nagłówek mieści się w karcie, przyciski równej szerokości */
+      @media (max-width: 520px) {
+        .quick-contact-section {
+          padding: 64px 8px;
+        }
+
+        .contact-card {
+          padding: 32px 16px 28px;
+        }
+
+        .contact-header h2 {
+          font-size: clamp(1.15rem, 6vw, 1.7rem);
+          line-height: 1.25;
+          text-wrap: balance;
+        }
+
+        .contact-header p {
+          text-wrap: balance;
+        }
+
+        .contact-actions {
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+        }
+
+        .contact-actions a {
+          width: 100%;
+          max-width: 280px;
+          box-sizing: border-box;
+          justify-content: center;
+          white-space: nowrap;
+        }
+      }
       /* --- RESPONSIVE --- */
       @media (max-width: 794px) {
         .profile {
