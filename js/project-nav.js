@@ -111,5 +111,13 @@ document.addEventListener("DOMContentLoaded", () => {
         mobileToggle.setAttribute("aria-expanded", "false");
       }
     });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && floatingNav.classList.contains("open")) {
+        floatingNav.classList.remove("open");
+        mobileToggle.setAttribute("aria-expanded", "false");
+        mobileToggle.focus();
+      }
+    });
   }
 });

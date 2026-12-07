@@ -263,6 +263,28 @@ body {
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1600 900'%3E%3Ccircle cx='300' cy='450' r='3' fill='%234a8fe0' fill-opacity='0.25'/%3E%3Crect x='296' y='446' width='8' height='8' fill='none' stroke='%234a8fe0' stroke-width='1' stroke-opacity='0.2'/%3E%3Ccircle cx='900' cy='350' r='3' fill='%234a8fe0' fill-opacity='0.25'/%3E%3Crect x='896' y='346' width='8' height='8' fill='none' stroke='%234a8fe0' stroke-width='1' stroke-opacity='0.2'/%3E%3Ccircle cx='1400' cy='200' r='3' fill='%234a8fe0' fill-opacity='0.25'/%3E%3Crect x='1396' y='196' width='8' height='8' fill='none' stroke='%234a8fe0' stroke-width='1' stroke-opacity='0.2'/%3E%3C/svg%3E");
 }
 
+/* Przyciski i pola formularzy domyślnie nie dziedziczą czcionki strony */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* Paski przewijania, kontrolki wideo i zaznaczenie w kolorach motywu */
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+@media print {
+  [data-theme="dark"] {
+    color-scheme: light;
+  }
+}
+::selection {
+  background: var(--accent-fill);
+  color: #fff;
+}
+
 section {
   width: 100%;
 }
@@ -271,10 +293,16 @@ h1 {
     sans-serif;
 }
 
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
 h2 {
   align-items: center;
   font-size: clamp(1.2rem, calc(1.2vw + 0.8rem), 1.65rem);
-  line-height: 1;
+  line-height: 1.15;
   color: var(--text-heading);
   margin: 0px 0px;
   font-family: "Unbounded", "Outfit", "Segoe UI", Tahoma, Geneva, Verdana,

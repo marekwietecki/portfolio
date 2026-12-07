@@ -176,10 +176,11 @@ const translations = {
     // creative playground
     about_playground_text:
       "Poza UX tworzę też branding, grafiki i motion design. Zobacz moje prace kreatywne i eksperymenty.",
-    about_playground_btn: "Creative Playground →",
+    about_playground_btn: "Kreatywne Podwórko →",
     playground_breadcrumbs_main: "Strona Główna",
-    playground_breadcrumbs_current: "Creative Playground",
-    playground_h1: "Creative Playground",
+    playground_breadcrumbs_current: "Kreatywne Podwórko",
+    playground_h1: "Kreatywne Podwórko",
+    meta_creative: "Kreatywne Podwórko | Marek Wietecki",
     playground_intro:
       "Miejsce na branding, grafikę i motion design. Część prac powstała dla klientów, część to eksperymenty i nauka. Moim głównym obszarem jest UX i produkt, ale tutaj pozwalam sobie na więcej wizualnej swobody.",
     playground_tag_learning: "#Nauka",
@@ -261,7 +262,7 @@ const translations = {
     playground_slideshow_toggle: "Wstrzymaj pokaz slajdów",
     projects_playground_text:
       "Lubię też branding, grafikę i motion design. Zobacz moje prace kreatywne i eksperymenty.",
-    projects_playground_btn: "Creative Playground →",
+    projects_playground_btn: "Kreatywne Podwórko →",
     playground_back_btn: "Powrót do strony głównej",
     footer_link_contact: "Kontakt",
     footer_link_cv: "CV",
@@ -2800,6 +2801,7 @@ const translations = {
     playground_breadcrumbs_main: "Main Page",
     playground_breadcrumbs_current: "Creative Playground",
     playground_h1: "Creative Playground",
+    meta_creative: "Creative Playground | Marek Wietecki",
     playground_intro:
       "A space for branding, graphics and motion design. Some of these pieces were made for clients, others are experiments and learning. My main focus is UX and product, but here I allow myself more visual freedom.",
     playground_tag_learning: "#Learning",

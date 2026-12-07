@@ -44,6 +44,35 @@
       requestAnimationFrame(updatePadding);
     };
   
+    // Escape zamyka menu na telefonie i oddaje fokus przyciskowi
+    document.addEventListener("keydown", function (e) {
+      const toggle = document.getElementById("menuToggle");
+      if (e.key !== "Escape" || !toggle || !headerLinks?.classList.contains("show")) return;
+      toggle.click();
+      toggle.focus();
+    });
+
+    // Przy nawigacji Tabem element z fokusem nie zostaje pod przyklejonym nagłówkiem
+    let tabbing = false;
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Tab") tabbing = true;
+    });
+    document.addEventListener("pointerdown", () => (tabbing = false));
+    document.addEventListener("focusin", (e) => {
+      const el = e.target;
+      if (!tabbing || !el.closest("main") || el.tagName === "MAIN") return;
+      const reveal = () => {
+        const rect = el.getBoundingClientRect();
+        const limit = header.getBoundingClientRect().bottom + 12;
+        if (document.activeElement === el && rect.top < limit) {
+          window.scrollBy({ top: rect.top - limit, behavior: "instant" });
+        }
+      };
+      // drugi raz po zakończeniu płynnego przewijania przeglądarki
+      setTimeout(reveal, 60);
+      setTimeout(reveal, 600);
+    });
+
     // "Przejdź do treści": widoczny dopiero po naciśnięciu Tab
     const main = document.querySelector("main");
     if (main) {
