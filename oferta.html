@@ -108,11 +108,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <link
-      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
     <link rel="stylesheet" href="/css/style.css" />
     <style>
       /* ==========================================================================
@@ -139,7 +134,7 @@
       }
 
       .currentCard {
-        opacity: 0.64;
+        color: var(--text-muted);
       }
 
       .breadcrumbsWrapper {
@@ -213,7 +208,7 @@
       .badge {
         display: inline-block;
         background-color: rgba(30, 110, 214, 0.12);
-        color: var(--accent);
+        color: var(--accent-text);
         font-size: 13px;
         font-weight: 700;
         padding: 6px 16px;
@@ -1129,7 +1124,7 @@
       }
 
       .btnPrimary {
-        background-color: var(--accent);
+        background-color: var(--accent-fill);
         color: #ffffff !important;
         padding: 14px 28px;
         border-radius: 48px;
@@ -1340,7 +1335,7 @@
 
       input::placeholder,
       textarea::placeholder {
-        color: var(--text-subtle);
+        color: var(--text-muted);
         opacity: 1;
       }
 
@@ -1355,9 +1350,9 @@
         padding: 12px 24px;
         margin-top: 16px;
 
-        background-color: var(--accent);
+        background-color: var(--accent-fill);
         color: #fff;
-        border: 1px solid var(--accent);
+        border: 1px solid var(--accent-fill);
         border-radius: 40px;
         box-shadow: 0 4px 12px rgba(30, 110, 214, 0.25);
 
@@ -1778,7 +1773,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

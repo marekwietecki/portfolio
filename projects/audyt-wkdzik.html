@@ -103,11 +103,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <link
-      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/projects.css" />
     <style>
@@ -378,7 +373,7 @@
       }
 
       .spaceDemoTile .tilePrice {
-        color: #60a5fa;
+        color: var(--accent-text);
         font-size: 13px;
         margin-top: 4px;
       }
@@ -444,7 +439,7 @@
 
       /* After: CTA is unmistakable, address is quiet */
       .clarityDemo[data-state="after"] .clarityCta {
-        background: var(--accent, #1e6ed6);
+        background: var(--accent-fill, #1e6ed6);
         color: #fff;
         font-weight: 700;
         padding: 14px;
@@ -482,7 +477,7 @@
       }
 
       .clarityToggleBtn.active {
-        background: var(--accent, #1e6ed6);
+        background: var(--accent-fill, #1e6ed6);
         color: #fff;
       }
 
@@ -589,7 +584,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>
@@ -1000,6 +995,8 @@
                 <input
                   type="range"
                   id="spaceSlider"
+                  aria-label="Odstęp wewnątrz kafelka produktu"
+                  data-i18n="[aria-label]projects_wkdzik_space_slider_aria"
                   min="0"
                   max="24"
                   value="0"
@@ -1468,6 +1465,10 @@
         const feel = wkT(feelKey, feelFallback);
         const unit = wkT("projects_wkdzik_space_unit_label", "odstępu —");
         label.textContent = value + "px " + unit + " " + feel;
+        // czytnik ekranu odczyta to samo zamiast gołej liczby
+        document
+          .getElementById("spaceSlider")
+          .setAttribute("aria-valuetext", label.textContent);
       }
 
       // ---------- Clarity (CTA vs address) demo ----------

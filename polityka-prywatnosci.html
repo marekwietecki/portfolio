@@ -104,11 +104,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <link
-      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
     <link rel="stylesheet" href="/css/style.css" />
     <style>
       /* ==========================================================================
@@ -135,7 +130,7 @@
       }
 
       .currentCard {
-        opacity: 0.64;
+        color: var(--text-muted);
       }
 
       .breadcrumbsWrapper {
@@ -223,7 +218,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

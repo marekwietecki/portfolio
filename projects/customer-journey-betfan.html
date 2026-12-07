@@ -103,11 +103,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <link
-      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/projects.css" />
     <style>
@@ -154,7 +149,7 @@
       .cjmStepNumber {
         font-size: 12px;
         font-weight: 700;
-        color: var(--accent, #1e6ed6);
+        color: var(--accent-text, #1a5fba);
         text-transform: uppercase;
       }
 
@@ -194,8 +189,8 @@
       }
 
       .cjmNavBtn:hover {
-        background: var(--accent, #1e6ed6);
-        border-color: var(--accent, #1e6ed6);
+        background: var(--accent-fill, #1e6ed6);
+        border-color: var(--accent-fill, #1e6ed6);
         color: #fff;
       }
       .phoneMockupImage {
@@ -239,7 +234,7 @@
       .cjmPhaseBadge {
         background: rgba(30, 110, 214, 0.2);
         border: 1px solid var(--accent, #1e6ed6);
-        color: #60a5fa;
+        color: var(--accent-text, #1a5fba);
         padding: 4px 12px;
         border-radius: 20px;
         font-size: 12px;
@@ -265,12 +260,29 @@
       }
 
       .cjmEmotionLabel {
-        color: #a0aec0;
+        color: var(--text-muted, #6e6e6e);
         font-weight: 500;
       }
 
       .cjmEmotionValue {
         font-weight: 600;
+        color: #9c5700;
+      }
+
+      /* ciemny motyw: mniej rozjaśnione panele, żeby tekst się nie zlewał */
+      [data-theme="dark"] .cjmDetailsCard {
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      [data-theme="dark"] .cjmBox {
+        background: rgba(223, 224, 234, 0.08);
+      }
+
+      [data-theme="dark"] .cjmEmotionLabel {
+        color: #a0aec0;
+      }
+
+      [data-theme="dark"] .cjmEmotionValue {
         color: #f6ad55;
       }
 
@@ -344,7 +356,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

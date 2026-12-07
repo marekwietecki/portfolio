@@ -284,7 +284,7 @@
 
         padding: 13px 26px;
         border-radius: 32px;
-        background-color: var(--accent);
+        background-color: var(--accent-fill);
         border: none;
 
         color: #fff;
@@ -463,7 +463,7 @@
 
       .forkCard--recruiter .forkCard__tag,
       .forkCard--recruiter .forkCard__cta {
-        color: var(--accent-2);
+        color: var(--accent-2-text);
       }
 
       .forkCard__title {
@@ -583,7 +583,6 @@
           box-shadow 0.3s ease,
           background-color 0.25s ease,
           opacity 0.3s ease;
-        opacity: 0.88;
         box-shadow: var(--shadow-header);
         border-radius: 32px;
         background-color: var(--bg-card);
@@ -651,7 +650,13 @@
         box-shadow: var(--shadow-header-scrolled);
       }
 
-      .projectContainer:not(.disabled-project):hover {
+      /* przygaszony jest tylko obraz, żeby podpisy zostały czytelne */
+      .projectContainer .mediaWrapper {
+        opacity: 0.88;
+        transition: opacity 0.3s ease;
+      }
+
+      .projectContainer:not(.disabled-project):hover .mediaWrapper {
         opacity: 1;
       }
 
@@ -686,7 +691,7 @@
       .title {
         font-weight: 500;
         font-size: 14px;
-        color: var(--text-subtle);
+        color: var(--text-muted);
       }
 
       .subtitle {
@@ -1274,7 +1279,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

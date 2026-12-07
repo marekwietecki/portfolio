@@ -140,7 +140,7 @@
       }
 
       .currentCard {
-        opacity: 0.64;
+        color: var(--text-muted);
       }
 
       .breadcrumbsWrapper {
@@ -558,7 +558,7 @@
         margin-left: 6px;
         font-size: 0.72rem;
         font-weight: 600;
-        opacity: 0.6;
+        opacity: 0.85;
       }
 
       .flip-unit {
@@ -1091,7 +1091,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

@@ -81,8 +81,8 @@
   border-radius: 4px;
   background: linear-gradient(
     180deg,
-    color-mix(in srgb, var(--text-muted) 38%, var(--bg-card)) 0,
-    color-mix(in srgb, var(--text-muted) 62%, var(--bg-card)) 100%
+    color-mix(in srgb, var(--tone-decor) 38%, var(--bg-card)) 0,
+    color-mix(in srgb, var(--tone-decor) 62%, var(--bg-card)) 100%
   );
   box-shadow: 0 8px 14px -6px rgb(0 0 0 / 0.35);
 }

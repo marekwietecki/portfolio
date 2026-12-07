@@ -44,6 +44,18 @@
       requestAnimationFrame(updatePadding);
     };
   
+    // Czytniki ekranu muszą wiedzieć, czy menu jest rozwinięte. Obserwujemy
+    // klasę, więc działa też na stronie z własnym toggleMenu.
+    const menuButton = document.getElementById("menuToggle");
+    if (menuButton && headerLinks) {
+      new MutationObserver(() => {
+        menuButton.setAttribute(
+          "aria-expanded",
+          String(headerLinks.classList.contains("show"))
+        );
+      }).observe(headerLinks, { attributes: true, attributeFilter: ["class"] });
+    }
+
     window.addEventListener("resize", updatePadding, {
       passive: true,
     });

@@ -218,12 +218,16 @@
 
       .baTag.before {
         background: rgba(217, 84, 130, 0.12);
-        color: #d95482;
+        color: #a8305c;
+      }
+
+      [data-theme="dark"] .baTag.before {
+        color: #e6779f;
       }
 
       .baTag.after {
         background: rgba(30, 110, 214, 0.12);
-        color: var(--accent, #1e6ed6);
+        color: var(--accent-text, #1a5fba);
       }
 
       @media (max-width: 740px) {
@@ -358,7 +362,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

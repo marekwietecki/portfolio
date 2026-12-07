@@ -145,7 +145,7 @@
         padding: 12px 22px;
         border-radius: 999px;
         border: none;
-        background-color: var(--accent);
+        background-color: var(--accent-fill);
         color: #fff;
         font-family: "Outfit", sans-serif;
         font-weight: 600;
@@ -184,7 +184,6 @@
         font-family: "Outfit", sans-serif;
         font-size: 0.78rem;
         color: var(--text-muted);
-        opacity: 0.7;
         text-align: right;
       }
 
@@ -194,7 +193,7 @@
       .page {
         --cv-text-strong: #333333;
         --cv-text-body: #555555;
-        --cv-text-muted: #999999;
+        --cv-text-muted: #6e6e6e;
         --cv-line: #f0f0f0;
 
         --cv-chip-bg-1: #f0f0f0;
@@ -736,7 +735,7 @@
             class="logo"
           />
         </a>
-        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()">
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
           ☰
         </button>
       </div>

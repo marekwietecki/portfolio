@@ -28,14 +28,23 @@
   --text-heading: #444444;
   --text-primary: #555555;
   --text-secondary: #696969;
-  --text-muted: #949494;
-  --text-subtle: #c4c4c4;
+  --text-muted: #6e6e6e; /* min. 4.5:1 na tle strony i kart */
+  --text-subtle: #c4c4c4; /* tylko na ciemnej stopce, na jasnym tle nieczytelny */
   --text-on-dark: #ffffff;
 
   /* Marka / akcent (NIE zmienia się między motywami) */
   --accent: #1e6ed6;
   --accent-2: #d6641e;
   --accent-hover-bg: #f2f2f2;
+  /* wypełnienie pod białym tekstem (w obu motywach to samo) i jego hover */
+  --accent-fill: #1e6ed6;
+  --accent-hover: #185fbd;
+  --accent-2-fill: #b4530f;
+  /* tekst akcentowy na lekko podbarwionym tle */
+  --accent-text: #1a5fba;
+  --accent-2-text: #b4530f;
+  /* szarość dekoracji (np. półka), niezależna od koloru tekstu */
+  --tone-decor: #949494;
 
   /* Obramowania / cienie */
   --border-subtle: #e1e1e1;
@@ -73,11 +82,14 @@
   --text-primary: #d4d4d8;
   --text-secondary: #a1a1aa;
   --text-muted: #94949c; /* było #71717a (~3.85:1) → teraz ~6.2:1 */
-  --text-subtle: #58585f; /* było #52525b (~2.4:1) → teraz ~4.75:1 */
+  --text-subtle: #85858e; /* min. 4.5:1 na kartach i w stopce */
   --text-on-dark: #f4f4f5;
 
   --accent: #4a8fe0;
   --accent-2: #e08a4a;
+  --accent-text: #78aef0;
+  --accent-2-text: #e08a4a;
+  --tone-decor: #94949c;
   --accent-hover-bg: #2a2b30;
 
   --border-subtle: #34363a;
@@ -407,8 +419,8 @@ header {
   white-space: nowrap;
   padding: 9px 18px;
   border-radius: 40px;
-  background: var(--accent);
-  border: 1px solid var(--accent);
+  background: var(--accent-fill);
+  border: 1px solid var(--accent-fill);
   color: #fff;
   font-size: clamp(0.8rem, calc(0.4vw + 0.7rem), 1rem);
   font-weight: 600;
@@ -419,8 +431,8 @@ header {
 
 .headerCta:hover {
   transform: translateY(-1px);
-  background: var(--accent-hover, var(--accent));
-  border-color: var(--accent-hover, var(--accent));
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
 }
 
@@ -564,13 +576,13 @@ html[data-audience="recruiter"] .headerCta {
 }
 
 .audience-btn.active {
-  background: var(--accent);
-  color: var(--text-on-dark);
+  background: var(--accent-fill);
+  color: #fff;
   pointer-events: none;
 }
 
 .audience-btn[data-audience="recruiter"].active {
-  background: var(--accent-2);
+  background: var(--accent-2-fill);
 }
 
 .audience-btn.active::before {
@@ -580,6 +592,11 @@ html[data-audience="recruiter"] .headerCta {
 /* ==========================================================================
      FOOTER
      ========================================================================== */
+/* stopka jest ciemna w obu motywach, więc ma jaśniejszą szarość */
+footer {
+  --text-muted: #949494;
+}
+
 footer {
   background-color: var(--bg-footer);
   color: var(--text-on-dark);
@@ -760,9 +777,6 @@ footer {
   footer .footerText {
     font-size: clamp(11px, 3.4vw, 12px); /* na 320 jeszcze w jednej linii */
   }
-  html[data-theme="dark"] footer .footerText {
-    color: #85858e;
-  }
 }
 
 /* ==========================================================================
@@ -833,7 +847,7 @@ footer {
 }
 
 .cookie-btn.primary {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #ffffff;
 }
 
