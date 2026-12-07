@@ -706,6 +706,59 @@ footer {
   }
 }
 
+/* telefon / tablet: czytelne linki w siatce 3x2, większe cele dotykowe */
+@media (max-width: 794px) {
+  footer {
+    padding-top: 48px;
+    gap: 0;
+  }
+  footer .logoWithLinks,
+  footer .footerLinks {
+    box-sizing: border-box;
+    width: calc(100% - 48px);
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 0;
+  }
+  footer .logoWithLinks {
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--footer-border);
+  }
+  footer .social-links {
+    gap: 0;
+    margin-right: -12px; /* glif równo z krawędzią siatki, mimo pola 44px */
+  }
+  footer .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+  }
+  footer .footerLinks {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    gap: 0 10px;
+    padding: 12px 0;
+  }
+  footer .logo-monogram[src$="mw_logo_white_2.0.png"] {
+    margin-left: -13px; /* przezroczysty margines w pliku logo */
+  }
+  footer .navLinks {
+    min-height: 44px;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+    text-align: left;
+  }
+  footer .footerText {
+    font-size: 11px;
+  }
+  html[data-theme="dark"] footer .footerText {
+    color: #85858e;
+  }
+}
+
 /* ==========================================================================
      COOKIE BANNER
      ========================================================================== */

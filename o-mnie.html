@@ -696,12 +696,17 @@
         justify-content: center;
         opacity: 0;
         pointer-events: none;
-        transition: opacity 0.3s ease;
+        /* visibility, bo globalne img { pointer-events: auto } sprawiało, że
+           niewidoczne zdjęcie dalej przechwytywało kliknięcia */
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0s linear 0.3s;
       }
 
       .gallery-modal.active {
         opacity: 1;
         pointer-events: all;
+        visibility: visible;
+        transition: opacity 0.3s ease;
       }
 
       .modal-overlay {
@@ -988,20 +993,26 @@
 
         .timeline-step {
           display: grid;
-          grid-template-columns: 56px 1fr;
-          column-gap: 12px;
+          grid-template-columns: 36px minmax(0, 1fr);
+          grid-template-rows: auto 1fr;
+          column-gap: 16px;
           align-items: start;
           text-align: left;
           position: relative;
-          padding: 16px 0;
+          padding-bottom: 28px;
         }
 
+        .timeline-step:last-child {
+          padding-bottom: 0;
+        }
+
+        /* linia od kropki do następnej kropki */
         .timeline-step:not(:last-child)::before {
           content: "";
           position: absolute;
-          left: 28px;
-          top: 50%;
-          bottom: -16px;
+          left: 17px;
+          top: 44px;
+          bottom: 8px;
           width: 2px;
           background: var(--border-subtle);
           z-index: 0;
@@ -1013,10 +1024,8 @@
 
         .step-dot {
           grid-column: 1;
-          grid-row: 1;
-          align-self: center;
+          grid-row: 1 / span 2;
           margin: 0;
-          flex-shrink: 0;
           position: relative;
           z-index: 1;
           background: var(--bg-card);
@@ -1025,14 +1034,22 @@
         .step-year {
           grid-column: 2;
           grid-row: 1;
-          display: block;
-          white-space: normal;
-          margin-bottom: 2px;
+          line-height: 36px;
         }
 
         .step-content {
           grid-column: 2;
           grid-row: 2;
+        }
+
+        .step-content h4 {
+          margin: 0 0 6px;
+          padding: 0;
+        }
+
+        .step-content p {
+          margin: 0;
+          padding: 0;
         }
       }
 
@@ -1485,7 +1502,7 @@
             </p>
             <p class="books-caption" id="booksCaption" aria-live="polite">
               <span class="books-hint" data-i18n="about_books_hint"
-                >Najedź na książkę lub dotknij jej, żeby zobaczyć tytuł.</span
+                >Najedź na książkę lub dotknij jej, żeby zobaczyć jej tytuł i autora.</span
               >
               <span class="books-detail" hidden></span>
             </p>

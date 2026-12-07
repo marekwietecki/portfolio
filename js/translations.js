@@ -59,6 +59,11 @@ const translations = {
     playground_cover_note:
       "Projekt własny, fikcyjny, bez powiązania z serialem, Netflixem ani wydawnictwem.",
     playground_tag_miniproject: "#MiniProjekt",
+    playground_zpnbook_title: "Brand book Z Psiego Na Nasze",
+    playground_zpnbook_desc:
+      "Księga marki dla behawiorystki i trenerki psów: o marce, zasady użycia logo, paleta barw, symbole, typografia, ton komunikacji, fotografie i wizualizacje. W lightboxie przejrzysz wszystkie 15 stron.",
+    playground_zpnbook_note: "Logo jest autorstwa @moviedogdesign.",
+    playground_zpnbook_link: "Otwórz cały brand book (PDF) →",
     playground_player_title: "Odtwarzacz muzyki na urządzenia foldable",
     playground_player_desc:
       "Mini projekt UI/graficzny: interfejs odtwarzacza na małe, prawie kwadratowe ekrany pierwszych składanych telefonów, takich jak Galaxy Z Flip. W lightboxie znajdziesz też sam interfejs w dwóch wersjach.",
@@ -1087,7 +1092,7 @@ const translations = {
     about_books_title: "Biblioteczka",
     about_books_sub:
       "Książki, które przeczytałem. Kolejne tytuły lądują tutaj.",
-    about_books_hint: "Najedź na książkę lub dotknij jej, żeby zobaczyć tytuł.",
+    about_books_hint: "Najedź na książkę lub dotknij jej, żeby zobaczyć jej tytuł i autora.",
     about_timeline_title: "Moja Droga",
     about_timeline_step1_year: "2011 – 2022",
     about_timeline_step1_title: "Szkoła charakteru",
@@ -2454,6 +2459,11 @@ const translations = {
     playground_cover_note:
       "Personal, fictional project, not affiliated with the series, Netflix or any publisher.",
     playground_tag_miniproject: "#MiniProject",
+    playground_zpnbook_title: "Z Psiego Na Nasze brand book",
+    playground_zpnbook_desc:
+      "A brand book for a dog behaviourist and trainer: the brand story, logo usage rules, colour palette, symbols, typography, tone of voice, photography and mockups. The lightbox lets you browse all 15 pages (in Polish).",
+    playground_zpnbook_note: "The logo was designed by @moviedogdesign.",
+    playground_zpnbook_link: "Open the full brand book (PDF) →",
     playground_player_title: "Music player for foldable devices",
     playground_player_desc:
       "A UI/graphic mini project: a music player interface for the small, nearly square screens of early foldable phones such as the Galaxy Z Flip. Open the lightbox to see the interface itself in two versions.",
@@ -3467,7 +3477,7 @@ const translations = {
     about_books_title: "Bookshelf",
     about_books_sub:
       "Books I have read. New titles end up here.",
-    about_books_hint: "Hover over or tap a book to see its title.",
+    about_books_hint: "Hover over or tap a book to see its title and author.",
     about_timeline_title: "My Journey",
     about_timeline_step1_year: "2011 – 2022",
     about_timeline_step1_title: "A School of Character",

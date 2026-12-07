@@ -1670,6 +1670,15 @@
         text-decoration: underline;
       }
 
+      /* link w zgodzie tą samą czcionką co reszta zdania */
+      .form-consent span,
+      .form-consent a {
+        font-family: inherit;
+        font-size: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+      }
+
       .form-error {
         margin: 12px 0 0;
         padding: 12px 16px;
@@ -2643,31 +2652,64 @@
         </p>
       </div>
     </footer>
-    <!-- hover na desktop, a pojawienie się w view na mobile-->
+    <!-- animacje ikon: desktop = hover, ekrany dotykowe = jedna karta naraz,
+         ta najbliżej 40% wysokości ekranu (jak kafelki na głównej) -->
     <script>
       (function () {
-        const isTouchDevice = () => window.matchMedia("(hover: none)").matches;
-        const cards = document.querySelectorAll(".servicesGrid .serviceCard");
-
-        const observer = new IntersectionObserver(
-          (entries) => {
-            if (!isTouchDevice()) return;
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target); // odpala raz i przestaje obserwować
-              }
-            });
-          },
-          { threshold: 0.4 }
+        const touch = window.matchMedia("(hover: none)");
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
         );
+        const cards = [...document.querySelectorAll(".servicesGrid .serviceCard")];
+        if (!cards.length) return;
 
-        cards.forEach((card) => observer.observe(card));
+        function pickActive() {
+          if (!touch.matches || reduceMotion.matches) return null;
+          const vh = window.innerHeight;
+          let best = null;
+          let bestDistance = Infinity;
+
+          cards.forEach((card) => {
+            const rect = card.getBoundingClientRect();
+            // karty w jednym rzędzie dostają kolejkę: od lewej do prawej
+            const row = cards.filter((c) => c.offsetTop === card.offsetTop);
+            const shift = (row.indexOf(card) - (row.length - 1) / 2) * 90;
+            // punkt odniesienia: okolice ikony i opisu, nie środek wysokiej karty
+            const anchor = rect.top + Math.min(rect.height / 2, 150) + shift;
+            if (anchor < vh * 0.1 || anchor > vh * 0.75) return;
+
+            const distance = Math.abs(anchor - vh * 0.4);
+            if (distance < bestDistance) {
+              best = card;
+              bestDistance = distance;
+            }
+          });
+
+          return best;
+        }
+
+        let queued = false;
+        function update() {
+          if (queued) return;
+          queued = true;
+          requestAnimationFrame(() => {
+            queued = false;
+            const active = pickActive();
+            cards.forEach((card) =>
+              card.classList.toggle("is-visible", card === active)
+            );
+          });
+        }
+
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        window.addEventListener("load", update);
+        update();
       })();
     </script>
     <!-- Scroll Reveal (fade-in przy wjeżdżaniu na ekran) -->
     <!-- UWAGA: celowo bez .serviceCard -- ma już własny IntersectionObserver
-         wyżej, który dolepia .is-visible dla animacji ikon. -->
+         wyżej, który przełącza .is-visible dla animacji ikon. -->
     <script src="js/reveal-elements.js"></script>
     <script>
       initRevealElements(

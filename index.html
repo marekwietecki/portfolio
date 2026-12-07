@@ -146,12 +146,6 @@
         line-height: 1.2;
       }
 
-      @media (max-width: 380px) {
-        .ja.typewriter {
-          font-size: 8.6vw;
-        }
-      }
-
       .ja {
         color: var(--accent);
         line-height: 110%;
@@ -1203,6 +1197,31 @@
         }
         .mojeProjekty {
           padding-top: 12vh;
+        }
+
+        /* Hero na małych ekranach: blok na środku, tekst w nim od lewej */
+        #heroMain {
+          width: max-content;
+          max-width: 100%;
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .ja.typewriter {
+          font-size: clamp(1.6rem, 7.6vw, 2.25rem);
+        }
+        .audienceChip {
+          white-space: nowrap;
+        }
+      }
+
+      @media (max-width: 360px) {
+        .hero .profile {
+          width: 94%;
+        }
+        .audienceChip {
+          gap: 6px;
+          padding: 6px 10px 6px 9px;
+          font-size: 0.72rem;
         }
       }
 
@@ -2325,7 +2344,9 @@
             children.reduce((sum, el) => sum + el.offsetWidth, 0) + gap;
           const wrapperWidth = wrapper.offsetWidth;
 
-          if (totalWidth > wrapperWidth) {
+          // na małych ekranach przyciski trzymają lewą krawędź tekstu
+          const small = window.matchMedia("(max-width: 794px)").matches;
+          if (!small && totalWidth > wrapperWidth) {
             wrapper.style.justifyContent = "center";
           } else {
             wrapper.style.justifyContent = "flex-start";
