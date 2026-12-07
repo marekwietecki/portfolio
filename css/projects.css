@@ -281,3 +281,20 @@ body img.processPhoto {
 main li {
   line-height: 1.5;
 }
+
+/* Poziom nagłówka wynika ze struktury strony, a wygląd zostaje mniejszy */
+h2.asH3,
+h3.asH4 {
+  font-family: inherit;
+  line-height: normal;
+  color: inherit;
+}
+h2.asH3 {
+  align-items: normal;
+  font-size: 1.17em;
+  margin: 1em 0;
+}
+h3.asH4 {
+  font-size: 1em;
+  margin: 1.33em 0;
+}

@@ -15,10 +15,12 @@
   --lie-tilt: 68deg; /* nachylenie książek leżących */
 }
 
-.books-head h3 {
+.books-head h2 {
+  font-family: inherit;
   font-size: 1.2rem;
+  line-height: normal;
   color: var(--text-heading);
-  margin-bottom: 6px;
+  margin: 1em 0 6px;
 }
 
 .books-head p {

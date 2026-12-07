@@ -839,10 +839,10 @@
         align-items: center;
       }
 
-      .stat-item h3 {
+      .stat-value {
         font-size: 2.2rem;
         color: var(--accent);
-        margin-bottom: 4px;
+        margin: 1em 0 4px;
         font-weight: 800;
       }
 
@@ -856,8 +856,11 @@
         grid-column: span 3;
       }
 
-      .timeline-header h3 {
+      .timeline-header h2 {
+        font-family: inherit;
         font-size: 1.2rem;
+        line-height: normal;
+        margin: 1em 0;
         color: var(--text-heading);
       }
 
@@ -929,9 +932,9 @@
         display: contents;
       }
 
-      .step-content h4 {
+      .step-content h3 {
         font-size: 1rem;
-        margin-bottom: 6px;
+        margin: 1.33em 0 6px;
         color: var(--text-heading);
       }
 
@@ -1049,7 +1052,7 @@
           grid-row: 2;
         }
 
-        .step-content h4 {
+        .step-content h3 {
           margin: 0 0 6px;
           padding: 0;
         }
@@ -1527,17 +1530,17 @@
         <!-- KAFEL 4: STATYSTYKI -->
         <div class="bento-card bento-stats" id="statsCard">
           <div class="stat-item">
-            <h3><span class="stat-number" data-target="3">3</span>+</h3>
+            <div class="stat-value"><span class="stat-number" data-target="3">3</span>+</div>
             <p data-i18n="about_stats_experience_label">lata doświadczenia</p>
           </div>
           <div class="stat-item">
-            <h3><span class="stat-number" data-target="10">10</span>+</h3>
+            <div class="stat-value"><span class="stat-number" data-target="10">10</span>+</div>
             <p data-i18n="about_stats_certifications_label">
               ukończonych certyfikacji
             </p>
           </div>
           <div class="stat-item">
-            <h3><span class="stat-number" data-target="8">8</span>+</h3>
+            <div class="stat-value"><span class="stat-number" data-target="8">8</span>+</div>
             <p data-i18n="about_stats_projects_label">
               zrealizowanych projektów
             </p>
@@ -1547,7 +1550,7 @@
         <!-- KAFEL: BIBLIOTECZKA (książki z js/bookshelf.js) -->
         <div class="bento-card bento-books" id="bookshelf">
           <div class="books-head">
-            <h3 data-i18n="about_books_title">Biblioteczka</h3>
+            <h2 data-i18n="about_books_title">Biblioteczka</h2>
             <p data-i18n="about_books_sub">
               Książki, które przeczytałem. Kolejne tytuły lądują tutaj.
             </p>
@@ -1569,7 +1572,7 @@
         <!-- KAFEL 5: KOMPAKTOWA OŚ CZASU (MOJA DROGA) -->
         <div class="bento-card bento-timeline">
           <div class="timeline-header">
-            <h3 data-i18n="about_timeline_title">Moja Droga</h3>
+            <h2 data-i18n="about_timeline_title">Moja Droga</h2>
           </div>
           <div class="horizontal-timeline">
             <div class="timeline-step">
@@ -1580,9 +1583,9 @@
                 <div class="step-dot">⚽</div>
               </div>
               <div class="step-content">
-                <h4 data-i18n="about_timeline_step1_title">
+                <h3 data-i18n="about_timeline_step1_title">
                   Szkoła charakteru
-                </h4>
+                </h3>
                 <p data-i18n="about_timeline_step1_text">
                   Ponad 10 lat intensywnej gry w piłkę nożną. Nauka komunikacji,
                   dyscypliny, pracy zespołowej, działania pod presją i dbania o
@@ -1599,9 +1602,9 @@
                 <div class="step-dot">🎓</div>
               </div>
               <div class="step-content">
-                <h4 data-i18n="about_timeline_step2_title">
+                <h3 data-i18n="about_timeline_step2_title">
                   Fundamenty & Edukacja
-                </h4>
+                </h3>
                 <p data-i18n="about_timeline_step2_text">
                   Rozpoczęcie studiów informatycznych. Intensywna nauka
                   UX/Product Design. Zdobywanie certyfikatów umiejętności
@@ -1618,9 +1621,9 @@
                 <div class="step-dot">🚀</div>
               </div>
               <div class="step-content">
-                <h4 data-i18n="about_timeline_step3_title">
+                <h3 data-i18n="about_timeline_step3_title">
                   Partner Strategiczny
-                </h4>
+                </h3>
                 <p data-i18n="about_timeline_step3_text">
                   Pierwsza praca komercyjna. Pierwsze projekty klienckie.
                   Ukończenie studiów Inżynierskich. Łączenie potrzeb i
