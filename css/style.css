@@ -699,6 +699,13 @@ footer {
   padding-left: 20px;
 }
 
+/* telefon: linijka © celowo lekko w prawo, ale mniej niż na szerokich ekranach */
+@media (max-width: 520px) {
+  .footerTexts {
+    padding-left: 10px;
+  }
+}
+
 /* ==========================================================================
      COOKIE BANNER
      ========================================================================== */
