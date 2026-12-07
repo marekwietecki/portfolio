@@ -363,6 +363,7 @@
           <button
             class="settings-toggle-btn"
             id="settingsToggle"
+            data-i18n="[aria-label]common_settings_aria"
             aria-label="Ustawienia"
             aria-expanded="false"
           >
@@ -430,7 +431,7 @@
             <div class="settings-divider"></div>
 
             <!-- 2. Twój przełącznik motywu -->
-            <label class="theme-switch" aria-label="Przełącz motyw">
+            <label class="theme-switch" data-i18n="[aria-label]common_theme_aria" aria-label="Przełącz motyw">
               <input type="checkbox" id="themeToggle" />
               <span class="theme-switch-track">
                 <span class="theme-switch-thumb">
@@ -522,7 +523,7 @@
               muted
               playsinline
               preload="metadata"
-              poster="../assets/projects/customer-journey-betfan/betfan.png"
+              poster="../assets/projects/customer-journey-betfan/betfan.webp"
               data-i18n="[aria-label]projects_betfan_img_alt"
               aria-label="Okładka projektu Customer Journey & Gamifies Loyalty dla Betfan"
               style="width: 88%; border-radius: 32px; margin: 40px auto 0; display: block"
@@ -1095,7 +1096,7 @@
           risk: "Szum informacyjny, brak wyróżnienia oferty na tle konkurencji i generyczny przekaz reklamowy.",
           opportunity:
             "Mocny Social Proof, reklamy nawiązujące do emocji meczowych w czasie rzeczywistym oraz jasny bonus powitalny.",
-          image: "../assets/projects/customer-journey-betfan/betfan_step1.png",
+          image: "../assets/projects/customer-journey-betfan/betfan_step1.webp",
         },
         {
           stepNum: "Krok 02",
@@ -1106,7 +1107,7 @@
           risk: "Przeładowanie ekranu startowego komunikatami powodujące dezorientację po pierwszym kliknięciu.",
           opportunity:
             "Czysty ekran lądowania (Landing Page) z natychmiastową prezentacją propozycji wartości i przyciskiem Call To Action.",
-          image: "../assets/projects/customer-journey-betfan/betfan_step2.png",
+          image: "../assets/projects/customer-journey-betfan/betfan_step2.webp",
         },
         {
           stepNum: "Krok 03",
@@ -1117,7 +1118,7 @@
           risk: "Zbytnie skomplikowanie wyboru (np. brak opcji Konto Tymczasowe / Szybka rejestracja).",
           opportunity:
             "Wyraźne wyróżnienie rejestracji bez dowodu osobistego oraz wsparcie logowania przez bankowość lub Social Media.",
-          image: "../assets/projects/customer-journey-betfan/betfan_step3.png",
+          image: "../assets/projects/customer-journey-betfan/betfan_step3.webp",
         },
         {
           stepNum: "Krok 04",
@@ -1150,7 +1151,7 @@
           risk: "Opóźnienia w księgowaniu niszczą impuls do natychmiastowego postawienia zakładu przed meczem.",
           opportunity:
             "Natychmiastowy feedback wizualny i informacja o zaksięgowaniu środków na koncie w czasie rzeczywistym.",
-          image: "../assets/projects/customer-journey-betfan/betfan_step6.png",
+          image: "../assets/projects/customer-journey-betfan/betfan_step6.webp",
         },
         {
           stepNum: "Krok 07",
@@ -1205,9 +1206,113 @@
           risk: "Gorycz porażki powoduje brak powrotu do aplikacji na dłuższy czas.",
           opportunity:
             "Łatwe generowanie grafik z wygranym kuponem do Social Media oraz nagroda pocieszenia (+5% do paska postępu odznaki).",
-          image: "../assets/projects/customer-journey-betfan/betfan_step11.png",
+          image: "../assets/projects/customer-journey-betfan/betfan_step11.webp",
         },
       ];
+
+      // Angielska wersja treści (obrazy i numery kroków są wspólne z polską)
+      const cjmStepsEn = [
+        {
+          title: "Ad / Banner",
+          action: "1. Seeing a promo ad",
+          phase: "Awareness",
+          emotion: "🤔 Curiosity / Scepticism",
+          risk: "Information noise, an offer that doesn't stand out from competitors and a generic advertising message.",
+          opportunity: "Strong social proof, ads tied to real-time match emotions and a clear welcome bonus.",
+        },
+        {
+          title: "First contact",
+          action: "2. Landing on the website / in the app",
+          phase: "Awareness",
+          emotion: "🧐 Anticipation / Arousal",
+          risk: "A start screen overloaded with messages, causing disorientation after the very first click.",
+          opportunity: "A clean landing page that shows the value proposition and a call-to-action button right away.",
+        },
+        {
+          title: "Sign-up choice",
+          action: "3. Choosing how to create an account",
+          phase: "Interest",
+          emotion: "🔍 Wanting to get through the process fast",
+          risk: "An overcomplicated choice (e.g. no Temporary Account / Quick sign-up option).",
+          opportunity: "Clearly highlighting sign-up without an ID card, plus login via online banking or social media.",
+        },
+        {
+          title: "Creating account",
+          action: "4. Filling in the registration form",
+          phase: "Interest",
+          emotion: "⌛ Impatience / Privacy concerns",
+          risk: "Long forms and manual data entry cause a sharp drop in motivation (drop-off).",
+          opportunity: "One-click onboarding, auto-filled data and a 'Rookie' status awarded on the spot.",
+        },
+        {
+          title: "Topping up",
+          action: "5. First deposit",
+          phase: "Purchase",
+          emotion: "💳 Uncertainty / Security concerns",
+          risk: "No favourite payment method (e.g. BLIK / Apple Pay) or a minimum deposit that is too high.",
+          opportunity: "One-click BLIK payments and an instant visual award of the starting bonus.",
+        },
+        {
+          title: "Waiting for funds",
+          action: "6. Deposit processing",
+          phase: "Purchase",
+          emotion: "⏳ Waiting / Time pressure",
+          risk: "Processing delays kill the impulse to place a bet right before the match.",
+          opportunity: "Instant visual feedback and real-time confirmation that the funds have reached the account.",
+        },
+        {
+          title: "Picking a category",
+          action: "7. Browsing the sports offer",
+          phase: "Purchase",
+          emotion: "🎯 Getting lost in a crowded offer",
+          risk: "A cluttered interface means Michał can't quickly find the match he's interested in.",
+          opportunity: "A personalised dashboard based on favourite leagues and quick 'Popular today' filters.",
+        },
+        {
+          title: "Adding selections",
+          action: "8. Building an accumulator bet slip",
+          phase: "Purchase",
+          emotion: "⚡ Excitement / Building a strategy",
+          risk: "No clear notice of live odds changes, or a complicated bet slip to manage.",
+          opportunity: "Engaging micro-gestures, popular pick suggestions and an automatic potential-winnings calculator.",
+        },
+        {
+          title: "Stake & bet slip",
+          action: "9. Setting the stake and placing the bet",
+          phase: "Purchase",
+          emotion: "🔥 High tension / Weighing the risk",
+          risk: "No quick default stakes (e.g. 10 zł, 20 zł) slows things down during a commercial break.",
+          opportunity: "Quick-Bet: fast amount buttons and a bold 'Place bet' button that confirms instantly.",
+        },
+        {
+          title: "Following the bet",
+          action: "10. Tracking the match and live scores",
+          phase: "Retention",
+          emotion: "💓 Strong emotions / Suspense",
+          risk: "When the match isn't going Michał's way, he leaves the app feeling defeated.",
+          opportunity: "Live cash-out, animated match-centre stats and streak/challenge points even without a win.",
+        },
+        {
+          title: "Result & social proof",
+          action: "11. Settling the bet and sharing",
+          phase: "Advocacy",
+          emotion: "🎉 Pride after a win / 🛡️ Soft landing after a loss",
+          risk: "The bitterness of losing keeps him away from the app for a long time.",
+          opportunity: "Easy-to-create winning bet slip graphics for social media and a consolation reward (+5% on the badge progress bar).",
+        },
+      ];
+
+      const cjmLang = () =>
+        localStorage.getItem("selectedLanguage") === "en" ? "en" : "pl";
+
+      function cjmStep(i) {
+        if (cjmLang() !== "en") return cjmStepsData[i];
+        return {
+          ...cjmStepsData[i],
+          ...cjmStepsEn[i],
+          stepNum: cjmStepsData[i].stepNum.replace("Krok", "Step"),
+        };
+      }
 
       let currentCjmIndex = 0;
 
@@ -1216,12 +1321,13 @@
         if (!slider) return;
 
         slider.innerHTML = cjmStepsData
+          .map((_, i) => cjmStep(i))
           .map(
             (step, i) => `
         <div class="cjmStepCard ${
-          i === 0 ? "active" : ""
+          i === currentCjmIndex ? "active" : ""
         }" role="button" tabindex="0" aria-current="${
-          i === 0 ? "step" : "false"
+          i === currentCjmIndex ? "step" : "false"
         }" onclick="showStep(${i})">
           <span class="cjmStepNumber">${step.stepNum}</span>
           <div class="cjmStepTitle">${step.title}</div>
@@ -1241,7 +1347,7 @@
         if (index < 0 || index >= cjmStepsData.length) return;
         currentCjmIndex = index;
 
-        const data = cjmStepsData[index];
+        const data = cjmStep(index);
 
         // Aktualizacja aktywnej karty w sliderze
         const cards = document.querySelectorAll(".cjmStepCard");
@@ -1263,7 +1369,10 @@
         }
 
         // Bezpieczna aktualizacja tekstu
-        setElementText("cjmPhase", `Faza: ${data.phase}`);
+        setElementText(
+          "cjmPhase",
+          `${cjmLang() === "en" ? "Phase" : "Faza"}: ${data.phase}`
+        );
         setElementText("cjmAction", data.action);
         setElementText("cjmEmotion", data.emotion);
         setElementText("cjmRisk", data.risk);
@@ -1296,6 +1405,12 @@
         if (!card) return;
         e.preventDefault();
         card.click();
+      });
+
+      // zmiana języka: przerysuj mapę, zostając na tym samym kroku
+      document.addEventListener("site:language", () => {
+        renderCjmSlider();
+        showStep(currentCjmIndex);
       });
 
       // Inicjalizacja przy załadowaniu strony

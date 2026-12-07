@@ -1110,6 +1110,7 @@
           <button
             class="settings-toggle-btn"
             id="settingsToggle"
+            data-i18n="[aria-label]common_settings_aria"
             aria-label="Ustawienia"
             aria-expanded="false"
           >
@@ -1177,7 +1178,7 @@
             <div class="settings-divider"></div>
 
             <!-- 2. Twój przełącznik motywu -->
-            <label class="theme-switch" aria-label="Przełącz motyw">
+            <label class="theme-switch" data-i18n="[aria-label]common_theme_aria" aria-label="Przełącz motyw">
               <input type="checkbox" id="themeToggle" />
               <span class="theme-switch-track">
                 <span class="theme-switch-thumb">
@@ -1445,23 +1446,24 @@
           aria-label="Otwórz galerię zdjęć"
           data-i18n="[aria-label]about_gallery_open_aria"
           data-cursor="Galeria"
+          data-cursor-en="Gallery"
           data-i18n-cursor="about_gallery_cursor_label"
         >
           <div class="instax-wrapper">
             <div class="instax photo-1">
-              <img src="assets/about/about_me_2.webp" alt="Ursus Wwa 22'" />
+              <img src="assets/about/about_me_2.webp" alt="Ursus Wwa 22'" width="1179" height="1161" />
               <span data-i18n="about_gallery_photo1_caption"
                 >Ursus Wwa 22'</span
               >
             </div>
             <div class="instax photo-2">
-              <img src="assets/about/about_me_1.webp" alt="Marsa Alam 26'" />
+              <img src="assets/about/about_me_1.webp" alt="Marsa Alam 26'" width="1200" height="1600" loading="lazy" decoding="async" />
               <span data-i18n="about_gallery_photo2_caption"
                 >Marsa Alam 26'</span
               >
             </div>
             <div class="instax photo-3">
-              <img src="assets/about/about_me_3.webp" alt="Como Lake 24'" />
+              <img src="assets/about/about_me_3.webp" alt="Como Lake 24'" width="1200" height="1600" loading="lazy" decoding="async" />
               <span data-i18n="about_gallery_photo3_caption"
                 >Como Lake 24'</span
               >
@@ -1648,6 +1650,10 @@
                 src="assets/certificates/Dyplom_Inzyniera_UX.webp"
                 alt="Dyplom Inżyniera Informatyki ze specjalnością User Experience"
                 data-i18n-alt="about_certificates_item15_alt"
+                width="1024"
+                height="737"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item15_caption">
@@ -1665,6 +1671,10 @@
                 src="assets/certificates/Masterclass_UX.webp"
                 alt="Certyfikat Nueve - Masterclass UX"
                 data-i18n-alt="about_certificates_item1_alt"
+                width="801"
+                height="565"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item1_caption">UX Masterclass</p>
@@ -1673,13 +1683,17 @@
         <div class="galleryItem">
           <div class="itemContainer">
             <a
-              href="assets/certificates/cae_cambridge_certificate.png"
+              href="assets/certificates/cae_cambridge_certificate.webp"
               data-lightbox="galeria_certyfikatów"
             >
               <img
-                src="assets/certificates/cae_mini.png"
+                src="assets/certificates/cae_mini.webp"
                 alt="Cambridge Advanced English Certificate"
                 data-i18n-alt="about_certificates_item4_alt"
+                width="895"
+                height="632"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item4_caption">
@@ -1697,6 +1711,10 @@
                 src="assets/certificates/AI_Fluency_for_Creative_Work_certificate.png"
                 alt="Certificate of Completion AI Fluency for Creative Work by Anthropic, UCC and Ringling College of Art + Design"
                 data-i18n-alt="about_certificates_item16_alt"
+                width="2200"
+                height="1700"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item16_caption">
@@ -1714,6 +1732,10 @@
                 src="assets/certificates/Masterclass_UX_Teamwork.webp"
                 alt="Certyfikat Nueve - Dawania i odbierania feedbacku zdobyty podczas Masterclass UX"
                 data-i18n-alt="about_certificates_item2_alt"
+                width="801"
+                height="565"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item2_caption">
@@ -1731,6 +1753,10 @@
                 src="assets/certificates/Nueve_App_Design_Intro.webp"
                 alt="Certyfikat Nueve - App Design Into"
                 data-i18n-alt="about_certificates_item3_alt"
+                width="801"
+                height="565"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item3_caption">App Design Into</p>
@@ -1746,6 +1772,10 @@
                 src="assets/certificates/Claude_Code_101_certificate.png"
                 alt="Certificate of Completion Claude Code 101 by Anthropic"
                 data-i18n-alt="about_certificates_item14_alt"
+                width="2200"
+                height="1700"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item14_caption">
@@ -1763,6 +1793,10 @@
                 src="assets/certificates/Claude_101_certificate.png"
                 alt="Certificate of Completion Claude 101 by Anthropic"
                 data-i18n-alt="about_certificates_item13_alt"
+                width="2200"
+                height="1700"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item13_caption">
@@ -1780,6 +1814,10 @@
                 src="assets/certificates/Certyfikat_Marketing_internetowy-Umiejetnosci_jutra.webp"
                 alt="Certyfikat Google & SGH - Marketing Internetowy - Umiejętności Jutra"
                 data-i18n-alt="about_certificates_item5_alt"
+                width="800"
+                height="566"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item5_caption">
@@ -1797,6 +1835,10 @@
                 src="assets/certificates/ZalacznikDoCertyfikatu-PL-Small.webp"
                 alt="Załącznik do Certyfikatu Google & SGH - Marketing Internetowy - Umiejętności Jutra"
                 data-i18n-alt="about_certificates_item6_alt"
+                width="800"
+                height="566"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item6_caption">
@@ -1814,6 +1856,10 @@
                 src="assets/certificates/Nueve_AIv1_Certificate.webp"
                 alt="Certyfikat Nueve Design - Design with AI"
                 data-i18n-alt="about_certificates_item7_alt"
+                width="1024"
+                height="724"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item7_caption">Design with AI</p>
@@ -1829,6 +1875,10 @@
                 src="assets/certificates/Perfect_Design_Process.webp"
                 alt="Certyfikat Nueve Design - Perfect Design Process"
                 data-i18n-alt="about_certificates_item8_alt"
+                width="1624"
+                height="1148"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item8_caption">
@@ -1846,6 +1896,10 @@
                 src="assets/certificates/PrototypeProCertificate.webp"
                 alt="Certyfikat Nueve Design - Prototype Pro"
                 data-i18n-alt="about_certificates_item9_alt"
+                width="800"
+                height="565"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item9_caption">Prototype Pro</p>
@@ -1861,6 +1915,10 @@
                 src="assets/certificates/Certyfikat_udziału_w_szkoleniu_Design_Thinking.webp"
                 alt="Certyfikat uczestnictwa - Warsztaty Design Thinking"
                 data-i18n-alt="about_certificates_item10_alt"
+                width="2000"
+                height="1413"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item10_caption">
@@ -1878,6 +1936,10 @@
                 src="assets/certificates/Design-System-Intro-certificate.webp"
                 alt="Certyfikat Nueve Design - Design System Intro"
                 data-i18n-alt="about_certificates_item11_alt"
+                width="800"
+                height="566"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item11_caption">
@@ -1895,6 +1957,10 @@
                 src="assets/certificates/ProjektowanieWitrynInternetowych.webp"
                 alt="Certyfikat Projektowania Witryn Intrenetowych"
                 data-i18n-alt="about_certificates_item12_alt"
+                width="800"
+                height="566"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <p data-i18n="about_certificates_item12_caption">
@@ -1933,17 +1999,17 @@
     </section>
 
     <div id="cookie-banner" class="cookie-banner">
-      <div class="cookie-text">
+      <div class="cookie-text" data-i18n="cookies_text">
         🍪 Używam cookies do analizy ruchu i ciągłego ulepszania działania
         strony.
         <!--<a href="/privacy">Polityka prywatności</a>-->
       </div>
 
       <div class="cookie-buttons">
-        <button id="accept-cookies" class="cookie-btn primary">
+        <button id="accept-cookies" class="cookie-btn primary" data-i18n="cookies_primary_button">
           Akceptuję
         </button>
-        <button id="decline-cookies" class="cookie-btn secondary">
+        <button id="decline-cookies" class="cookie-btn secondary" data-i18n="cookies_secondary_button">
           Odrzucam
         </button>
       </div>

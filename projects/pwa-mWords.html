@@ -278,6 +278,7 @@
           <button
             class="settings-toggle-btn"
             id="settingsToggle"
+            data-i18n="[aria-label]common_settings_aria"
             aria-label="Ustawienia"
             aria-expanded="false"
           >
@@ -345,7 +346,7 @@
             <div class="settings-divider"></div>
 
             <!-- 2. Twój przełącznik motywu -->
-            <label class="theme-switch" aria-label="Przełącz motyw">
+            <label class="theme-switch" data-i18n="[aria-label]common_theme_aria" aria-label="Przełącz motyw">
               <input type="checkbox" id="themeToggle" />
               <span class="theme-switch-track">
                 <span class="theme-switch-thumb">
@@ -397,17 +398,19 @@
         </p>
 
         <a
-          href="/assets/projects/mwords/hero.png"
+          href="/assets/projects/mwords/hero.webp"
           data-lightbox="project-gallery"
           data-i18n="[data-title]project_mwords_hero_alt"
           data-title="mWords - baner projektu"
         >
           <div class="gradientBackground">
             <img
-              src="/assets/projects/mwords/hero.png"
+              src="/assets/projects/mwords/hero.webp"
               data-i18n="[alt]project_mwords_hero_alt"
               alt="mWords - baner projektu"
               style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px"
+              width="1920"
+              height="1080"
             />
           </div>
         </a>
@@ -452,15 +455,19 @@
 
           <figure class="imageFigure">
             <a
-              href="/assets/projects/mwords/screens-today.png"
+              href="/assets/projects/mwords/screens-today.webp"
               data-lightbox="project-gallery"
               data-i18n="[data-title]project_mwords_today_alt"
               data-title="Ekrany Today aplikacji mWords"
             >
               <img
-                src="/assets/projects/mwords/screens-today.png"
+                src="/assets/projects/mwords/screens-today.webp"
                 data-i18n="[alt]project_mwords_today_alt"
                 alt="Ekrany Today aplikacji mWords"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <figcaption data-i18n="project_mwords_today_caption">
@@ -482,15 +489,19 @@
 
           <figure class="imageFigure">
             <a
-              href="/assets/projects/mwords/screens-student.png"
+              href="/assets/projects/mwords/screens-student.webp"
               data-lightbox="project-gallery"
               data-i18n="[data-title]project_mwords_student_alt"
               data-title="Ekrany nauki w mWords: Learn, Test i Words"
             >
               <img
-                src="/assets/projects/mwords/screens-student.png"
+                src="/assets/projects/mwords/screens-student.webp"
                 data-i18n="[alt]project_mwords_student_alt"
                 alt="Ekrany nauki w mWords: Learn, Test i Words"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <figcaption data-i18n="project_mwords_student_caption">
@@ -500,15 +511,19 @@
 
           <figure class="imageFigure">
             <a
-              href="/assets/projects/mwords/screens-teacher.png"
+              href="/assets/projects/mwords/screens-teacher.webp"
               data-lightbox="project-gallery"
               data-i18n="[data-title]project_mwords_teacher_alt"
               data-title="Panel nauczyciela mWords"
             >
               <img
-                src="/assets/projects/mwords/screens-teacher.png"
+                src="/assets/projects/mwords/screens-teacher.webp"
                 data-i18n="[alt]project_mwords_teacher_alt"
                 alt="Panel nauczyciela mWords"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
               />
             </a>
             <figcaption data-i18n="project_mwords_teacher_caption">
@@ -547,6 +562,7 @@
         <button
           class="floatingNavToggle"
           aria-expanded="false"
+          data-i18n="[aria-label]common_toc_aria"
           aria-label="Otwórz spis treści"
         >
           <span class="floatingNavLabel">Nawigacja</span>
@@ -582,17 +598,17 @@
     </main>
 
     <div id="cookie-banner" class="cookie-banner">
-      <div class="cookie-text">
+      <div class="cookie-text" data-i18n="cookies_text">
         🍪 Używam cookies do analizy ruchu i ciągłego ulepszania działania
         strony.
         <!--<a href="/privacy">Polityka prywatności</a>-->
       </div>
 
       <div class="cookie-buttons">
-        <button id="accept-cookies" class="cookie-btn primary">
+        <button id="accept-cookies" class="cookie-btn primary" data-i18n="cookies_primary_button">
           Akceptuję
         </button>
-        <button id="decline-cookies" class="cookie-btn secondary">
+        <button id="decline-cookies" class="cookie-btn secondary" data-i18n="cookies_secondary_button">
           Odrzucam
         </button>
       </div>

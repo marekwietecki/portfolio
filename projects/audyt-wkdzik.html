@@ -607,6 +607,7 @@
           <button
             class="settings-toggle-btn"
             id="settingsToggle"
+            data-i18n="[aria-label]common_settings_aria"
             aria-label="Ustawienia"
             aria-expanded="false"
           >
@@ -671,7 +672,7 @@
 
             <div class="settings-divider"></div>
 
-            <label class="theme-switch" aria-label="Przełącz motyw">
+            <label class="theme-switch" data-i18n="[aria-label]common_theme_aria" aria-label="Przełącz motyw">
               <input type="checkbox" id="themeToggle" />
               <span class="theme-switch-track">
                 <span class="theme-switch-thumb">
@@ -745,8 +746,11 @@
 
           <div class="projectCover">
             <img
-              src="/assets/projects/audyt-wkdzik/dzik.png"
+              src="/assets/projects/audyt-wkdzik/dzik.webp"
+              data-i18n-alt="index_media_5"
               alt="Zdjęcie przedstawia Okładkę mojego projektu Audyt wkdzik.pl"
+              width="1920"
+              height="1080"
             />
             <!-- <small data-i18n="projects_wkdzik_cover_subtitle"
               >od 5–6s ładowania do realnych punktów procentowych
@@ -830,11 +834,15 @@
               >
                 <div class="sheepImgFrame">
                   <img
-                    src="/assets/projects/audyt-wkdzik/owca-reduced.png"
+                    src="/assets/projects/audyt-wkdzik/owca-reduced.webp"
                     alt="Owca z energetykiem — wersja A"
                     data-i18n="[alt]projects_wkdzik_owca_alt_a"
                     onload="this.nextElementSibling.style.display='none'"
                     onerror="this.style.display='none'"
+                    width="480"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="placeholderLabel"
                     >🖼️ Wstaw zdjęcie:<br />Owca A</span
@@ -857,11 +865,15 @@
               >
                 <div class="sheepImgFrame">
                   <img
-                    src="/assets/projects/audyt-wkdzik/owca.png"
+                    src="/assets/projects/audyt-wkdzik/owca.webp"
                     alt="Owca z energetykiem — wersja B"
                     data-i18n="[alt]projects_wkdzik_owca_alt_b"
                     onload="this.nextElementSibling.style.display='none'"
                     onerror="this.style.display='none'"
+                    width="480"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="placeholderLabel"
                     >🖼️ Wstaw zdjęcie:<br />Owca B</span
@@ -1006,10 +1018,15 @@
                 >
                 <div class="imgPlaceholder wide">
                   <img
-                    src="/assets/projects/audyt-wkdzik/przestrzen_przed.png"
+                    src="/assets/projects/audyt-wkdzik/przestrzen_przed.webp"
+                    data-i18n-alt="projects_wkdzik_media_1"
                     alt="Kafelek produktu przed poprawą odstępów"
                     onload="this.nextElementSibling.style.display='none'"
                     onerror="this.style.display='none'"
+                    width="400"
+                    height="330"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="placeholderLabel"
                     >🖼️ Wstaw zrzut ekranu:<br />Przed</span
@@ -1022,10 +1039,15 @@
                 >
                 <div class="imgPlaceholder wide">
                   <img
-                    src="/assets/projects/audyt-wkdzik/przestrzen_po.png"
+                    src="/assets/projects/audyt-wkdzik/przestrzen_po.webp"
+                    data-i18n-alt="projects_wkdzik_media_2"
                     alt="Kafelek produktu po poprawie odstępów"
                     onload="this.nextElementSibling.style.display='none'"
                     onerror="this.style.display='none'"
+                    width="402"
+                    height="352"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="placeholderLabel"
                     >🖼️ Wstaw zrzut ekranu:<br />Po</span
@@ -1106,9 +1128,14 @@
                   <div class="imgPlaceholder wide">
                     <img
                       src="/assets/projects/audyt-wkdzik/transparentnosc_przed.png"
+                      data-i18n-alt="projects_wkdzik_media_3"
                       alt="Karta produktu przed poprawą klarowności CTA"
                       onload="this.nextElementSibling.style.display='none'"
                       onerror="this.style.display='none'"
+                      width="283"
+                      height="692"
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span class="placeholderLabel"
                       >🖼️ Wstaw zrzut ekranu:<br />Przed</span
@@ -1122,9 +1149,14 @@
                   <div class="imgPlaceholder wide">
                     <img
                       src="/assets/projects/audyt-wkdzik/transparentnosc_po.png"
+                      data-i18n-alt="projects_wkdzik_media_4"
                       alt="Karta produktu po poprawie klarowności CTA"
                       onload="this.nextElementSibling.style.display='none'"
                       onerror="this.style.display='none'"
+                      width="283"
+                      height="661"
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span class="placeholderLabel"
                       >🖼️ Wstaw zrzut ekranu:<br />Po</span
@@ -1391,7 +1423,7 @@
       function wkT(key, fallback) {
         const lang = localStorage.getItem("selectedLanguage") || "pl";
         return (
-          (window.translations &&
+          (typeof translations !== "undefined" &&
             translations[lang] &&
             translations[lang][key]) ||
           fallback
@@ -1474,20 +1506,12 @@
               );
       }
 
-    //   // Keep the JS-built copy above in sync whenever the language switches.
-    //   // We wrap (not replace) the global switchLanguage from translations.js,
-    //   // so its own logic is untouched — this just refreshes the dynamic bits
-    //   // this page renders itself (slider label, clarity feedback) afterwards.
-    //   if (typeof switchLanguage === "function") {
-    //     const _wkOriginalSwitchLanguage = switchLanguage;
-    //     window.switchLanguage = function (lang) {
-    //       _wkOriginalSwitchLanguage(lang);
-    //       const slider = document.getElementById("spaceSlider");
-    //       const clarityDemo = document.getElementById("clarityDemo");
-    //       if (slider) updateSpaceDemo(slider.value);
-    //       if (clarityDemo) setClarityState(clarityDemo.dataset.state);
-    //     };
-    //   }
+      // teksty budowane w JS odświeżamy po każdej zmianie języka
+      // (zdarzenie wysyła switchLanguage w translations.js)
+      document.addEventListener("site:language", () => {
+        updateSpaceDemo(document.getElementById("spaceSlider").value);
+        setClarityState(document.getElementById("clarityDemo").dataset.state);
+      });
     </script>
     <script src="/js/header.js"></script>
     <script src="/js/title-typewriter.js"></script>

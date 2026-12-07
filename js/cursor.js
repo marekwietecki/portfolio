@@ -254,7 +254,10 @@ document.addEventListener("DOMContentLoaded", () => {
     card.addEventListener("mouseenter", () => {
       const isEnglish = getCurrentLang() === "en";
       const defaultText = isEnglish ? "View Project" : "Zobacz Projekt";
-      const customText = card.getAttribute("data-cursor") || defaultText;
+      const customText =
+        (isEnglish && card.getAttribute("data-cursor-en")) ||
+        card.getAttribute("data-cursor") ||
+        defaultText;
 
       cursorBadge.textContent = customText;
       document.body.classList.add("hovered-badge");

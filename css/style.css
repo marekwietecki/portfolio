@@ -109,6 +109,12 @@ body,
   cursor: none !important;
 }
 
+/* width/height w HTML rezerwują miejsce (bez skoków układu); waga zero,
+   więc każda reguła z klasą dalej ustawia wysokość po swojemu */
+:where(img[width][height]) {
+  height: auto;
+}
+
 img {
   pointer-events: auto;
   -webkit-user-drag: none;
