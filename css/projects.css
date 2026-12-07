@@ -298,3 +298,14 @@ h3.asH4 {
   font-size: 1em;
   margin: 1.33em 0;
 }
+
+/* Początek sekcji nie chowa się pod nagłówkiem: ten sam odstęp dla linku
+   z # w adresie i dla spisu treści (nagłówek ma 120px, na telefonie 102px) */
+.projectContent section[id] {
+  scroll-margin-top: 128px;
+}
+@media (max-width: 794px) {
+  .projectContent section[id] {
+    scroll-margin-top: 104px;
+  }
+}

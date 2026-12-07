@@ -8,6 +8,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!sections.length || !navLinks.length) return;
 
+  // Link prosto do sekcji (adres z #): układ zmienia się jeszcze w trakcie
+  // przewijania, więc po załadowaniu dociągamy pozycję. Nie przy odświeżeniu
+  // ani cofaniu (przeglądarka sama przywraca miejsce) i nie wbrew użytkownikowi.
+  const hashTarget = location.hash && document.getElementById(location.hash.slice(1));
+  const navigation = performance.getEntriesByType("navigation")[0];
+  if (hashTarget && navigation?.type === "navigate") {
+    let userMoved = false;
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach((type) =>
+      window.addEventListener(type, () => (userMoved = true), { once: true, passive: true })
+    );
+    const settle = () => {
+      if (!userMoved) hashTarget.scrollIntoView({ block: "start", behavior: "instant" });
+    };
+    window.addEventListener("load", () => {
+      settle();
+      setTimeout(settle, 700);
+    });
+  }
+
   // 1. Ukrywanie nawigacji po wjechaniu w sekcję footer (IntersectionObserver)
   if (footer && floatingNav) {
     const observer = new IntersectionObserver(
@@ -84,10 +103,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const target = document.getElementById(targetId);
 
       if (target) {
-        window.scrollTo({
-          top: target.offsetTop - 104,
-          behavior: "smooth",
-        });
+        // odstęp pod nagłówkiem daje scroll-margin-top z css/projects.css
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
       }
 
       if (floatingNav && floatingNav.classList.contains("open")) {
