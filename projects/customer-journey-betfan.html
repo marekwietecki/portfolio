@@ -147,7 +147,7 @@
       }
 
       .cjmStepNumber {
-        font-size: 11px;
+        font-size: 12px;
         font-weight: 700;
         color: var(--accent, #1e6ed6);
         text-transform: uppercase;
@@ -271,7 +271,7 @@
 
       .cjmDetailsGrid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
         gap: 16px;
       }
 
@@ -288,6 +288,37 @@
         display: flex;
         align-items: center;
         gap: 8px;
+      }
+
+      /* telefon: mniej zagnieżdżonych odstępów, więcej miejsca na treść */
+      @media (max-width: 560px) {
+        .cjmContainer {
+          padding: 16px;
+        }
+        .cjmDetailsCard {
+          padding: 16px;
+        }
+        .cjmActionTitle {
+          font-size: 18px;
+        }
+        .cjmEmotionBox {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+        .cjmBox {
+          padding: 14px;
+        }
+        .cjmInteractiveWrapper {
+          gap: 8px;
+        }
+        .cjmNavBtn {
+          flex-shrink: 0;
+        }
+        .phoneMockupImage {
+          flex-shrink: 1;
+          min-width: 0;
+        }
       }
     </style>
     <script src="../js/translations.js"></script>
@@ -489,7 +520,7 @@
               poster="../assets/projects/customer-journey-betfan/betfan.png"
               data-i18n="[aria-label]projects_betfan_img_alt"
               aria-label="Okładka projektu Customer Journey & Gamifies Loyalty dla Betfan"
-              style="width: 88%; border-radius: 32px; margin-top: 40px; display: block"
+              style="width: 88%; border-radius: 32px; margin: 40px auto 0; display: block"
             >
               <source
                 src="../assets/projects/customer-journey-betfan/betfan_motion.webm"
@@ -947,7 +978,7 @@
         >
       </div>
       <button class="floatingNavToggle" id="floatingNavToggle">
-        <span data-i18n="projects_betfan_floatnav_toggle">Spis treści</span>
+        <span class="floatingNavLabel" data-i18n="projects_betfan_floatnav_toggle">Spis treści</span>
         <i class="fa-solid fa-chevron-up floatingNavArrow"></i>
       </button>
     </nav>
@@ -1211,12 +1242,15 @@
           card.classList.toggle("active", i === index);
         });
 
-        // Przewinięcie slidera do aktywnego elementu
-        if (cards[index]) {
-          cards[index].scrollIntoView({
+        // Przewinięcie samego slidera (scrollIntoView ruszał też całą stronę,
+        // przez co po wejściu lądowało się w środku case study)
+        const slider = document.getElementById("cjmSlider");
+        if (slider && cards[index]) {
+          const card = cards[index].getBoundingClientRect();
+          const box = slider.getBoundingClientRect();
+          slider.scrollBy({
+            left: card.left - box.left - (box.width - card.width) / 2,
             behavior: "smooth",
-            block: "nearest",
-            inline: "center",
           });
         }
 

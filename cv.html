@@ -421,6 +421,17 @@
         font-family: "Outfit", sans-serif;
       }
 
+      /* węższe ekrany: jeden język w wierszu (tylko ekran, wydruk bez zmian) */
+      @media screen and (max-width: 800px) {
+        .languages-list {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .lang-sep {
+          display: none;
+        }
+      }
+
       /* ---------- DOŚWIADCZENIE / WYKSZTAŁCENIE ---------- */
 
       .entry-list {

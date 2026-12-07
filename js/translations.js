@@ -4848,6 +4848,13 @@ function switchLanguage(lang) {
       btn.classList.remove("active");
     }
   });
+
+  // licznik w lightboxie ("Image 4 of 20") w języku strony
+  if (window.lightbox && window.lightbox.option) {
+    window.lightbox.option({
+      albumLabel: lang === "en" ? "Image %1 of %2" : "Zdjęcie %1 z %2",
+    });
+  }
 }
 
 // Link z ?language=en (albo ?lang=...) ustawia język od razu przy wejściu,

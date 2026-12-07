@@ -44,6 +44,26 @@
   width: 100%;
 }
 
+/* Media węższe niż kolumna (82-92%) stoją na jej środku.
+   "body" podbija wagę ponad skróty "margin" w stylach poszczególnych stron. */
+body
+  :is(
+    .gradientBackground,
+    .projectCover,
+    .imageFigure,
+    .processPhoto,
+    .beforeAfterGrid,
+    .statGrid,
+    .insightGrid
+  ) {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body img.processPhoto {
+  display: block;
+}
+
 /* ========================================================
    FLOATING BOTTOM NAVIGATION (RESPONSIVE & UNIVERSAL)
    ======================================================== */
