@@ -89,9 +89,9 @@ const translations = {
     project_monexo_media_8: "Walidacja podstawowych flow",
     project_monexo_media_9: "Priorytetyzacja kluczowych funkcji",
     project_monexo_media_10: "Ulepszenie Komunikacji Kursu Walut",
-    project_monexo_media_11: "Ulepszenie Komunikacji Kosztów Transackji",
+    project_monexo_media_11: "Ulepszenie Komunikacji Kosztów Transakcji",
     project_monexo_media_12: "Poprawa Widoczności Linków na Ekranie Głównym",
-    project_monexo_media_13: "Poprawa Intuciyjności Menu",
+    project_monexo_media_13: "Poprawa Intuicyjności Menu",
     project_monexo_media_14: "Finalne Jasne Ekrany cz.1",
     project_monexo_media_15: "Finalne Jasne Ekrany cz.2",
     project_monexo_media_16: "Finalne Ciemne Ekrany cz.1",
@@ -534,7 +534,7 @@ const translations = {
     projects_title: "Moje Projekty",
     projects_monexo_title: "Monexo aplikacja mobilna",
     projects_monexo_subtitle:
-      "Jak wypełniłem lukę na rynku internetowej wymiany walut tworząc prostą aplikację z transaparentnym podejściem?",
+      "Jak wypełniłem lukę na rynku internetowej wymiany walut tworząc prostą aplikację z transparentnym podejściem?",
     projects_planetroad_website_title: "Strona Internetowa PlanetRoad",
     projects_planetroad_website_subtitle:
       "Jak przebudowałem stronę firmową, aby umożliwiła klientom poznanie pełnej oferty i doświadczenia PlanetRoad?",
@@ -569,7 +569,7 @@ const translations = {
     projects_betfan_methodology_val:
       "Design Thinking — mapowanie Customer Journey, identyfikacja punktów drop-offu oraz projektowanie mechanizmów retencji przy użyciu framework'a Octalisys i motywacji w oparciu o pętle nawyków (Habit Loop) i wskaźniki biznesowe (KPI).",
     projects_betfan_img_alt:
-      "Okładka projektu Customer Journey & Gamifies Loyalty dla Betfan",
+      "Okładka projektu Customer Journey & Gamified Loyalty dla Betfan",
 
     projects_betfan_context_title: "Kontekst",
     projects_betfan_context_desc:
@@ -879,6 +879,10 @@ const translations = {
       "Trafiłeś? W realu część użytkowników klikała adres firmy, myśląc, że to koszyk.",
     projects_wkdzik_clarity_click_after:
       "Dokładnie tak — teraz trudno się pomylić.",
+    projects_wkdzik_clarity_address_before:
+      "To był adres firmy, nie przycisk zakupu. W realu część użytkowników myliła się tak samo.",
+    projects_wkdzik_clarity_address_after:
+      "To adres firmy. Przycisk zakupu to ten wyróżniony poniżej.",
 
     projects_wkdzik_impact_title: "Potencjalny efekt wdrożenia",
     projects_wkdzik_impact_desc:
@@ -1135,9 +1139,68 @@ const translations = {
     project_web_zpn_iter10_p1:
       "Oprócz samych liczb z Lighthouse zadbałem o pełną zgodność cookies z RODO — realne blokowanie Google Analytics i Ads do momentu wyrażenia zgody oraz aktualną politykę prywatności — a także o poprawki dostępności: opisy alternatywne przy linkach i lepszy kontrast menu.",
 
-    project_web_zpn_iter11_heading: "W budowie: Brand Book",
-    project_web_zpn_iter11_p1:
-      "Równolegle tworzę pełny brand book marki. Prace czekają obecnie na finalne czcionki od graficzki, po otrzymaniu których dokument zostanie dokończony.",
+    zpbb_alt_2: "Spis treści brand booka",
+    zpbb_alt_3: "Strona „O marce” z opisem działalności i oferty",
+    zpbb_alt_4: "Hasło marki zapisane błękitnym, akcentowym fontem",
+    zpbb_alt_6: "Minimalna i optymalna wielkość logo oraz przestrzeń bezpieczna",
+    zpbb_alt_8: "Różowe ikony liniowe i wzór tła z psich łap",
+    zpbb_alt_9: "Fonty marki: Nunito i Fresh Juice",
+    zpbb_alt_10: "Wartości marki i ton wypowiedzi",
+    zpbb_alt_11: "Zdjęcia behawiorystki z psami w studiu i we wnętrzach",
+    zpbb_alt_12: "Zdjęcia z psami w plenerze, wśród kwitnących drzew i na łące",
+    zpbb_alt_15: "Cztery sekcje strony internetowej marki",
+    zpbb_color_FDF7F8: "Różany puch",
+    zpbb_color_F3F9FC: "Poranna mgła",
+    zpbb_color_FFFFFF: "Czysta biel",
+    zpbb_pal_bg: "Tła",
+    zpbb_color_FAD2DF: "Wata cukrowa",
+    zpbb_color_F7ADC6: "Kwiat wiśni",
+    zpbb_color_C5DFEB: "Pogodne niebo",
+    zpbb_color_9DCADF: "Niezapominajka",
+    zpbb_color_D3D3D3: "Srebrna sierść",
+    zpbb_color_A6A6A6: "Merle",
+    zpbb_pal_accent: "Akcenty",
+    zpbb_color_CF829A: "Psia róża",
+    zpbb_color_A6576E: "Wrzos",
+    zpbb_color_56829B: "Jezioro",
+    zpbb_color_0E3A56: "Granat nocy",
+    zpbb_color_696969: "Grafit",
+    zpbb_color_404040: "Psi nosek",
+    zpbb_pal_text: "Teksty",
+    zpbb_intro: "Księga marki certyfikowanej behawiorystki i trenerki psów Kasi Kołodziejczyk, działającej w Warszawie i okolicach. Zbiera na 15 stronach to, co sprawia, że marka wygląda i brzmi tak samo na stronie, w social mediach i na materiałach.",
+    zpbb_scope_label: "Zawartość:",
+    zpbb_scope_value: "o marce, logo, paleta barw, symbole, typografia, ton marki, fotografie, wizualizacje",
+    zpbb_logo_label: "Logo:",
+    zpbb_logo_value: "autorstwa @moviedogdesign",
+    zpbb_pdf_link: "Otwórz PDF (7 MB)",
+    zpbb_case_link: "Case study strony",
+    zpbb_about_title: "O marce",
+    zpbb_about_p1: "Marka obejmuje treningi indywidualne, zajęcia dla szczeniąt, konsultacje behawioralne, sesje online i spacery socjalizacyjne. Wszystko opiera się na metodach bezawersyjnych.",
+    zpbb_about_p2: "Hasło marki: „Nie chodzi o to, żeby naprawić psa, chodzi o to, żebyście się zrozumieli”.",
+    zpbb_logo_title: "Logo",
+    zpbb_logo_p1: "Obok pełnego znaku są trzy warianty: sam napis, wersja na stronę internetową i favicon.",
+    zpbb_logo_p2: "Minimalna wielkość to 64×64 px, optymalna 240×240 px. Przestrzeń bezpieczna wynosi 15% wysokości i 17% szerokości znaku.",
+    zpbb_pal_title: "Paleta barw",
+    zpbb_pal_p1: "Piętnaście kolorów z własnymi nazwami, podzielonych według zastosowania.",
+    zpbb_type_title: "Symbole i typografia",
+    zpbb_type_p1: "Ikony pochodzą z zestawu Lucide, a tło uzupełnia wzór z psich łap.",
+    zpbb_type_p2: "Podstawowy font to Nunito, akcentowy to Fresh Juice.",
+    zpbb_voice_title: "Ton marki",
+    zpbb_values_label: "Wartości:",
+    zpbb_values: "empatia, metody bezawersyjne, indywidualne podejście.",
+    zpbb_tone_label: "Ton wypowiedzi:",
+    zpbb_tone: "ciepły, wspierający, profesjonalny.",
+    zpbb_photo_title: "Fotografie i wizualizacje",
+    zpbb_photo_p1: "Zdjęcia ze studia, wnętrz i pleneru, a do tego marka w użyciu: chustka dla psa, napis na ścianie i strona internetowa.",
+    zpbb_loop_label: "Zobacz, jak marka działa na stronie:",
+    zpbb_loop_link: "Strona Z Psiego Na Nasze",
+    zpbb_nav_start: "Okładka",
+    zpbb_nav_colors: "Kolory",
+    zpbb_nav_type: "Typografia",
+    zpbb_nav_photo: "Fotografie",
+    project_web_zpn_bb_title: "Brand Book",
+    project_web_zpn_bb_p1: "Równolegle ze stroną powstał pełny brand book marki: zasady użycia logo, paleta barw, symbole, typografia, ton komunikacji, fotografie i wizualizacje.",
+    project_web_zpn_bb_link: "Zobacz brand book →",
 
     project_web_zpn_final_p_1:
       "✅ Zredukowałem roczny koszt utrzymania strony 3-krotnie — budżet starczający wcześniej na rok teraz starcza na 3 lata hostingu i domeny.",
@@ -1161,9 +1224,6 @@ const translations = {
       "Stronę w pełnym wymiarze można zobaczyć pod linkiem",
 
     project_web_zpn_after_h3_1: "Następne Kroki",
-    project_web_zpn_after_p_1_b: "3️⃣ Dokończenie Brand Booka",
-    project_web_zpn_after_p_1:
-      "– po otrzymaniu finalnych czcionek od graficzki dopracuję kompletny dokument identyfikacji wizualnej marki.",
     project_web_zpn_after_p_2_b: "3️⃣ Landing page dla kolejnych usług",
     project_web_zpn_after_p_2:
       "– dedykowane strony docelowe dla pozostałych usług z oferty, na wzór strony konsultacji szczeniaczkowej.",
@@ -1326,7 +1386,7 @@ const translations = {
     offer_interfaces_list_1: "Aplikacje mobilne i webowe",
     offer_interfaces_list_2: "Landing pages zoptymalizowane pod konwersję",
     offer_interfaces_list_3: "Interaktywne, klikalne prototypy high-fidelity",
-    offer_interfaces_list_4: "Praca na Design Systemamach",
+    offer_interfaces_list_4: "Praca na Design Systemach",
     offer_example_label: "Przykładowy projekt:",
     offer_interfaces_example: "Aplikacja Mobilna Monexo ➚",
     offer_strategy_example: "Customer Journey Betfan ➚",
@@ -1525,7 +1585,7 @@ const translations = {
       ", dostosowany do szybkiego i częstego użycia.",
     project_app_monexo_research_title: "Badania i Wnioski",
     project_app_monexo_market_title:
-      "Czy ludzie potrzbują naszego produktu? - Analiza rynku i trendów branżowych",
+      "Czy ludzie potrzebują naszego produktu? - Analiza rynku i trendów branżowych",
     project_app_monexo_market_p1_part1:
       "Przeanalizowałem rynek i trendy w branży, przeglądając raporty oraz topowe aplikacje, aby zrozumieć, czego naprawdę potrzebują użytkownicy. Zauważyłem, że przy rosnących wymaganiach użytkowników ",
     project_app_monexo_market_p1_b:
@@ -1665,12 +1725,12 @@ const translations = {
     project_app_monexo_iter3_p3:
       "Przeprowadziłem walidację komunikatów systemowych, aby sprawdzić, czy są zrozumiałe dla użytkowników. Testy wykazały, że techniczne i niejednoznaczne komunikaty wprowadzały dezorientację i obawy przed błędnym wykonaniem operacji.",
     project_app_monexo_fig_iter3_1: "Ulepszenie Komunikacji Kursu Walut",
-    project_app_monexo_fig_iter3_2: "Ulepszenie Komunikacji Kosztów Transackji",
+    project_app_monexo_fig_iter3_2: "Ulepszenie Komunikacji Kosztów Transakcji",
     project_app_monexo_fig_iter3_3:
       "Poprawa Widoczności Linków na Ekranie Głównym",
     project_app_monexo_iter3_nav_opt:
       "Dodatkowo zoptymalizowałem nawigację pod najczęstszy scenariusz użycia (sprawdzenie kursu → doładowanie → wymiana), skracając czas realizacji celu poprzez ustawienie kart w kolejności najczęściej powtarzanego flow. Oraz podmieniłem niektóre ikony na bardziej intuicyjne odpowiedniki tak, aby użytkownik jeszcze szybciej i łatwiej dostawał się w porządane miejsce.",
-    project_app_monexo_fig_iter3_4: "Poprawa Intuciyjności Menu",
+    project_app_monexo_fig_iter3_4: "Poprawa Intuicyjności Menu",
     project_app_monexo_iter3_effect:
       "Efekt: użytkownicy czują większą kontrolę nad procesem i zaufanie do aplikacji, co przekłada się na płynniejsze i pewniejsze korzystanie z funkcji wymiany walut.",
     project_app_monexo_final_title: "Efekt Końcowy",
@@ -1770,7 +1830,7 @@ const translations = {
       " zarysowała mi obraz tego, jak miałaby wyglądać strona firmy. PlanetRoad skupia się głównie na ",
     project_web_planetroad_research_p2_bold2: "współpracy B2B",
     project_web_planetroad_research_p2_text2:
-      " - (np. Developerami) oraz jednostkami samorządowymi. Dlatego priorytetem jest profesjonalizm, oraz budowanie zaufania do marki i zwiększania jej wiarygodności. Sam CEO dał mi również kilka swoich pomysłów odnośnie informacji, które chciałby posiadać na stronie oraz klika użytecznych linków do dolnej nawigacji strony które mogłem później wkomponować w projekt.",
+      " - (np. Developerami) oraz jednostkami samorządowymi. Dlatego priorytetem jest profesjonalizm, oraz budowanie zaufania do marki i zwiększania jej wiarygodności. Sam CEO dał mi również kilka swoich pomysłów odnośnie informacji, które chciałby posiadać na stronie oraz kilka użytecznych linków do dolnej nawigacji strony które mogłem później wkomponować w projekt.",
     project_web_planetroad_research_p3_lead: "Następnie przeprowadziłem",
     project_web_planetroad_research_p3_bold: "analizę konkurencji",
     project_web_planetroad_research_p3_text:
@@ -3432,6 +3492,10 @@ const translations = {
       "Got it right? In reality, some users clicked the company address thinking it was the cart button.",
     projects_wkdzik_clarity_click_after:
       "Exactly — now it's hard to get it wrong.",
+    projects_wkdzik_clarity_address_before:
+      "That was the company address, not the buy button. Some real users made the same mistake.",
+    projects_wkdzik_clarity_address_after:
+      "That's the company address. The buy button is the highlighted one below.",
 
     projects_wkdzik_impact_title: "Potential impact of implementation",
     projects_wkdzik_impact_desc:
@@ -3682,9 +3746,68 @@ const translations = {
     project_web_zpn_iter10_p1:
       "Beyond the Lighthouse numbers, I made sure cookies were fully GDPR-compliant — genuinely blocking Google Analytics and Ads until consent, plus an up-to-date privacy policy — along with accessibility fixes: alt text on links and better menu contrast.",
 
-    project_web_zpn_iter11_heading: "In progress: Brand Book",
-    project_web_zpn_iter11_p1:
-      "In parallel, I'm building out the brand's full brand book. Work is currently on hold pending final fonts from the graphic designer, after which the document will be finished.",
+    zpbb_alt_2: "Brand book table of contents",
+    zpbb_alt_3: "The \"About the brand\" page describing the business and its services",
+    zpbb_alt_4: "The brand tagline set in the pale blue accent font",
+    zpbb_alt_6: "Minimum and optimal logo size and clear space",
+    zpbb_alt_8: "Pink line icons and a paw-print background pattern",
+    zpbb_alt_9: "Brand fonts: Nunito and Fresh Juice",
+    zpbb_alt_10: "Brand values and tone of voice",
+    zpbb_alt_11: "Photos of the behaviourist with dogs in a studio and indoors",
+    zpbb_alt_12: "Outdoor photos with dogs, among blossoming trees and on a meadow",
+    zpbb_alt_15: "Four sections of the brand website",
+    zpbb_color_FDF7F8: "Rose fluff",
+    zpbb_color_F3F9FC: "Morning mist",
+    zpbb_color_FFFFFF: "Pure white",
+    zpbb_pal_bg: "Backgrounds",
+    zpbb_color_FAD2DF: "Candy floss",
+    zpbb_color_F7ADC6: "Cherry blossom",
+    zpbb_color_C5DFEB: "Clear sky",
+    zpbb_color_9DCADF: "Forget-me-not",
+    zpbb_color_D3D3D3: "Silver coat",
+    zpbb_color_A6A6A6: "Merle",
+    zpbb_pal_accent: "Accents",
+    zpbb_color_CF829A: "Dog rose",
+    zpbb_color_A6576E: "Heather",
+    zpbb_color_56829B: "Lake",
+    zpbb_color_0E3A56: "Night navy",
+    zpbb_color_696969: "Graphite",
+    zpbb_color_404040: "Dog nose",
+    zpbb_pal_text: "Text",
+    zpbb_intro: "The brand book for Kasia Kołodziejczyk, a certified dog behaviourist and trainer working in and around Warsaw. In 15 pages it gathers what makes the brand look and sound the same on the website, on social media and on printed materials. The book itself is in Polish.",
+    zpbb_scope_label: "Contents:",
+    zpbb_scope_value: "brand story, logo, colour palette, symbols, typography, brand voice, photography, mockups",
+    zpbb_logo_label: "Logo:",
+    zpbb_logo_value: "by @moviedogdesign",
+    zpbb_pdf_link: "Open the PDF (7 MB)",
+    zpbb_case_link: "Website case study",
+    zpbb_about_title: "About the brand",
+    zpbb_about_p1: "The services are one-to-one training, puppy classes, behavioural consultations, online sessions and socialisation walks, all based on non-aversive methods.",
+    zpbb_about_p2: "The tagline, in translation: “It’s not about fixing the dog, it’s about the two of you understanding each other.”",
+    zpbb_logo_title: "Logo",
+    zpbb_logo_p1: "Besides the full mark there are three variants: wordmark only, a website version and a favicon.",
+    zpbb_logo_p2: "The minimum size is 64×64 px and the optimal one 240×240 px. Clear space is 15% of the mark’s height and 17% of its width.",
+    zpbb_pal_title: "Colour palette",
+    zpbb_pal_p1: "Fifteen colours, each with its own name, grouped by use.",
+    zpbb_type_title: "Symbols and typography",
+    zpbb_type_p1: "Icons come from the Lucide set, and a paw-print pattern completes the backgrounds.",
+    zpbb_type_p2: "Nunito is the primary font and Fresh Juice the accent one.",
+    zpbb_voice_title: "Brand voice",
+    zpbb_values_label: "Values:",
+    zpbb_values: "empathy, non-aversive methods, an individual approach.",
+    zpbb_tone_label: "Tone of voice:",
+    zpbb_tone: "warm, supportive, professional.",
+    zpbb_photo_title: "Photography and mockups",
+    zpbb_photo_p1: "Studio, indoor and outdoor photos, followed by the brand in use: a dog bandana, wall lettering and the website.",
+    zpbb_loop_label: "See the brand at work on the website:",
+    zpbb_loop_link: "Z Psiego Na Nasze website",
+    zpbb_nav_start: "Cover",
+    zpbb_nav_colors: "Colours",
+    zpbb_nav_type: "Typography",
+    zpbb_nav_photo: "Photography",
+    project_web_zpn_bb_title: "Brand Book",
+    project_web_zpn_bb_p1: "Alongside the website I put together the brand’s full brand book: logo usage rules, colour palette, symbols, typography, tone of voice, photography and mockups.",
+    project_web_zpn_bb_link: "See the brand book →",
 
     project_web_zpn_final_p_1:
       "✅ Cut the site's annual running cost 3x — a budget that used to cover one year now covers 3 years of hosting and the domain.",
@@ -3707,9 +3830,6 @@ const translations = {
     project_web_zpn_final_link_text: "You can see the full site at",
 
     project_web_zpn_after_h3_1: "Next Steps",
-    project_web_zpn_after_p_1_b: "3️⃣ Finish the Brand Book",
-    project_web_zpn_after_p_1:
-      "– once I receive the final fonts from the graphic designer, I'll complete the full brand identity document.",
     project_web_zpn_after_p_2_b: "3️⃣ Landing pages for more services",
     project_web_zpn_after_p_2:
       "– dedicated landing pages for the remaining services, following the puppy consultation page as a model.",

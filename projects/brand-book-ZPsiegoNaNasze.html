@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <!-- Google Tag Manager 
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-KP2BLH2V');
+    </script>
+     End Google Tag Manager -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-5WEZ1GN7W6"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      // Zgoda: domyślnie brak, chyba że odwiedzający zaakceptował ją wcześniej.
+      // Odczyt jest tu (przed gtag("config")), żeby pierwszy page_view miał
+      // właściwy stan zgody. Kliknięcia banera obsługuje js/cookie.js.
+      var savedConsent = "denied";
+      try {
+        if (localStorage.getItem("cookieConsent") === "accepted") {
+          savedConsent = "granted";
+        }
+      } catch (e) {}
+      gtag("consent", "default", {
+        ad_storage: savedConsent,
+        analytics_storage: savedConsent,
+        ad_user_data: savedConsent,
+        ad_personalization: savedConsent,
+      });
+
+      gtag("js", new Date());
+
+      // GA4
+      gtag("config", "G-5WEZ1GN7W6");
+
+      // Google Ads
+      gtag("config", "AW-17997930573");
+    </script>
+    <!-- CLARITY (wyłączone: brak sygnału zgody; przy przywróceniu dodać clarity("consentv2") w cookie.js)
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "xpif7gh2qb");
+    </script>
+    -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brand Book Z Psiego Na Nasze | Marek Wietecki</title>
+    <meta
+      name="description"
+      content="Brand book marki Z Psiego Na Nasze: zasady użycia logo, paleta barw, symbole, typografia, ton komunikacji, fotografie i wizualizacje."
+    />
+    <link rel="canonical" href="https://marekwietecki.pl/projects/brand-book-ZPsiegoNaNasze.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Marek Wietecki" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="Brand Book Z Psiego Na Nasze | Marek Wietecki" />
+    <meta property="og:description" content="Brand book marki Z Psiego Na Nasze: zasady użycia logo, paleta barw, symbole, typografia, ton komunikacji, fotografie i wizualizacje." />
+    <meta property="og:url" content="https://marekwietecki.pl/projects/brand-book-ZPsiegoNaNasze.html" />
+    <meta property="og:image" content="https://marekwietecki.pl/assets/og/zpsiegonanasze.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Strona internetowa Z Psiego Na Nasze" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Brand Book Z Psiego Na Nasze | Marek Wietecki" />
+    <meta name="twitter:description" content="Brand book marki Z Psiego Na Nasze: zasady użycia logo, paleta barw, symbole, typografia, ton komunikacji, fotografie i wizualizacje." />
+    <meta name="twitter:image" content="https://marekwietecki.pl/assets/og/zpsiegonanasze.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/brand/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/brand/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/brand/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content="MW Design" />
+    <link rel="manifest" href="/assets/brand/site.webmanifest" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/projects.css" />
+    <style>
+      /* Brand book: układ stron i palety; reszta z projects.css */
+      .projectContent h2 { padding-top: 8vh; margin-bottom: 1.5vh; }
+      .projectContent h3 { margin: 3vh 0 1.5vh; }
+      .projectContent p + p { margin-top: 1vh; }
+      .bookHero { padding-top: 8vh; }
+      .bookBrand { font-size: 18px; }
+      .bookHero h1 { margin-top: 8px; }
+      .bookLead { margin: 2vh 0 3vh; }
+      .bookLinks { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 2vh; }
+      .siteLink { display: inline-block; padding: 8px 0; color: var(--accent-text); font-weight: 600; text-decoration: underline; }
+      .siteLink:hover { opacity: 0.75; }
+
+      .bookPages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 3vh; }
+      .bookPage { display: block; border-radius: 12px; }
+      .bookPage img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-subtle); transition: border-color 0.2s ease; }
+      .bookPage:hover img { border-color: var(--accent); }
+      .bookPageWide { grid-column: 1 / -1; }
+      .bookHero > .bookPage { margin-top: 3vh; }
+
+      .palette { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 12px; margin: 0; padding: 0; list-style: none; }
+      .palette li { display: flex; flex-direction: column; }
+      .swatch { height: 56px; margin-bottom: 8px; border-radius: 12px; border: 1px solid var(--border-subtle); }
+      .swatchName { font-size: 14px; }
+      .swatchHex { font-size: 12px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+      @media (max-width: 740px) {
+        h1 { font-size: 32px; }
+        .bookPages { grid-template-columns: minmax(0, 1fr); }
+        .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .swatchName { font-size: 12px; overflow-wrap: anywhere; }
+      }
+    </style>
+    <script src="../js/translations.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/audience.js"></script>
+  </head>
+  <body data-project-title="Brand Book Z Psiego Na Nasze">
+    <!-- HEADER (NAV) -->
+    <header>
+      <div class="headerNav">
+        <a class="headerLink" href="/index.html">
+          <!-- marekwietecki           style="font-size: clamp(0.6rem, calc(0.75vw + 1.05rem), 1.65rem)"
+-->
+          <img
+            src="/assets/brand/mw_logo_2.0.png"
+            alt="Logo MW Design - Marek Wietecki"
+            class="logo"
+          />
+        </a>
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+      <div class="headerLinks">
+        <a class="headerLink" href="/oferta.html" data-i18n="nav_offer" data-business-href="/oferta.html" data-recruiter-href="/index.html#projects"
+          >Oferta</a
+        >
+        <a class="headerLink" href="/o-mnie.html" data-i18n="nav_about"
+          >O Mnie</a
+        >
+        <a class="headerCta" href="/oferta.html#form" data-i18n="nav_cta"
+          >Umów konsultację</a
+        >
+        <div class="settings-dropdown-wrapper">
+          <!-- Przycisk z wybraną przez Ciebie ikonką -->
+          <button
+            class="settings-toggle-btn"
+            id="settingsToggle"
+            data-i18n="[aria-label]common_settings_aria"
+            aria-label="Ustawienia"
+            aria-expanded="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-settings2-icon lucide-settings-2"
+            >
+              <path d="M14 17H5" />
+              <path d="M19 7h-9" />
+              <circle cx="17" cy="17" r="3" />
+              <circle cx="7" cy="7" r="3" />
+            </svg>
+          </button>
+
+          <!-- Rozwijana chmurka ze starymi komponentami -->
+          <div class="settings-dropdown" id="settingsDropdown">
+            <!-- 1. Twoje flagi -->
+            <div class="lang-switcher">
+              <button
+                class="lang-btn"
+                data-lang="pl"
+                onclick="switchLanguage('pl')"
+              >
+                🇵🇱
+              </button>
+              <button
+                class="lang-btn"
+                data-lang="en"
+                onclick="switchLanguage('en')"
+              >
+                🇬🇧
+              </button>
+            </div>
+
+            <div class="settings-divider"></div>
+
+            <!-- Twoja ścieżka: dla firm / dla rekrutera -->
+            <div class="audience-switcher">
+              <button
+                class="audience-btn"
+                data-audience="business"
+                data-i18n="settings_audience_business"
+                onclick="setAudience('business')"
+              >
+                Dla biznesu
+              </button>
+              <button
+                class="audience-btn"
+                data-audience="recruiter"
+                data-i18n="settings_audience_recruiter"
+                onclick="setAudience('recruiter')"
+              >
+                Dla rekrutera
+              </button>
+            </div>
+
+            <div class="settings-divider"></div>
+
+            <!-- 2. Twój przełącznik motywu -->
+            <label class="theme-switch" data-i18n="[aria-label]common_theme_aria" aria-label="Przełącz motyw">
+              <input type="checkbox" id="themeToggle" />
+              <span class="theme-switch-track">
+                <span class="theme-switch-thumb">
+                  <svg class="icon-sun" viewBox="0 0 24 24">
+                    <path
+                      d="M12 4V2M12 22v-2M4 12H2m20 0h-2M6.34 6.34 4.93 4.93m14.14 14.14-1.41-1.41M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      fill="none"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <svg class="icon-moon" viewBox="0 0 24 24">
+                    <path
+                      d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div id="scrollProgress" class="scroll-progress-bar"></div>
+
+    <section class="spaceX" id="spaceX"></section>
+    <div class="projectLayout">
+      <main class="projectContent">
+        <section id="o-projekcie" class="bookHero">
+          <span class="bookBrand">Z Psiego Na Nasze</span>
+          <h1>Brand Book</h1>
+          <p class="bookLead" data-i18n="zpbb_intro">Księga marki certyfikowanej behawiorystki i trenerki psów Kasi Kołodziejczyk, działającej w Warszawie i okolicach. Zbiera na 15 stronach to, co sprawia, że marka wygląda i brzmi tak samo na stronie, w social mediach i na materiałach.</p>
+          <p class="bookMeta"><b data-i18n="zpbb_scope_label">Zawartość:</b> <span data-i18n="zpbb_scope_value">o marce, logo, paleta barw, symbole, typografia, ton marki, fotografie, wizualizacje</span></p>
+          <p class="bookMeta"><b data-i18n="zpbb_logo_label">Logo:</b> <span data-i18n="zpbb_logo_value">autorstwa @moviedogdesign</span></p>
+          <p class="bookLinks">
+            <a class="siteLink" href="../assets/playground/zpsiegonanasze-brandbook.pdf" target="_blank" rel="noopener" data-i18n="zpbb_pdf_link">Otwórz PDF (7 MB)</a>
+            <a class="siteLink" href="strona-internetowa-ZPsiegoNaNasze.html" data-i18n="zpbb_case_link">Case study strony</a>
+          </p>
+          <a class="bookPage bookPageWide" href="../assets/playground/zpsiegonanasze-brandbook/01.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 1/15 - okładka" data-i18n="[data-title]playground_media_53">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/01.webp" width="1600" height="900" alt="Okładka brand booka Z Psiego Na Nasze z błękitno-różowym napisem" data-i18n="[alt]playground_media_2" />
+            </a>
+        </section>
+        <section id="o-marce">
+          <h2 data-i18n="zpbb_about_title">O marce</h2>
+          <p data-i18n="zpbb_about_p1">Marka obejmuje treningi indywidualne, zajęcia dla szczeniąt, konsultacje behawioralne, sesje online i spacery socjalizacyjne. Wszystko opiera się na metodach bezawersyjnych.</p>
+          <p data-i18n="zpbb_about_p2">Hasło marki: „Nie chodzi o to, żeby naprawić psa, chodzi o to, żebyście się zrozumieli”.</p>
+          <div class="bookPages">
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/02.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 2/15 - spis treści" data-i18n="[data-title]playground_media_54">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/02.webp" width="1600" height="900" loading="lazy" alt="Spis treści brand booka" data-i18n="[alt]zpbb_alt_2" />
+            </a>
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/03.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 3/15 - o marce" data-i18n="[data-title]playground_media_55">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/03.webp" width="1600" height="900" loading="lazy" alt="Strona „O marce” z opisem działalności i oferty" data-i18n="[alt]zpbb_alt_3" />
+            </a>
+            <a class="bookPage bookPageWide" href="../assets/playground/zpsiegonanasze-brandbook/04.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 4/15 - hasło marki" data-i18n="[data-title]playground_media_56">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/04.webp" width="1600" height="900" loading="lazy" alt="Hasło marki zapisane błękitnym, akcentowym fontem" data-i18n="[alt]zpbb_alt_4" />
+            </a>
+          </div>
+        </section>
+        <section id="logo">
+          <h2 data-i18n="zpbb_logo_title">Logo</h2>
+          <p data-i18n="zpbb_logo_p1">Obok pełnego znaku są trzy warianty: sam napis, wersja na stronę internetową i favicon.</p>
+          <p data-i18n="zpbb_logo_p2">Minimalna wielkość to 64×64 px, optymalna 240×240 px. Przestrzeń bezpieczna wynosi 15% wysokości i 17% szerokości znaku.</p>
+          <div class="bookPages">
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/05.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 5/15 - logo i warianty" data-i18n="[data-title]playground_media_57">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/05.webp" width="1600" height="900" loading="lazy" alt="Logo z psem i jego warianty: sam napis, wersja na stronę i favicon" data-i18n="[alt]playground_media_3" />
+            </a>
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/06.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 6/15 - wielkość logo i przestrzeń bezpieczna" data-i18n="[data-title]playground_media_58">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/06.webp" width="1600" height="900" loading="lazy" alt="Minimalna i optymalna wielkość logo oraz przestrzeń bezpieczna" data-i18n="[alt]zpbb_alt_6" />
+            </a>
+          </div>
+        </section>
+        <section id="kolory">
+          <h2 data-i18n="zpbb_pal_title">Paleta barw</h2>
+          <p data-i18n="zpbb_pal_p1">Piętnaście kolorów z własnymi nazwami, podzielonych według zastosowania.</p>
+          <h3 data-i18n="zpbb_pal_bg">Tła</h3>
+          <ul class="palette">
+            <li><span class="swatch" style="background: #FDF7F8"></span><span class="swatchName" data-i18n="zpbb_color_FDF7F8">Różany puch</span><span class="swatchHex">#FDF7F8</span></li>
+            <li><span class="swatch" style="background: #F3F9FC"></span><span class="swatchName" data-i18n="zpbb_color_F3F9FC">Poranna mgła</span><span class="swatchHex">#F3F9FC</span></li>
+            <li><span class="swatch" style="background: #FFFFFF"></span><span class="swatchName" data-i18n="zpbb_color_FFFFFF">Czysta biel</span><span class="swatchHex">#FFFFFF</span></li>
+          </ul>
+<h3 data-i18n="zpbb_pal_accent">Akcenty</h3>
+          <ul class="palette">
+            <li><span class="swatch" style="background: #FAD2DF"></span><span class="swatchName" data-i18n="zpbb_color_FAD2DF">Wata cukrowa</span><span class="swatchHex">#FAD2DF</span></li>
+            <li><span class="swatch" style="background: #F7ADC6"></span><span class="swatchName" data-i18n="zpbb_color_F7ADC6">Kwiat wiśni</span><span class="swatchHex">#F7ADC6</span></li>
+            <li><span class="swatch" style="background: #C5DFEB"></span><span class="swatchName" data-i18n="zpbb_color_C5DFEB">Pogodne niebo</span><span class="swatchHex">#C5DFEB</span></li>
+            <li><span class="swatch" style="background: #9DCADF"></span><span class="swatchName" data-i18n="zpbb_color_9DCADF">Niezapominajka</span><span class="swatchHex">#9DCADF</span></li>
+            <li><span class="swatch" style="background: #D3D3D3"></span><span class="swatchName" data-i18n="zpbb_color_D3D3D3">Srebrna sierść</span><span class="swatchHex">#D3D3D3</span></li>
+            <li><span class="swatch" style="background: #A6A6A6"></span><span class="swatchName" data-i18n="zpbb_color_A6A6A6">Merle</span><span class="swatchHex">#A6A6A6</span></li>
+          </ul>
+<h3 data-i18n="zpbb_pal_text">Teksty</h3>
+          <ul class="palette">
+            <li><span class="swatch" style="background: #CF829A"></span><span class="swatchName" data-i18n="zpbb_color_CF829A">Psia róża</span><span class="swatchHex">#CF829A</span></li>
+            <li><span class="swatch" style="background: #A6576E"></span><span class="swatchName" data-i18n="zpbb_color_A6576E">Wrzos</span><span class="swatchHex">#A6576E</span></li>
+            <li><span class="swatch" style="background: #56829B"></span><span class="swatchName" data-i18n="zpbb_color_56829B">Jezioro</span><span class="swatchHex">#56829B</span></li>
+            <li><span class="swatch" style="background: #0E3A56"></span><span class="swatchName" data-i18n="zpbb_color_0E3A56">Granat nocy</span><span class="swatchHex">#0E3A56</span></li>
+            <li><span class="swatch" style="background: #696969"></span><span class="swatchName" data-i18n="zpbb_color_696969">Grafit</span><span class="swatchHex">#696969</span></li>
+            <li><span class="swatch" style="background: #404040"></span><span class="swatchName" data-i18n="zpbb_color_404040">Psi nosek</span><span class="swatchHex">#404040</span></li>
+          </ul>
+          <div class="bookPages">
+            <a class="bookPage bookPageWide" href="../assets/playground/zpsiegonanasze-brandbook/07.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 7/15 - paleta barw" data-i18n="[data-title]playground_media_59">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/07.webp" width="1600" height="900" loading="lazy" alt="Paleta barw marki: tła, akcenty i kolory tekstów" data-i18n="[alt]playground_media_4" />
+            </a>
+          </div>
+        </section>
+        <section id="typografia">
+          <h2 data-i18n="zpbb_type_title">Symbole i typografia</h2>
+          <p data-i18n="zpbb_type_p1">Ikony pochodzą z zestawu Lucide, a tło uzupełnia wzór z psich łap.</p>
+          <p data-i18n="zpbb_type_p2">Podstawowy font to Nunito, akcentowy to Fresh Juice.</p>
+          <div class="bookPages">
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/08.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 8/15 - symbole" data-i18n="[data-title]playground_media_60">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/08.webp" width="1600" height="900" loading="lazy" alt="Różowe ikony liniowe i wzór tła z psich łap" data-i18n="[alt]zpbb_alt_8" />
+            </a>
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/09.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 9/15 - typografia" data-i18n="[data-title]playground_media_61">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/09.webp" width="1600" height="900" loading="lazy" alt="Fonty marki: Nunito i Fresh Juice" data-i18n="[alt]zpbb_alt_9" />
+            </a>
+          </div>
+        </section>
+        <section id="ton">
+          <h2 data-i18n="zpbb_voice_title">Ton marki</h2>
+          <p><b data-i18n="zpbb_values_label">Wartości:</b> <span data-i18n="zpbb_values">empatia, metody bezawersyjne, indywidualne podejście.</span></p>
+          <p><b data-i18n="zpbb_tone_label">Ton wypowiedzi:</b> <span data-i18n="zpbb_tone">ciepły, wspierający, profesjonalny.</span></p>
+          <div class="bookPages">
+            <a class="bookPage bookPageWide" href="../assets/playground/zpsiegonanasze-brandbook/10.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 10/15 - ton marki" data-i18n="[data-title]playground_media_62">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/10.webp" width="1600" height="900" loading="lazy" alt="Wartości marki i ton wypowiedzi" data-i18n="[alt]zpbb_alt_10" />
+            </a>
+          </div>
+        </section>
+        <section id="zdjecia">
+          <h2 data-i18n="zpbb_photo_title">Fotografie i wizualizacje</h2>
+          <p data-i18n="zpbb_photo_p1">Zdjęcia ze studia, wnętrz i pleneru, a do tego marka w użyciu: chustka dla psa, napis na ścianie i strona internetowa.</p>
+          <div class="bookPages">
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/11.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 11/15 - fotografie w domu i studiu" data-i18n="[data-title]playground_media_63">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/11.webp" width="1600" height="900" loading="lazy" alt="Zdjęcia behawiorystki z psami w studiu i we wnętrzach" data-i18n="[alt]zpbb_alt_11" />
+            </a>
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/12.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 12/15 - fotografie w plenerze" data-i18n="[data-title]playground_media_64">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/12.webp" width="1600" height="900" loading="lazy" alt="Zdjęcia z psami w plenerze, wśród kwitnących drzew i na łące" data-i18n="[alt]zpbb_alt_12" />
+            </a>
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/13.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 13/15 - wizualizacje z logo" data-i18n="[data-title]playground_media_65">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/13.webp" width="1600" height="900" loading="lazy" alt="Wizualizacje: pies w chustce z logo i napis marki na ścianie" data-i18n="[alt]playground_media_5" />
+            </a>
+            <a class="bookPage" href="../assets/playground/zpsiegonanasze-brandbook/14.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 14/15 - strona na laptopie" data-i18n="[data-title]playground_media_66">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/14.webp" width="1600" height="900" loading="lazy" alt="Strona internetowa marki na ekranie laptopa" data-i18n="[alt]playground_media_6" />
+            </a>
+            <a class="bookPage bookPageWide" href="../assets/playground/zpsiegonanasze-brandbook/15.webp" data-lightbox="zp-brandbook" data-title="Brand book Z Psiego Na Nasze 15/15 - sekcje strony" data-i18n="[data-title]playground_media_67">
+              <img src="../assets/playground/zpsiegonanasze-brandbook/15.webp" width="1600" height="900" loading="lazy" alt="Cztery sekcje strony internetowej marki" data-i18n="[alt]zpbb_alt_15" />
+            </a>
+          </div>
+        </section>
+        <section class="navLoopWrapper">
+          <span class="navLoop">
+            <span data-i18n="zpbb_loop_label">Zobacz, jak marka działa na stronie:</span>
+            <br />
+            <a class="loopLink" href="strona-internetowa-ZPsiegoNaNasze.html" data-i18n="zpbb_loop_link">Strona&nbsp;Z&nbsp;Psiego&nbsp;Na&nbsp;Nasze</a>
+          </span>
+        </section>
+      </main>
+      <nav class="floatingNav">
+        <button
+          class="floatingNavToggle"
+          aria-expanded="false"
+          data-i18n="[aria-label]common_toc_aria"
+          aria-label="Otwórz spis treści"
+        >
+          <span class="floatingNavLabel">Nawigacja</span>
+          <span class="floatingNavArrow"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-chevron-up-icon lucide-chevron-up"
+            >
+              <path d="m18 15-6-6-6 6" />
+            </svg>
+          </span>
+        </button>
+
+        <div class="floatingNavWrapper">
+          <a href="#o-projekcie" data-i18n="zpbb_nav_start">Okładka</a>
+          <a href="#o-marce" data-i18n="zpbb_about_title">O marce</a>
+          <a href="#logo" data-i18n="zpbb_logo_title">Logo</a>
+          <a href="#kolory" data-i18n="zpbb_nav_colors">Kolory</a>
+          <a href="#typografia" data-i18n="zpbb_nav_type">Typografia</a>
+          <a href="#ton" data-i18n="zpbb_voice_title">Ton marki</a>
+          <a href="#zdjecia" data-i18n="zpbb_nav_photo">Fotografie</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- COOKIES -->
+    <div id="cookie-banner" class="cookie-banner">
+      <div class="cookie-text" data-i18n="cookies_text">
+        🍪 Używam cookies do analizy ruchu i ciągłego ulepszania działania
+        strony.
+        <!--<a href="/privacy">Polityka prywatności</a>-->
+      </div>
+
+      <div class="cookie-buttons">
+        <button
+          id="accept-cookies"
+          class="cookie-btn primary"
+          data-i18n="cookies_primary_button"
+        >
+          Akceptuję
+        </button>
+        <button
+          id="decline-cookies"
+          class="cookie-btn secondary"
+          data-i18n="cookies_secondary_button"
+        >
+          Odrzucam
+        </button>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="logoWithLinks">
+        <a href="../index.html" class="logo-link">
+          <img
+            src="/assets/brand/mw_logo_white_2.0.png"
+            class="logo-monogram"
+            alt="Marek Wietecki Design Logo"
+          />
+        </a>
+        <div class="social-links">
+          <a
+            href="https://www.linkedin.com/in/marekwietecki/"
+            target="_blank"
+            class="social-icon" aria-label="LinkedIn"
+          >
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.behance.net/marekwietecki"
+            target="_blank"
+            class="social-icon" aria-label="Behance"
+          >
+            <i class="fab fa-behance" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.youtube.com/@marekwietecki"
+            target="_blank"
+            class="social-icon" aria-label="YouTube"
+          >
+            <i class="fab fa-youtube" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footerLinks">
+        <a class="navLinks" href="../index.html#top">
+          <span data-i18n="footer_link_main">&nbsp;Strona Główna</span>
+        </a>
+
+        <a class="navLinks" href="../index.html#projects">
+          <span data-i18n="footer_link_projects">&nbsp;Projekty</span>
+        </a>
+
+        <a class="navLinks" href="../creative.html">
+          <span data-i18n="footer_link_playground">&nbsp;Creative</span>
+        </a>
+
+        <a class="navLinks" href="../index.html#contact">
+          <span data-i18n="footer_link_contact">&nbsp;Kontakt</span>
+        </a>
+
+        <a
+          href="/cv.html"
+          class="navLinks"
+        >
+          <span data-i18n="footer_link_cv">CV</span>
+        </a>
+        <a class="navLinks" href="../polityka-prywatnosci.html">
+          <span data-i18n="footer_link_privacy">Polityka Prywatności</span>
+        </a>
+        <!-- testimonials -->
+      </div>
+      <div class="footerTexts">
+        <p class="footerText" data-i18n="footer_copyright">
+          © Marek Wietecki 2026. Treści chronione prawem autorskim.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const header = document.querySelector("header");
+      const spacex = document.querySelector(".spaceX");
+
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting) {
+            header.classList.add("headerShadow");
+          } else {
+            header.classList.add("headerShadow");
+          }
+        },
+        { threshold: 0.1 } // reaguje, gdy choć 10% hero jest widoczne
+      );
+
+      observer.observe(spacex);
+
+      /**/
+
+      function toggleMenu() {
+        const links = document.querySelector(".headerLinks");
+        links.classList.toggle("show");
+      }
+
+      /**/
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const header = document.querySelector("header");
+        const spacex = document.querySelector(".spaceX");
+
+        function updatePadding() {
+          const headerHeight = header.offsetHeight;
+          spacex.style.paddingTop = headerHeight * 1.18 + "px";
+        }
+
+        window.addEventListener("resize", updatePadding);
+        updatePadding(); // Uruchomienie przy załadowaniu strony
+
+        // Przykładowa logika, która zmienia wysokość nagłówka np. po kliknięciu
+        document
+          .querySelector(".menuToggle")
+          .addEventListener("click", function () {
+            header.classList.toggle("header-hidden");
+            updatePadding();
+          });
+      });
+    </script>
+
+    <!-- Scroll Reveal (fade-in przy wjeżdżaniu na ekran) -->
+    <script src="../js/reveal-elements.js"></script>
+    <script>
+      initRevealElements(
+        [
+          "main.projectContent > section > h1",
+          "main.projectContent > section > h2",
+          "main.projectContent > section > h3",
+          "main.projectContent > section > p",
+          "main.projectContent > section > .palette",
+          "main.projectContent > section > .bookPage",
+          ".bookPages > a",
+        ],
+        [".bookPages > a"]
+      );
+    </script>
+    <script src="../js/header.js"></script>
+    <script src="../js/title-typewriter.js"></script>
+    <script src="../js/project-progress.js"></script>
+    <script src="../js/project-nav.js"></script>
+    <script src="../js/settings.js"></script>
+    <script src="../js/cursor.js"></script>
+  </body>
+  <script src="../js/cookie.js"></script>
+</html>

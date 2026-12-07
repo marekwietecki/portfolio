@@ -580,7 +580,7 @@
         <a class="headerLink" href="/index.html">
           <img
             src="/assets/brand/mw_logo_2.0.png"
-            alt="Logo MW Desgin - Marek Wietecki"
+            alt="Logo MW Design - Marek Wietecki"
             class="logo"
           />
         </a>
@@ -1092,6 +1092,9 @@
               <div class="clarityScreen">
                 <div
                   class="clarityBlock clarityAddress"
+                  role="button"
+                  tabindex="0"
+                  onclick="tryClickAddress()"
                   data-i18n="projects_wkdzik_clarity_address"
                 >
                   WK sp. z o.o. — ul. Mszczonowska 13, 05-090 Janki
@@ -1504,6 +1507,20 @@
             : wkT(
                 "projects_wkdzik_clarity_click_after",
                 "Dokładnie tak — teraz trudno się pomylić."
+              );
+      }
+
+      function tryClickAddress() {
+        const state = document.getElementById("clarityDemo").dataset.state;
+        document.getElementById("clarityFeedback").textContent =
+          state === "before"
+            ? wkT(
+                "projects_wkdzik_clarity_address_before",
+                "To był adres firmy, nie przycisk zakupu. W realu część użytkowników myliła się tak samo."
+              )
+            : wkT(
+                "projects_wkdzik_clarity_address_after",
+                "To adres firmy. Przycisk zakupu to ten wyróżniony poniżej."
               );
       }
 
