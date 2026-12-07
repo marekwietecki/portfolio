@@ -125,7 +125,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <link rel="preload" as="image" href="assets/index/mw_happy.png" />
+    <link rel="preload" as="image" href="assets/index/mw_happy.webp" />
     <link rel="stylesheet" href="/css/style.css" />
     <style>
       /* ==========================================================================
@@ -1474,7 +1474,7 @@
       <div class="profilePicture">
         <img
           id="profileImg"
-          src="assets/index/mw_smile.png"
+          src="assets/index/mw_smile.webp"
           alt="Moje zdjęcie"
           class="profileImg"
         />
@@ -2298,17 +2298,17 @@
 
         // Preload obrazka w tle, żeby zmiana była natychmiastowa
         const happyImg = new Image();
-        happyImg.src = "assets/index/mw_happy.png";
+        happyImg.src = "assets/index/mw_happy.webp";
 
         let revertTimeout;
 
         // Obsługa kliknięcia - podmiana zdjęcia na 2 sekundy
         profileImg.addEventListener("click", () => {
-          profileImg.src = "assets/index/mw_happy.png";
+          profileImg.src = "assets/index/mw_happy.webp";
 
           clearTimeout(revertTimeout);
           revertTimeout = setTimeout(() => {
-            profileImg.src = "assets/index/mw_smile.png";
+            profileImg.src = "assets/index/mw_smile.webp";
           }, 2000);
         });
       });
