@@ -267,3 +267,17 @@ body img.processPhoto {
   color: var(--accent);
   opacity: 0.8;
 }
+
+/* "Ogranicz ruch" w systemie: tła w nagłówkach case studies stoją w miejscu */
+@media (prefers-reduced-motion: reduce) {
+  .gradientBackground,
+  .gradientBackground::before,
+  .gradientBackground::after {
+    animation: none !important;
+  }
+}
+
+/* listy w treści mają tę samą interlinię co akapity */
+main li {
+  line-height: 1.5;
+}

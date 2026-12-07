@@ -44,6 +44,22 @@
       requestAnimationFrame(updatePadding);
     };
   
+    // "Przejdź do treści": widoczny dopiero po naciśnięciu Tab
+    const main = document.querySelector("main");
+    if (main) {
+      if (!main.id) main.id = "content";
+      main.setAttribute("tabindex", "-1");
+      const skip = document.createElement("a");
+      skip.className = "skipLink";
+      skip.href = "#" + main.id;
+      skip.setAttribute("data-i18n", "common_skip_link");
+      skip.textContent =
+        localStorage.getItem("selectedLanguage") === "en"
+          ? "Skip to content"
+          : "Przejdź do treści";
+      document.body.prepend(skip);
+    }
+
     // Czytniki ekranu muszą wiedzieć, czy menu jest rozwinięte. Obserwujemy
     // klasę, więc działa też na stronie z własnym toggleMenu.
     const menuButton = document.getElementById("menuToggle");

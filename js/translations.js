@@ -1,6 +1,7 @@
 const translations = {
   pl: {
     // podpisy i opisy obrazków oraz etykiety dla czytników
+    common_skip_link: "Przejdź do treści",
     common_settings_aria: "Ustawienia",
     common_theme_aria: "Przełącz motyw",
     playground_media_1: "Wybrane strony brand booka Z Psiego Na Nasze",
@@ -2562,6 +2563,7 @@ const translations = {
   },
   en: {
     // podpisy i opisy obrazków oraz etykiety dla czytników
+    common_skip_link: "Skip to content",
     common_settings_aria: "Settings",
     common_theme_aria: "Toggle theme",
     playground_media_1: "Selected pages from the Z Psiego Na Nasze brand book",
