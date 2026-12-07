@@ -188,6 +188,12 @@
         transform: translateY(-3px);
       }
 
+      .sheepOption:focus-visible,
+      .clarityBlock:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
       .sheepOption.picked {
         border-color: #7928ca;
         background: rgba(121, 40, 202, 0.12);
@@ -814,7 +820,14 @@
               Kliknij jedną z owiec, żeby zobaczyć wynik 👇
             </div>
             <div class="sheepGame" id="sheepGame">
-              <div class="sheepOption" data-sheep="A" onclick="pickSheep('A')">
+              <div
+                class="sheepOption"
+                data-sheep="A"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                onclick="pickSheep('A')"
+              >
                 <div class="sheepImgFrame">
                   <img
                     src="/assets/projects/audyt-wkdzik/owca-reduced.png"
@@ -834,7 +847,14 @@
                   Wersja A
                 </div>
               </div>
-              <div class="sheepOption" data-sheep="B" onclick="pickSheep('B')">
+              <div
+                class="sheepOption"
+                data-sheep="B"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                onclick="pickSheep('B')"
+              >
                 <div class="sheepImgFrame">
                   <img
                     src="/assets/projects/audyt-wkdzik/owca.png"
@@ -1059,6 +1079,8 @@
                 </div>
                 <div
                   class="clarityBlock clarityCta"
+                  role="button"
+                  tabindex="0"
                   onclick="tryClickCta()"
                   data-i18n="projects_wkdzik_clarity_cta"
                 >
@@ -1069,6 +1091,7 @@
               <div
                 class="clarityFeedback"
                 id="clarityFeedback"
+                role="status"
                 data-i18n="projects_wkdzik_clarity_feedback_default"
               >
                 Kliknij którykolwiek blok powyżej — spróbuj trafić w przycisk
@@ -1310,23 +1333,23 @@
           <a
             href="https://www.linkedin.com/in/marekwietecki/"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="LinkedIn"
           >
-            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.behance.net/marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="Behance"
           >
-            <i class="fab fa-behance"></i>
+            <i class="fab fa-behance" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.youtube.com/@marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="YouTube"
           >
-            <i class="fab fa-youtube"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -1375,10 +1398,23 @@
         );
       }
 
+      // Enter i spacja działają jak klik na elementach z role="button"
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        const el = e.target.closest('div[role="button"]');
+        if (!el) return;
+        e.preventDefault();
+        el.click();
+      });
+
       // ---------- Owca game ----------
       function pickSheep(letter) {
+        const result = document.getElementById("sheepGameResult");
+        if (result.classList.contains("show")) return; // wybiera się raz
         document.querySelectorAll(".sheepOption").forEach((el) => {
           el.classList.toggle("picked", el.dataset.sheep === letter);
+          el.setAttribute("aria-pressed", String(el.dataset.sheep === letter));
+          el.setAttribute("aria-disabled", "true");
           el.style.pointerEvents = "none";
         });
         document.getElementById("sheepGameResult").classList.add("show");

@@ -683,6 +683,12 @@
         transform: rotate(14deg) translateX(48px) translateY(-6px);
       }
 
+      #open-gallery:focus-visible,
+      .gallery-modal button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
       /* --- INSTAX LIGHTBOX MODAL --- */
       .gallery-modal {
         position: fixed;
@@ -1433,6 +1439,11 @@
         <div
           class="bento-card bento-instax"
           id="open-gallery"
+          role="button"
+          tabindex="0"
+          aria-haspopup="dialog"
+          aria-label="Otwórz galerię zdjęć"
+          data-i18n="[aria-label]about_gallery_open_aria"
           data-cursor="Galeria"
           data-i18n-cursor="about_gallery_cursor_label"
         >
@@ -1459,10 +1470,24 @@
         </div>
 
         <!-- PEŁNA GALERIA (MODAL LIGHTBOX) -->
-        <div class="gallery-modal" id="gallery-modal">
+        <div
+          class="gallery-modal"
+          id="gallery-modal"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Galeria zdjęć"
+          data-i18n="[aria-label]about_gallery_dialog_aria"
+        >
           <div class="modal-overlay" id="modal-overlay"></div>
           <div class="modal-content">
-            <button class="modal-close" id="modal-close">&times;</button>
+            <button
+              class="modal-close"
+              id="modal-close"
+              aria-label="Zamknij galerię"
+              data-i18n="[aria-label]about_gallery_close_aria"
+            >
+              &times;
+            </button>
 
             <div class="modal-image-container">
               <img
@@ -1474,8 +1499,22 @@
               <span class="modal-caption" id="modal-caption"></span>
             </div>
 
-            <button class="modal-nav prev" id="modal-prev">&#10094;</button>
-            <button class="modal-nav next" id="modal-next">&#10095;</button>
+            <button
+              class="modal-nav prev"
+              id="modal-prev"
+              aria-label="Poprzednie zdjęcie"
+              data-i18n="[aria-label]about_gallery_prev_aria"
+            >
+              &#10094;
+            </button>
+            <button
+              class="modal-nav next"
+              id="modal-next"
+              aria-label="Następne zdjęcie"
+              data-i18n="[aria-label]about_gallery_next_aria"
+            >
+              &#10095;
+            </button>
 
             <div class="modal-counter" id="modal-counter">1 / 6</div>
           </div>
@@ -1924,23 +1963,23 @@
           <a
             href="https://www.linkedin.com/in/marekwietecki/"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="LinkedIn"
           >
-            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.behance.net/marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="Behance"
           >
-            <i class="fab fa-behance"></i>
+            <i class="fab fa-behance" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.youtube.com/@marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="YouTube"
           >
-            <i class="fab fa-youtube"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -2009,15 +2048,26 @@
       }
 
       // Otwieranie galerii po kliknięciu w Kafel Instax
-      document.getElementById("open-gallery").addEventListener("click", () => {
+      const galleryOpener = document.getElementById("open-gallery");
+      const closeButton = document.getElementById("modal-close");
+
+      galleryOpener.addEventListener("click", () => {
         currentIndex = 0;
         updateModalContent();
         modal.classList.add("active");
+        closeButton.focus({ preventScroll: true });
+      });
+
+      galleryOpener.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        galleryOpener.click();
       });
 
       // Zamknięcie galerii
       function closeModal() {
         modal.classList.remove("active");
+        galleryOpener.focus({ preventScroll: true });
       }
 
       document
@@ -2044,6 +2094,14 @@
       // Nawigacja klawiaturą (Esc = zamknij, Strzałki = przełączanie)
       window.addEventListener("keydown", (e) => {
         if (!modal.classList.contains("active")) return;
+        if (e.key === "Tab") {
+          // fokus zostaje w otwartej galerii
+          const buttons = [...modal.querySelectorAll("button")];
+          const at = buttons.indexOf(document.activeElement);
+          const step = e.shiftKey ? -1 : 1;
+          e.preventDefault();
+          buttons[(at + step + buttons.length) % buttons.length].focus();
+        }
         if (e.key === "Escape") closeModal();
         if (e.key === "ArrowLeft")
           document.getElementById("modal-prev").click();

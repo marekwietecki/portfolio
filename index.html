@@ -259,6 +259,12 @@
         cursor: pointer;
       }
 
+      .profileImg:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+        border-radius: 12px;
+      }
+
       .profileImg:hover {
         transform: scale(1.07);
       }
@@ -1498,6 +1504,10 @@
           id="profileImg"
           src="assets/index/mw_smile.webp"
           alt="Moje zdjęcie"
+          role="button"
+          tabindex="0"
+          aria-label="Moje zdjęcie, kliknij, żeby zmienić minę"
+          data-i18n="[aria-label]hero_photo_aria"
           class="profileImg"
         />
         <p class="microHint" data-i18n="hero_micro_hint">
@@ -2100,23 +2110,23 @@
           <a
             href="https://www.linkedin.com/in/marekwietecki/"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="LinkedIn"
           >
-            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.behance.net/marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="Behance"
           >
-            <i class="fab fa-behance"></i>
+            <i class="fab fa-behance" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.youtube.com/@marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="YouTube"
           >
-            <i class="fab fa-youtube"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -2323,6 +2333,12 @@
         happyImg.src = "assets/index/mw_happy.webp";
 
         let revertTimeout;
+
+        profileImg.addEventListener("keydown", (e) => {
+          if (e.key !== "Enter" && e.key !== " ") return;
+          e.preventDefault();
+          profileImg.click();
+        });
 
         // Obsługa kliknięcia - podmiana zdjęcia na 2 sekundy
         profileImg.addEventListener("click", () => {

@@ -146,6 +146,11 @@
         background: rgba(30, 110, 214, 0.12);
       }
 
+      .cjmStepCard:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: -4px; /* pasek przewija się, obrys od środka */
+      }
+
       .cjmStepNumber {
         font-size: 12px;
         font-weight: 700;
@@ -1022,23 +1027,23 @@
           <a
             href="https://www.linkedin.com/in/marekwietecki/"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="LinkedIn"
           >
-            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.behance.net/marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="Behance"
           >
-            <i class="fab fa-behance"></i>
+            <i class="fab fa-behance" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.youtube.com/@marekwietecki"
             target="_blank"
-            class="social-icon"
+            class="social-icon" aria-label="YouTube"
           >
-            <i class="fab fa-youtube"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -1215,6 +1220,8 @@
             (step, i) => `
         <div class="cjmStepCard ${
           i === 0 ? "active" : ""
+        }" role="button" tabindex="0" aria-current="${
+          i === 0 ? "step" : "false"
         }" onclick="showStep(${i})">
           <span class="cjmStepNumber">${step.stepNum}</span>
           <div class="cjmStepTitle">${step.title}</div>
@@ -1240,6 +1247,7 @@
         const cards = document.querySelectorAll(".cjmStepCard");
         cards.forEach((card, i) => {
           card.classList.toggle("active", i === index);
+          card.setAttribute("aria-current", i === index ? "step" : "false");
         });
 
         // Przewinięcie samego slidera (scrollIntoView ruszał też całą stronę,
@@ -1280,6 +1288,15 @@
         if (newIndex >= cjmStepsData.length) newIndex = 0;
         showStep(newIndex);
       }
+
+      // Enter i spacja na kartach kroków
+      document.getElementById("cjmSlider").addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        const card = e.target.closest(".cjmStepCard");
+        if (!card) return;
+        e.preventDefault();
+        card.click();
+      });
 
       // Inicjalizacja przy załadowaniu strony
       document.addEventListener("DOMContentLoaded", () => {

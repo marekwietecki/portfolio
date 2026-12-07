@@ -344,6 +344,7 @@ const translations = {
     hero_button_secondary: "Poznaj moją ofertę",
     hero_micro_hint:
       "Większość strony kryje mikrointerakcje — najeżdżaj i klikaj śmiało.",
+    hero_photo_aria: "Moje zdjęcie, kliknij, żeby zmienić minę",
 
     // hero — rozdroże dla firm / rekruterów
     hero_fork_kicker: "Cześć! Miło Cię widzieć.",
@@ -1085,6 +1086,11 @@ const translations = {
     about_gallery_photo2_caption: "Marsa Alam 26'",
     about_gallery_photo3_caption: "Como Lake 24'",
     about_gallery_modal_alt: "Zdjęcie z galerii",
+    about_gallery_open_aria: "Otwórz galerię zdjęć",
+    about_gallery_dialog_aria: "Galeria zdjęć",
+    about_gallery_close_aria: "Zamknij galerię",
+    about_gallery_prev_aria: "Poprzednie zdjęcie",
+    about_gallery_next_aria: "Następne zdjęcie",
     about_gallery_cursor_label: "Galeria",
     about_stats_experience_label: "lata doświadczenia",
     about_stats_certifications_label: "ukończonych certyfikacji",
@@ -2740,6 +2746,7 @@ const translations = {
     hero_button_secondary: "Check out my offer",
     hero_micro_hint:
       "Most of this page hides microinteractions — hover, tap, and click around.",
+    hero_photo_aria: "My photo, click to change my expression",
 
     // hero — business / recruiter fork
     hero_fork_kicker: "Hi! Great to see you.",
@@ -3470,6 +3477,11 @@ const translations = {
     about_gallery_photo2_caption: "Marsa Alam '26",
     about_gallery_photo3_caption: "Lake Como '24",
     about_gallery_modal_alt: "Gallery photo",
+    about_gallery_open_aria: "Open the photo gallery",
+    about_gallery_dialog_aria: "Photo gallery",
+    about_gallery_close_aria: "Close the gallery",
+    about_gallery_prev_aria: "Previous photo",
+    about_gallery_next_aria: "Next photo",
     about_gallery_cursor_label: "Gallery",
     about_stats_experience_label: "years of experience",
     about_stats_certifications_label: "completed certifications",
@@ -4805,6 +4817,8 @@ function setFormattedText(element, text) {
 
 function switchLanguage(lang) {
   localStorage.setItem("selectedLanguage", lang);
+  // czytniki ekranu i tłumacze przeglądarki muszą znać język treści
+  document.documentElement.lang = lang === "en" ? "en" : "pl";
 
   const elements = document.querySelectorAll("[data-i18n]");
 
