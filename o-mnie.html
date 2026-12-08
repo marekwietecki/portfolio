@@ -523,6 +523,22 @@
         transition: color 1.2s ease;
       }
 
+      /* na kolorowym tle zegara --text-secondary miał 4,4:1 */
+      [data-theme="light"] .bento-clock .location {
+        color: #595959;
+      }
+
+      /* nocą kafel jest ciemny także w jasnym motywie, więc napisy są jasne */
+      [data-theme="light"] .bento-clock[data-period="night"] {
+        --clock-grad-a: #1c3558;
+        --clock-grad-b: #0f1117;
+        --clock-text: #fff;
+      }
+
+      [data-theme="light"] .bento-clock[data-period="night"] .location {
+        color: #c4c7cf;
+      }
+
       .time {
         display: flex;
         align-items: center;

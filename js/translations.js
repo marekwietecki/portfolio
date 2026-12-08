@@ -1787,7 +1787,7 @@ const translations = {
     project_web_planetroad_banner_badge: "Strona Internetowa",
     project_web_planetroad_context_heading: "Kontekst",
     project_web_planetroad_context_text:
-      "Klient potrzebował przebudowania strony internetowej, tak aby umożliwiała ona prezentacje ukończonych projektów i budowania profesjonalnego wizerunku firmy. Moim głównym celem było stworzenie strony intuicyjnej, spójnej z nową identyfikacją wizualną i łatwej w obsłudze dla użytkowników o zróżnicowanym zaawansowaniu technicznym (trudno jednoznacznie zcharakteryzować w tym aspekcie głównych klientów firmy)",
+      "Klient potrzebował przebudowania strony internetowej, tak aby umożliwiała ona prezentację ukończonych projektów i budowanie profesjonalnego wizerunku firmy. Moim głównym celem było stworzenie strony intuicyjnej, spójnej z nową identyfikacją wizualną i łatwej w obsłudze dla użytkowników o zróżnicowanym zaawansowaniu technicznym (trudno jednoznacznie scharakteryzować w tym aspekcie głównych klientów firmy)",
     project_web_planetroad_problem_heading: "Problem",
     project_web_planetroad_problem_text:
       "Użytkownicy nie mieli możliwości poznania oferty i doświadczenia firmy oraz łatwego kontaktu z zespołem PlanetRoad, gdyż dotychczasowa strona nie eksponowała doświadczenia i jakości realizacji, a kontakt z firmą nie był bezpośrednio dostępny na stronie.",
@@ -1831,7 +1831,7 @@ const translations = {
       " zarysowała mi obraz tego, jak miałaby wyglądać strona firmy. PlanetRoad skupia się głównie na ",
     project_web_planetroad_research_p2_bold2: "współpracy B2B",
     project_web_planetroad_research_p2_text2:
-      " - (np. Developerami) oraz jednostkami samorządowymi. Dlatego priorytetem jest profesjonalizm, oraz budowanie zaufania do marki i zwiększania jej wiarygodności. Sam CEO dał mi również kilka swoich pomysłów odnośnie informacji, które chciałby posiadać na stronie oraz kilka użytecznych linków do dolnej nawigacji strony które mogłem później wkomponować w projekt.",
+      " - (np. deweloperami) oraz jednostkami samorządowymi. Dlatego priorytetem jest profesjonalizm oraz budowanie zaufania do marki i zwiększanie jej wiarygodności. Sam CEO dał mi również kilka swoich pomysłów odnośnie informacji, które chciałby posiadać na stronie oraz kilka użytecznych linków do dolnej nawigacji strony, które mogłem później wkomponować w projekt.",
     project_web_planetroad_research_p3_lead: "Następnie przeprowadziłem",
     project_web_planetroad_research_p3_bold: "analizę konkurencji",
     project_web_planetroad_research_p3_text:
@@ -1884,17 +1884,17 @@ const translations = {
     project_web_planetroad_caption_old_www_1: "Strona przed remake'iem - cz.1",
     project_web_planetroad_caption_old_www_2: "Strona przed remake'iem - cz.2",
     project_web_planetroad_iterations_p1:
-      "Jak widać na wyżej załączonym obrazku strona przekazywała podstawowe informacje o firmie, jednak nie dawała potencjalnemu przyszłemu kontrahentowi zbyt wielu szczegółów i nie przekonywała do podjęcia współpracy.",
+      "Jak widać na wyżej załączonym obrazku, strona przekazywała podstawowe informacje o firmie, jednak nie dawała potencjalnemu przyszłemu kontrahentowi zbyt wielu szczegółów i nie przekonywała do podjęcia współpracy.",
     project_web_planetroad_iterations_p2:
-      "Aby to zmienić zacząłem zmieniać firmową stronę od podstaw, aby stała się ona prawdziwą wizytówką firmy. Na początku zastanowiłem się...",
+      "Aby to zmienić, zacząłem zmieniać firmową stronę od podstaw, aby stała się ona prawdziwą wizytówką firmy. Na początku zastanowiłem się...",
     project_web_planetroad_iter1_subheading:
       "Jak zbuduję zaufanie użytkownika od pierwszego kontaktu? — Rozszerzenie struktury strony",
     project_web_planetroad_iter1_p1_lead:
       "Na wczesnym etapie rozwoju strony stwierdziłem, że:",
     project_web_planetroad_iter1_p1_bold1:
-      "Hero nie informuje użytkownika bezpośrednio czym się zajmujemy",
+      "Hero nie informuje użytkownika bezpośrednio, czym się zajmujemy",
     project_web_planetroad_iter1_p1_text1:
-      " - dla użytkownika, który trafi na naszą stronę poprzez organiczne wyszukiwanie może być to mylącę. Ponad to ",
+      " - dla użytkownika, który trafi na naszą stronę poprzez organiczne wyszukiwanie, może być to mylące. Ponadto ",
     project_web_planetroad_iter1_p1_bold2:
       "strona główna nie daje wystarczająco dużo przestrzeni na budowanie zaufania i opowiedzenie historii firmy",
     project_web_planetroad_iter1_p1_text2:
@@ -1908,7 +1908,7 @@ const translations = {
       " (przygotowanie i obróbka zdjęć) oraz ",
     project_web_planetroad_iter1_p2_bold2: "doświadczenie firmy w liczbach",
     project_web_planetroad_iter1_p2_text3:
-      " (podliczenie statystyk firmowych). Równolegle wydzieliłem także, dwie nowe podstrony ",
+      " (podliczenie statystyk firmowych). Równolegle wydzieliłem także dwie nowe podstrony ",
     project_web_planetroad_iter1_p2_bold3: "„Kontakt”",
     project_web_planetroad_iter1_p2_text4:
       ", który wcześniej był jedynie linkiem i ",
@@ -1920,7 +1920,7 @@ const translations = {
     project_web_planetroad_iter1_p3_bold:
       "uświadomiłem, jak kluczowe jest systematyczne zbieranie referencji po zakończonych realizacjach",
     project_web_planetroad_iter1_p3_text2:
-      ", które wcześniej schodziły na dalszy plan w natłoku bieżących obowiązków. W pryszłości stają się one jednak wizytówką i świadectwem aktywności firmy.",
+      ", które wcześniej schodziły na dalszy plan w natłoku bieżących obowiązków. W przyszłości stają się one jednak wizytówką i świadectwem aktywności firmy.",
     project_web_planetroad_iter1_p4_text1: "Efektem tych zmian było ",
     project_web_planetroad_iter1_p4_bold:
       "lepsze rozłożenie treści, wyraźniejsza hierarchia informacji i mocniejsze pierwsze wrażenie",
@@ -1937,7 +1937,7 @@ const translations = {
     project_web_planetroad_iter2_subheading:
       "Dlaczego szybkość strony ma znaczenie w B2B? — Optymalizacja wydajności i SEO",
     project_web_planetroad_iter2_p1:
-      "Według najnowszych badań ponad 50% użytkowników opuści stronę gdy ładuje się ona dłużej niż 3 sekundy! Mając tą świadomość i wiedząc, że mogłoby to zniwelować wszelkie korzyści wynikające z posiadania strony dla firmy, po dodaniu dużej ilości nowej treści na stronę zdecydowałem się przetestować i w razie potrzeby poprawić performance strony.",
+      "Według najnowszych badań ponad 50% użytkowników opuści stronę, gdy ładuje się ona dłużej niż 3 sekundy! Mając tę świadomość i wiedząc, że mogłoby to zniwelować wszelkie korzyści wynikające z posiadania strony dla firmy, po dodaniu dużej ilości nowej treści na stronę zdecydowałem się przetestować i w razie potrzeby poprawić performance strony.",
     project_web_planetroad_iter2_p2_text1:
       "Okazało się, że po rozbudowie struktury strony zauważalnym problemem stała się ",
     project_web_planetroad_iter2_p2_bold1: "spadająca wydajność strony",
@@ -1951,7 +1951,7 @@ const translations = {
       "W ramach tej iteracji przeprowadziłem ",
     project_web_planetroad_iter2_p3_bold: "gruntowną optymalizację techniczną",
     project_web_planetroad_iter2_p3_text2:
-      ": konwersję zdjęć do formatu WebP, poprawę struktury HTML, optymalizację ładowania zasobów oraz korekty SEO na stronie aby zadbać o pozycjonowanie w google.",
+      ": konwersję zdjęć do formatu WebP, poprawę struktury HTML, optymalizację ładowania zasobów oraz korekty SEO na stronie, aby zadbać o pozycjonowanie w Google.",
     project_web_planetroad_iter2_p4_text1: "Po wdrożeniu zmian ",
     project_web_planetroad_iter2_p4_bold:
       "czas ładowania strony uległ wyraźnej poprawie",
@@ -1963,7 +1963,7 @@ const translations = {
     project_web_planetroad_iter3_p1_text1:
       "W kolejnej iteracji wspólnie z CEO zidentyfikowaliśmy, że ",
     project_web_planetroad_iter3_p1_bold1:
-      "obenca oferta firmy jest mało konkretna i niejednoznaczna z perspektywy biznesowej",
+      "obecna oferta firmy jest mało konkretna i niejednoznaczna z perspektywy biznesowej",
     project_web_planetroad_iter3_p1_text2:
       ". Podczas warsztatów i rozmów strategicznych okazało się także, że ",
     project_web_planetroad_iter3_p1_bold2:
@@ -2036,9 +2036,9 @@ const translations = {
     project_web_planetroad_iter_p_12:
       "W trakcie rozwoju strony firma ukończyła kilka projektów, a liczba referencji znacząco wzrosła. Wpłynęło to na <b>wydłużenie czasu wyszukiwania konkretnej referencji</b>",
     project_web_planetroad_iter_p_13:
-      "Podczas rozmowy z CEO poprosiłem go o znalezienie najdłuższej referencji z zakresu PFU. Zadanie zajęło mu <b>około 3 minuty</b>, mimo znajomości struktury strony.",
+      "Podczas rozmowy z CEO poprosiłem go o znalezienie najdłuższej referencji z zakresu PFU. Zadanie zajęło mu <b>około 3 minut</b>, mimo znajomości struktury strony.",
     project_web_planetroad_iter_p_14:
-      "Ta informacja jasno pokazała, że <b>obecny sposób prezentacji referencji nie wspiera realnych potrzeb biznesowych</b>. W odpowiedzi na ten problem <b>pogrupowałem referencje według rodzaju realizowanej usługi</b>, gdyż potencjalny klient firmy szuka wykonawcy z doświadczeniem w konkretnym typie projektu np. Program Funkcjonalno-Użytkowy o określonych w wymaganiach parametrach.",
+      "Ta informacja jasno pokazała, że <b>obecny sposób prezentacji referencji nie wspiera realnych potrzeb biznesowych</b>. W odpowiedzi na ten problem <b>pogrupowałem referencje według rodzaju realizowanej usługi</b>, gdyż potencjalny klient firmy szuka wykonawcy z doświadczeniem w konkretnym typie projektu, np. Program Funkcjonalno-Użytkowy o określonych w wymaganiach parametrach.",
     project_web_planetroad_iter_p_15:
       "Efektem było <b>znaczące skrócenie czasu wyszukiwania konkretnych referencji i wsparcie realnego procesu przetargowego</b>.",
     project_web_planetroad_fig_title_24: "Kategoryzacja Referencji",
@@ -2054,7 +2054,7 @@ const translations = {
     project_web_planetroad_iter_h3_5:
       "Jak pokazuję realną wartość pracy zespołu? — Wizualna prezentacja efektów realizacji",
     project_web_planetroad_iter_p_19:
-      "Rewolucja Social Mediów ostatnich lat jasno pokazała, że <b>wizualne przedstawienie efektów pracy</b> mają ogromny wpływ na postrzeganą wartość usług, a krótkie filmiki to klucz do zdobycia uwagi odbiorcy.",
+      "Rewolucja social mediów ostatnich lat jasno pokazała, że <b>wizualne przedstawienie efektów pracy</b> ma ogromny wpływ na postrzeganą wartość usług, a krótkie filmiki to klucz do zdobycia uwagi odbiorcy.",
     project_web_planetroad_iter_p_20:
       'W odpowiedzi na powyższy wynik analizy wzbogaciłem podstrony "Doświadczenie" oraz "Oferta" <b>o materiał wideo, pokazując proces - zdjęcia projektu oraz zdjęcia „przed i po”</b>.',
     project_web_planetroad_iter_p_21:
@@ -2128,7 +2128,7 @@ const translations = {
     project_web_planetroad_after_p_1_part2:
       " — użytkownicy nie eksplorują strony, lecz skanują ją w poszukiwaniu potwierdzenia kompetencji i wiarygodności firmy.",
     project_web_planetroad_after_p_2:
-      "🧠 Wydajność techniczna strony oraz dostępność (WCAG) nie są jedynie dodatkiem — w przypadku klientów z sektora publicznego i dużych inwestorów stają się realnym kryterium oceny profesjonalizmu firmy. Natomiast jeżeli chodzi o rankingi przetargowe, to wydajność i dostępność może się nawet przełożyć na podpisanie dużego kontraktu lub jego niepodpisanie, gdy zleceniodawcy strona nie będzie się ładować wzrasta ryzyko, że ją opuści.",
+      "🧠 Wydajność techniczna strony oraz dostępność (WCAG) nie są jedynie dodatkiem — w przypadku klientów z sektora publicznego i dużych inwestorów stają się realnym kryterium oceny profesjonalizmu firmy. Natomiast jeżeli chodzi o rankingi przetargowe, to wydajność i dostępność mogą się nawet przełożyć na podpisanie dużego kontraktu lub jego niepodpisanie: gdy zleceniodawcy strona nie będzie się ładować, wzrasta ryzyko, że ją opuści.",
     project_web_planetroad_after_h3_2: "Następne Kroki",
     project_web_planetroad_after_p_3:
       "\n– każda realizacja mogłaby zostać rozwinięta o opis problemu, zakres prac, zastosowane rozwiązania oraz efekty, co jeszcze silniej wzmacniałoby ekspercki wizerunek marki i ułatwiało decyzje zakupowe.",
@@ -2524,7 +2524,7 @@ const translations = {
       " powiedział mi między innymi, że PlanetRoad skupia się głównie na ",
     project_vi_planetroad_step1_p2_b2: "współpracy B2B",
     project_vi_planetroad_step1_p2_part2:
-      " - z większymi firmami (np. Developerami) oraz jednostkami samorządowymi. Dlatego priorytetem projektowym stało się stworzenie wizerunku opartego na profesjonalizmie, zaufaniu i wiarygodności, przy jednoczesnym zachowaniu nowoczesnego charakteru.",
+      " - z większymi firmami (np. deweloperami) oraz jednostkami samorządowymi. Dlatego priorytetem projektowym stało się stworzenie wizerunku opartego na profesjonalizmie, zaufaniu i wiarygodności, przy jednoczesnym zachowaniu nowoczesnego charakteru.",
     project_vi_planetroad_step1_p3_part1: "Następnie przeprowadziłem ",
     project_vi_planetroad_step1_p3_b: "analizę konkurencji",
     project_vi_planetroad_step1_p3_part2:

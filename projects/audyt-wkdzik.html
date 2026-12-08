@@ -218,6 +218,16 @@
         font-size: 14px;
       }
 
+      /* niewidoczne na ekranie, słyszalne dla czytników */
+      .srOnly {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
       .sheepGameResult {
         margin-top: 24px;
         display: none;
@@ -503,6 +513,12 @@
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
+      }
+
+      /* na ciemnym tle #7928ca miał za słaby kontrast (2,4:1) */
+      [data-theme="dark"] .impactNumber,
+      [data-theme="dark"] .profitNumber {
+        background-image: linear-gradient(90deg, #1e6ed6, #9d4edd);
       }
 
       .impactLabel {
@@ -867,6 +883,7 @@
               </div>
             </div>
 
+            <p class="srOnly" id="sheepGameAnnounce" role="status"></p>
             <div class="sheepGameResult" id="sheepGameResult">
               <p
                 style="margin-top: 20px; margin-bottom: 0"
@@ -1413,7 +1430,11 @@
           el.setAttribute("aria-disabled", "true");
           el.style.pointerEvents = "none";
         });
-        document.getElementById("sheepGameResult").classList.add("show");
+        result.classList.add("show");
+        document.getElementById("sheepGameAnnounce").textContent = result
+          .querySelector('[data-i18n="projects_wkdzik_owca_result"]')
+          .textContent.replace(/\s+/g, " ")
+          .trim();
       }
 
       // ---------- Space / breathing room demo ----------
