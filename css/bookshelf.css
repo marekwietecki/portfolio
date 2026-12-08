@@ -179,7 +179,9 @@
   font-size: clamp(8px, calc(var(--T) * 0.36), 14px);
   letter-spacing: 0.02em;
   line-height: 1;
-  max-height: 72%;
+  /* 72% wysokości grzbietu bez paddingu. Nie w %, bo Safari liczy je od
+     szerokości grzbietu i ucina tytuł do pierwszej litery. */
+  max-height: calc(var(--H) * 0.62);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
