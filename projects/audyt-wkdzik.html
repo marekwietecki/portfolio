@@ -279,6 +279,8 @@
         gap: 12px;
         margin-top: 24px;
         justify-content: center;
+        /* bez tego w .clarityDemo siatka ma szerokość zależną od obrazków */
+        width: 100%;
       }
 
       .beforeAfterItem {
@@ -346,6 +348,12 @@
         height: auto;
         object-fit: contain;
         display: block;
+      }
+
+      /* Etykieta zastępcza nie może zabierać obrazkowi szerokości,
+         inaczej strona rośnie po doładowaniu i spis treści nie trafia. */
+      .imgPlaceholder.wide .placeholderLabel {
+        position: absolute;
       }
 
       /* ---------- Space / breathing room demo ---------- */
