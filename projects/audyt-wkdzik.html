@@ -323,16 +323,6 @@
         object-fit: cover;
       }
 
-      .imgPlaceholder .placeholderLabel {
-        position: relative;
-        z-index: 1;
-        font-size: 12px;
-        color: var(--text-muted, #a0aec0);
-        text-align: center;
-        padding: 12px;
-        line-height: 1.5;
-      }
-
       /* Wide variant = real screenshots (przestrzeń / klarowność).
          These should NOT be cropped: the image's own dimensions set
          the size of the box, since spacing/proportion is the point. */
@@ -348,12 +338,6 @@
         height: auto;
         object-fit: contain;
         display: block;
-      }
-
-      /* Etykieta zastępcza nie może zabierać obrazkowi szerokości,
-         inaczej strona rośnie po doładowaniu i spis treści nie trafia. */
-      .imgPlaceholder.wide .placeholderLabel {
-        position: absolute;
       }
 
       /* ---------- Space / breathing room demo ---------- */
@@ -840,16 +824,11 @@
                     src="/assets/projects/audyt-wkdzik/owca-reduced.webp"
                     alt="Owca z energetykiem — wersja A"
                     data-i18n="[alt]projects_wkdzik_owca_alt_a"
-                    onload="this.nextElementSibling.style.display='none'"
-                    onerror="this.style.display='none'"
                     width="480"
                     height="720"
                     loading="lazy"
                     decoding="async"
                   />
-                  <span class="placeholderLabel"
-                    >🖼️ Wstaw zdjęcie:<br />Owca A</span
-                  >
                 </div>
                 <div
                   class="sheepLabel"
@@ -871,16 +850,11 @@
                     src="/assets/projects/audyt-wkdzik/owca.webp"
                     alt="Owca z energetykiem — wersja B"
                     data-i18n="[alt]projects_wkdzik_owca_alt_b"
-                    onload="this.nextElementSibling.style.display='none'"
-                    onerror="this.style.display='none'"
                     width="480"
                     height="720"
                     loading="lazy"
                     decoding="async"
                   />
-                  <span class="placeholderLabel"
-                    >🖼️ Wstaw zdjęcie:<br />Owca B</span
-                  >
                 </div>
                 <div
                   class="sheepLabel"
@@ -1026,16 +1000,11 @@
                     src="/assets/projects/audyt-wkdzik/przestrzen_przed.webp"
                     data-i18n-alt="projects_wkdzik_media_1"
                     alt="Kafelek produktu przed poprawą odstępów"
-                    onload="this.nextElementSibling.style.display='none'"
-                    onerror="this.style.display='none'"
                     width="400"
                     height="330"
                     loading="lazy"
                     decoding="async"
                   />
-                  <span class="placeholderLabel"
-                    >🖼️ Wstaw zrzut ekranu:<br />Przed</span
-                  >
                 </div>
               </div>
               <div class="beforeAfterItem">
@@ -1047,16 +1016,11 @@
                     src="/assets/projects/audyt-wkdzik/przestrzen_po.webp"
                     data-i18n-alt="projects_wkdzik_media_2"
                     alt="Kafelek produktu po poprawie odstępów"
-                    onload="this.nextElementSibling.style.display='none'"
-                    onerror="this.style.display='none'"
                     width="402"
                     height="352"
                     loading="lazy"
                     decoding="async"
                   />
-                  <span class="placeholderLabel"
-                    >🖼️ Wstaw zrzut ekranu:<br />Po</span
-                  >
                 </div>
               </div>
             </div>
@@ -1138,16 +1102,11 @@
                       src="/assets/projects/audyt-wkdzik/transparentnosc_przed.png"
                       data-i18n-alt="projects_wkdzik_media_3"
                       alt="Karta produktu przed poprawą klarowności CTA"
-                      onload="this.nextElementSibling.style.display='none'"
-                      onerror="this.style.display='none'"
                       width="283"
                       height="692"
                       loading="lazy"
                       decoding="async"
                     />
-                    <span class="placeholderLabel"
-                      >🖼️ Wstaw zrzut ekranu:<br />Przed</span
-                    >
                   </div>
                 </div>
                 <div class="beforeAfterItem">
@@ -1159,16 +1118,11 @@
                       src="/assets/projects/audyt-wkdzik/transparentnosc_po.png"
                       data-i18n-alt="projects_wkdzik_media_4"
                       alt="Karta produktu po poprawie klarowności CTA"
-                      onload="this.nextElementSibling.style.display='none'"
-                      onerror="this.style.display='none'"
                       width="283"
                       height="661"
                       loading="lazy"
                       decoding="async"
                     />
-                    <span class="placeholderLabel"
-                      >🖼️ Wstaw zrzut ekranu:<br />Po</span
-                    >
                   </div>
                 </div>
               </div>
