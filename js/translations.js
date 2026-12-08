@@ -133,7 +133,7 @@ const translations = {
     project_web_planetroad_media_14: "Nowa podstrona - Kontakt",
     project_web_planetroad_media_15: "Nowa podstrona - Doświadczenie",
     project_web_planetroad_media_16: "Optymalizacja strony",
-    project_web_planetroad_media_17: "Nowa podstrona - Realizacje",
+    project_web_planetroad_media_17: "Nowa podstrona - Oferta",
     project_web_planetroad_media_18: "Dostosowanie oferty na stronie głównej",
     project_web_planetroad_media_19: "Dostosowanie pierwszego obrazka pod firmę",
     project_web_planetroad_media_20: "Dostosowanie drugiego zdjęcia pod firmę",
@@ -1902,7 +1902,7 @@ const translations = {
     project_web_planetroad_iter1_p1_bold3:
       "eksponują ludzi stojących za marką oraz twarde liczby potwierdzające skalę działalności",
     project_web_planetroad_iter1_p2_text1:
-      "Aby rozwiązać te problemy, w pierwszej iteracji stworzyłem sekcję Hero od zera, a także rozszerzyłem stronę główną o dwie nowe sekcje: ",
+      "Aby rozwiązać te problemy, w pierwszej iteracji stworzyłem sekcję Hero od zera, a także rozszerzyłem stronę główną o pięć nowych sekcji: „Kim jesteśmy”, „Dla kogo projektowaliśmy”, FAQ, ",
     project_web_planetroad_iter1_p2_bold1: "prezentację zespołu",
     project_web_planetroad_iter1_p2_text2:
       " (przygotowanie i obróbka zdjęć) oraz ",
@@ -1976,12 +1976,12 @@ const translations = {
     project_web_planetroad_iter3_p2_bold2:
       "priorytetyzowane pod kątem opłacalności biznesowej",
     project_web_planetroad_iter3_p2_text3:
-      ". Kolejnym krokiem było stworzenie dedykowanej podstrony dla realizacji, tak aby klienci mogli zorientować się we własnym zakresie w naszej ofercie jeszcze przed pierwszym kontaktem z firmą.",
+      ". Kolejnym krokiem było stworzenie dedykowanej podstrony (dziś pod nazwą „Oferta”), tak aby klienci mogli zorientować się we własnym zakresie w naszej ofercie jeszcze przed pierwszym kontaktem z firmą.",
     project_web_planetroad_iter3_p3_text1: "Efektem była ",
     project_web_planetroad_iter3_p3_bold: "klarowna, uporządkowana oferta",
     project_web_planetroad_iter3_p3_text2:
       ", która wspiera zarówno proces sprzedaży, jak i dalsze decyzje strategiczne.",
-    project_web_planetroad_caption_realizacje: "Nowa podstrona - Realizacje",
+    project_web_planetroad_caption_realizacje: "Nowa podstrona - Oferta",
     project_web_planetroad_iter4_subheading:
       "Jak pomagam użytkownikowi szybko znaleźć właściwą usługę? — Uproszczenie prezentacji realizacji",
     project_web_planetroad_iter4_p1_text1:
@@ -1998,7 +1998,7 @@ const translations = {
     project_web_planetroad_iter4_p2_text2: ", eksponując ",
     project_web_planetroad_iter4_p2_bold2: "konkretne nazwy usług",
     project_web_planetroad_iter4_p2_text3:
-      ", a bardziej rozbudowane opisy przenosząc na dedykowane podstrony realizacji.",
+      ", a bardziej rozbudowane opisy przenosząc na podstronę „Oferta”.",
     project_web_planetroad_iter4_p3_text1:
       "Podczas wielokrotnego przeglądania strony oraz prostych testów użyteczności doszedłem do wniosku, że ",
     project_web_planetroad_iter4_p3_bold:
@@ -2056,7 +2056,7 @@ const translations = {
     project_web_planetroad_iter_p_19:
       "Rewolucja Social Mediów ostatnich lat jasno pokazała, że <b>wizualne przedstawienie efektów pracy</b> mają ogromny wpływ na postrzeganą wartość usług, a krótkie filmiki to klucz do zdobycia uwagi odbiorcy.",
     project_web_planetroad_iter_p_20:
-      'W odpowiedzi na powyższy wynik analizy wzbogaciłem podstrony "Doświadczenia" oraz "Realizacje" <b>o materiał wideo, pokazując proces - zdjęcia projektu oraz zdjęcia „przed i po”</b>.',
+      'W odpowiedzi na powyższy wynik analizy wzbogaciłem podstrony "Doświadczenie" oraz "Oferta" <b>o materiał wideo, pokazując proces - zdjęcia projektu oraz zdjęcia „przed i po”</b>.',
     project_web_planetroad_iter_p_21:
       "Dzięki temu potencjalni klienci mogą <b>lepiej zrozumieć zakres pracy firmy i zobaczyć finalny efekt inwestycji</b>.",
     project_web_planetroad_fig_title_26:
@@ -2088,7 +2088,10 @@ const translations = {
     project_web_planetroad_fig_title_scroll:
       "Przewinięcie całej strony głównej planetroad.pl",
     project_web_planetroad_final_link_text:
-      "Stronę w pełnym wymiarze można zobaczyć pod linkiem www.planetroad.pl.",
+      "Stronę w pełnym wymiarze można zobaczyć pod linkiem",
+    project_web_planetroad_fig_title_about: 'Nowa sekcja strony głównej - "Kim jesteśmy"',
+    project_web_planetroad_fig_title_clients: 'Nowa sekcja strony głównej - "Dla kogo projektowaliśmy"',
+    project_web_planetroad_fig_title_faq: "Nowa sekcja strony głównej - FAQ",
     project_web_planetroad_thumb_1: "Miniatura 1",
     project_web_planetroad_thumb_2: "Miniatura 2",
     project_web_planetroad_thumb_3: "Miniatura 3",
@@ -2756,7 +2759,7 @@ const translations = {
     project_web_planetroad_media_14: "New subpage - Contact",
     project_web_planetroad_media_15: "New subpage - Experience",
     project_web_planetroad_media_16: "Site optimisation",
-    project_web_planetroad_media_17: "New subpage - Projects",
+    project_web_planetroad_media_17: "New subpage - Offer",
     project_web_planetroad_media_18: "Adjusting the offer on the home page",
     project_web_planetroad_media_19: "Tailoring the first image to the company",
     project_web_planetroad_media_20: "Tailoring the second photo to the company",
@@ -4500,7 +4503,7 @@ const translations = {
     project_web_planetroad_iter1_p1_bold3:
       "highlight the people behind the brand along with concrete metrics demonstrating operational scale",
     project_web_planetroad_iter1_p2_text1:
-      "To address these issues, the first iteration redesigned the Hero section from scratch and added two new key sections to the homepage: ",
+      "To address these issues, the first iteration redesigned the Hero section from scratch and added five new key sections to the homepage: “Who We Are”, “Who We Have Designed For”, an FAQ, ",
     project_web_planetroad_iter1_p2_bold1: "a team presentation",
     project_web_planetroad_iter1_p2_text2: " (photo curation and editing) and ",
     project_web_planetroad_iter1_p2_bold2: "company experience in numbers",
@@ -4570,13 +4573,13 @@ const translations = {
     project_web_planetroad_iter3_p2_bold2:
       "prioritized according to business profitability",
     project_web_planetroad_iter3_p2_text3:
-      ". Next, I built a dedicated projects subpage so prospective clients could evaluate offerings prior to initial contact.",
+      ". Next, I built a dedicated subpage (now called “Offer”) so prospective clients could evaluate offerings prior to initial contact.",
     project_web_planetroad_iter3_p3_text1: "The outcome was ",
     project_web_planetroad_iter3_p3_bold:
       "a clear, structured service portfolio",
     project_web_planetroad_iter3_p3_text2:
       " supporting both the sales process and long-term business strategy.",
-    project_web_planetroad_caption_realizacje: "New Subpage - Projects",
+    project_web_planetroad_caption_realizacje: "New Subpage - Offer",
     project_web_planetroad_iter4_subheading:
       "Helping users quickly find the right service — Streamlining project showcases",
     project_web_planetroad_iter4_p1_text1:
@@ -4593,7 +4596,7 @@ const translations = {
     project_web_planetroad_iter4_p2_text2: ", highlighting ",
     project_web_planetroad_iter4_p2_bold2: "explicit service names",
     project_web_planetroad_iter4_p2_text3:
-      " while moving detailed descriptions to dedicated project subpages.",
+      " while moving detailed descriptions to the “Offer” subpage.",
     project_web_planetroad_iter4_p3_text1:
       "During iterative page reviews and simple usability checks, I found that ",
     project_web_planetroad_iter4_p3_bold:
@@ -4650,7 +4653,7 @@ const translations = {
     project_web_planetroad_iter_p_19:
       "The social media revolution in recent years clearly showed that <b>visual presentation of work results</b> has a huge impact on perceived service value, and short videos are key to capturing user attention.",
     project_web_planetroad_iter_p_20:
-      'In response to this analysis, I enriched the "Experience" and "Projects" subpages <b>with video material showing the process - project photos as well as \'before and after\' photos</b>.',
+      'In response to this analysis, I enriched the "Experience" and "Offer" subpages <b>with video material showing the process - project photos as well as \'before and after\' photos</b>.',
     project_web_planetroad_iter_p_21:
       "As a result, potential clients can <b>better understand the scope of work and see the final result of the investment</b>.",
     project_web_planetroad_fig_title_26:
@@ -4682,7 +4685,10 @@ const translations = {
     project_web_planetroad_fig_title_scroll:
       "Scrolling through the whole planetroad.pl home page",
     project_web_planetroad_final_link_text:
-      "The full version of the website can be viewed at www.planetroad.pl.",
+      "The full version of the website can be viewed at",
+    project_web_planetroad_fig_title_about: 'New Homepage Section - "Who We Are"',
+    project_web_planetroad_fig_title_clients: 'New Homepage Section - "Who We Have Designed For"',
+    project_web_planetroad_fig_title_faq: "New Homepage Section - FAQ",
     project_web_planetroad_thumb_1: "Thumbnail 1",
     project_web_planetroad_thumb_2: "Thumbnail 2",
     project_web_planetroad_thumb_3: "Thumbnail 3",
