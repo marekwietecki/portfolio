@@ -1902,7 +1902,7 @@ const translations = {
     project_web_planetroad_iter1_p1_bold3:
       "eksponują ludzi stojących za marką oraz twarde liczby potwierdzające skalę działalności",
     project_web_planetroad_iter1_p2_text1:
-      "Aby rozwiązać te problemy, w pierwszej iteracji stworzyłem sekcję Hero od zera, a także rozszerzyłem stronę główną o pięć nowych sekcji: „Kim jesteśmy”, „Dla kogo projektowaliśmy”, FAQ, ",
+      "Aby rozwiązać te problemy, w pierwszej iteracji stworzyłem sekcję Hero od zera, a także rozszerzyłem stronę główną o dwie nowe sekcje: ",
     project_web_planetroad_iter1_p2_bold1: "prezentację zespołu",
     project_web_planetroad_iter1_p2_text2:
       " (przygotowanie i obróbka zdjęć) oraz ",
@@ -2061,6 +2061,16 @@ const translations = {
       "Dzięki temu potencjalni klienci mogą <b>lepiej zrozumieć zakres pracy firmy i zobaczyć finalny efekt inwestycji</b>.",
     project_web_planetroad_fig_title_26:
       "Sekcja przedstawiająca konkretną realizację",
+    project_web_planetroad_iter_h3_7:
+      "Jak odpowiadam na pytania, zanim klient zadzwoni? — Kontekst o firmie i FAQ",
+    project_web_planetroad_iter_p_26:
+      "Liczby i zespół budowały już zaufanie, ale brakowało szybkiej odpowiedzi na podstawowe pytania zamawiającego: <b>od kiedy firma działa, dla kogo już projektowała i jak wygląda współpraca</b>.",
+    project_web_planetroad_iter_p_27:
+      "Dodałem więc na stronie głównej trzy sekcje. <b>„Kim jesteśmy”</b>, tuż pod Hero, streszcza historię sięgającą 1997 roku i zakres usług. <b>„Dla kogo projektowaliśmy”</b> pokazuje zamawiających, m.in. Warszawę, GDDKiA, województwo mazowieckie, Legionowo, Marki i Łomianki.",
+    project_web_planetroad_iter_p_28:
+      "<b>FAQ</b> na dole strony zbiera pytania o dokumenty i decyzje administracyjne, czas i koszt projektu, programy rządowe czy obszar działania. Odpowiedzi są zwinięte, więc sekcja pozostaje krótka.",
+    project_web_planetroad_iter_p_29:
+      "Dzięki temu potencjalny zamawiający <b>może sprawdzić doświadczenie firmy i podstawy współpracy jeszcze przed pierwszym kontaktem</b>.",
     project_web_planetroad_iter_h3_6:
       "Jak udowodnić, że firma naprawdę buduje? — Projekt budowany na żywo",
     project_web_planetroad_iter_p_22:
@@ -4503,7 +4513,7 @@ const translations = {
     project_web_planetroad_iter1_p1_bold3:
       "highlight the people behind the brand along with concrete metrics demonstrating operational scale",
     project_web_planetroad_iter1_p2_text1:
-      "To address these issues, the first iteration redesigned the Hero section from scratch and added five new key sections to the homepage: “Who We Are”, “Who We Have Designed For”, an FAQ, ",
+      "To address these issues, the first iteration redesigned the Hero section from scratch and added two new key sections to the homepage: ",
     project_web_planetroad_iter1_p2_bold1: "a team presentation",
     project_web_planetroad_iter1_p2_text2: " (photo curation and editing) and ",
     project_web_planetroad_iter1_p2_bold2: "company experience in numbers",
@@ -4658,6 +4668,16 @@ const translations = {
       "As a result, potential clients can <b>better understand the scope of work and see the final result of the investment</b>.",
     project_web_planetroad_fig_title_26:
       "Section showcasing a specific project",
+    project_web_planetroad_iter_h3_7:
+      "How do I answer questions before the client calls? — Company background and FAQ",
+    project_web_planetroad_iter_p_26:
+      "The figures and the team were already building trust, but there was no quick answer to a client's basic questions: <b>how long the company has been operating, who it has designed for and what working together looks like</b>.",
+    project_web_planetroad_iter_p_27:
+      "So I added three sections to the homepage. <b>“Who We Are”</b>, right below the Hero, sums up a history going back to 1997 and the range of services. <b>“Who We Have Designed For”</b> shows past clients, including Warsaw, GDDKiA (the national roads authority), the Masovian Voivodeship, Legionowo, Marki and Łomianki.",
+    project_web_planetroad_iter_p_28:
+      "The <b>FAQ</b> at the bottom of the page gathers questions about documents and administrative decisions, project time and cost, government funding programmes and the area of operation. The answers are collapsed, so the section stays short.",
+    project_web_planetroad_iter_p_29:
+      "As a result, a prospective client <b>can check the company's experience and the basics of working together before getting in touch</b>.",
     project_web_planetroad_iter_h3_6:
       "How do I prove the company really builds? — A project built live",
     project_web_planetroad_iter_p_22:
