@@ -840,7 +840,7 @@ const translations = {
     projects_wkdzik_owca_alt_a: "Owca z energetykiem — wersja A",
     projects_wkdzik_owca_alt_b: "Owca z energetykiem — wersja B",
     projects_wkdzik_owca_result:
-      "<b>Nie dało się zgadnąć — i o to chodzi. 😄</b> Obie wersje wyglądają identycznie. Wersja B waży 1,5 MB, wersja A po bezstratnej kompresji — tylko 40 KB.",
+      "<b>Nie dało się zgadnąć — i o to chodzi. 😄</b> Obie wersje wyglądają identycznie. Wersja B waży 1,5 MB, wersja A po kompresji — tylko 40 KB.",
     projects_wkdzik_owca_stat1_number: "40 KB",
     projects_wkdzik_owca_stat1_label: "po optymalizacji",
     projects_wkdzik_owca_stat2_number: "1,5 MB",
@@ -848,7 +848,7 @@ const translations = {
     projects_wkdzik_owca_stat3_number: "-97%",
     projects_wkdzik_owca_stat3_label: "wagi pliku",
     projects_wkdzik_owca_stat4_number: "37×",
-    projects_wkdzik_owca_stat4_label: "lżej, bez utraty jakości",
+    projects_wkdzik_owca_stat4_label: "lżej, bez widocznej utraty jakości",
     projects_wkdzik_owca_context:
       "To jedno zdjęcie widoczne od razu na górze strony głównej. Przy miliardowych obrotach Amazon policzył, że każde dodatkowe 100 ms opóźnienia kosztowało ich 1% sprzedaży. Google z kolei podaje, że 53% użytkowników mobilnych opuszcza stronę, jeśli ładuje się dłużej niż 3 sekundy — a nowy użytkownik czekał na WKDZIK.pl 5–6 sekund.",
 
@@ -3453,7 +3453,7 @@ const translations = {
     projects_wkdzik_owca_alt_a: "Sheep with an energy drink — version A",
     projects_wkdzik_owca_alt_b: "Sheep with an energy drink — version B",
     projects_wkdzik_owca_result:
-      "<b>There was no way to guess — and that's the point. 😄</b> Both versions look identical. Version B weighs 1.5 MB, while version A, after lossless compression, is just 40 KB.",
+      "<b>There was no way to guess — and that's the point. 😄</b> Both versions look identical. Version B weighs 1.5 MB, while version A, after compression, is just 40 KB.",
     projects_wkdzik_owca_stat1_number: "40 KB",
     projects_wkdzik_owca_stat1_label: "after optimization",
     projects_wkdzik_owca_stat2_number: "1.5 MB",
@@ -3461,7 +3461,7 @@ const translations = {
     projects_wkdzik_owca_stat3_number: "-97%",
     projects_wkdzik_owca_stat3_label: "file size",
     projects_wkdzik_owca_stat4_number: "37×",
-    projects_wkdzik_owca_stat4_label: "lighter, no quality loss",
+    projects_wkdzik_owca_stat4_label: "lighter, no visible quality loss",
     projects_wkdzik_owca_context:
       "That's a single image visible right at the top of the homepage. At their scale, Amazon calculated that every extra 100ms of delay cost them 1% of sales. Google reports that 53% of mobile users abandon a page that takes longer than 3 seconds to load — and a new user waited 5–6 seconds on WKDZIK.pl.",
 
