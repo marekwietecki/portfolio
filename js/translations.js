@@ -840,7 +840,7 @@ const translations = {
     projects_wkdzik_owca_alt_a: "Owca z energetykiem — wersja A",
     projects_wkdzik_owca_alt_b: "Owca z energetykiem — wersja B",
     projects_wkdzik_owca_result:
-      "<b>Nie dało się zgadnąć — i o to chodzi. 😄</b> Obie wersje wyglądają identycznie. Wersja B waży 1,5 MB, wersja A po zmniejszeniu i kompresji — tylko 40 KB.",
+      "<b>Nie dało się zgadnąć — i o to chodzi. 😄</b> Obie wersje wyglądają identycznie. Wersja B waży 1,5 MB, wersja A po kompresji i zmniejszeniu bliżej docelowego rozmiaru — tylko 40 KB.",
     projects_wkdzik_owca_stat1_number: "40 KB",
     projects_wkdzik_owca_stat1_label: "po optymalizacji",
     projects_wkdzik_owca_stat2_number: "1,5 MB",
@@ -3453,7 +3453,7 @@ const translations = {
     projects_wkdzik_owca_alt_a: "Sheep with an energy drink — version A",
     projects_wkdzik_owca_alt_b: "Sheep with an energy drink — version B",
     projects_wkdzik_owca_result:
-      "<b>There was no way to guess — and that's the point. 😄</b> Both versions look identical. Version B weighs 1.5 MB, while version A, after resizing and compression, is just 40 KB.",
+      "<b>There was no way to guess — and that's the point. 😄</b> Both versions look identical. Version B weighs 1.5 MB, while version A, after compression and resizing closer to its display size, is just 40 KB.",
     projects_wkdzik_owca_stat1_number: "40 KB",
     projects_wkdzik_owca_stat1_label: "after optimization",
     projects_wkdzik_owca_stat2_number: "1.5 MB",
