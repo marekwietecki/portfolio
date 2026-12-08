@@ -119,9 +119,11 @@
   backface-visibility: hidden;
 }
 
+/* Safari 18.6 przy ściankach ustawionych dokładnie pod 90° rysuje same okładki
+   (znikają grzbiety i krawędzie stron). Stąd 89.9deg i +0.1px na okładce. */
 .f-front {
   inset: 0;
-  transform: translateZ(calc(var(--T) / 2));
+  transform: translateZ(calc(var(--T) / 2 + 0.1px));
   background: var(--cover) center / cover no-repeat, #ddd;
   border-radius: 2px 5px 5px 2px;
 }
@@ -154,7 +156,7 @@
   width: var(--T);
   height: 100%;
   left: calc((var(--W) - var(--T)) / 2);
-  transform: rotateY(-90deg) translateZ(calc(var(--W) / 2));
+  transform: rotateY(-89.9deg) translateZ(calc(var(--W) / 2));
   background:
     linear-gradient(
       90deg,
@@ -211,7 +213,7 @@
   width: var(--T);
   height: 100%;
   left: calc((var(--W) - var(--T)) / 2);
-  transform: rotateY(90deg) translateZ(calc(var(--W) / 2));
+  transform: rotateY(89.9deg) translateZ(calc(var(--W) / 2));
   background:
     repeating-linear-gradient(
       0deg,
@@ -229,11 +231,11 @@
 }
 
 .f-top {
-  transform: rotateX(90deg) translateZ(calc(var(--H) / 2));
+  transform: rotateX(89.9deg) translateZ(calc(var(--H) / 2));
 }
 
 .f-bottom {
-  transform: rotateX(-90deg) translateZ(calc(var(--H) / 2));
+  transform: rotateX(-89.9deg) translateZ(calc(var(--H) / 2));
 }
 
 /* --- KSIĄŻKI STOJĄCE -------------------------------------------------- */
