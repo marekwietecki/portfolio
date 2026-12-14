@@ -140,7 +140,7 @@ const translations = {
     project_web_planetroad_media_21: "Zrobienie pierwszego zdjęcia pod firmę",
     project_web_planetroad_media_22: "Zrobienie drugiego zdjęcia pod firmę",
     project_web_zpn_media_1: "Rolki na Instagramie",
-    project_web_zpn_media_2: "Rolki na Instagramie - jedna z 275 tys. wyświetleń na tle pozostałych",
+    project_web_zpn_media_2: "Rolki na Instagramie - jedna wyraźnie popularniejsza od pozostałych",
     project_web_zpn_media_3: "Strona główna - przed",
     project_web_zpn_media_4: "Strona główna - po",
     project_web_zpn_media_5: "O Nas - przed",
@@ -388,7 +388,7 @@ const translations = {
     cv_proj4_tag: "UX Audit · E-commerce",
     cv_proj5_title: "Strona Internetowa i Strategia Rozwoju Z Psiego Na Nasze",
     cv_proj5_desc:
-      "Redesign i optymalizacja strony marki behawiorystycznej - migracja hostingu i 3-krotna redukcja kosztów, przebudowa strony internetowej pod kątem użyteczności, estetyki oraz nowej kolorystyki, poprawa wydajności (Lighthouse mobile 42→85) oraz wsparcie strategii social media, która przyniosła pierwszy viral.",
+      "Redesign i optymalizacja strony marki behawiorystycznej - migracja hostingu i 3-krotna redukcja kosztów, przebudowa strony internetowej pod kątem użyteczności, estetyki oraz nowej kolorystyki, poprawa wydajności (Lighthouse mobile 42→85) oraz wsparcie strategii social media, która przyniosła pierwszy viral - rolka z ponad 280 tys. wyświetleń przy wcześniejszym maksimum 1,6 tys.",
     cv_proj5_tag: "UX Design · Web Performance · Growth",
     cv_proj6_title: "mWords - Aplikacja do Nauki Słownictwa",
     cv_proj6_desc:
@@ -1023,19 +1023,19 @@ const translations = {
     project_web_zpn_iter3_p1_text2: "zamiast wyłącznie cichych materiałów.",
     project_web_zpn_iter3_p2_text1: "Efekt przyszedł szybciej niż zakładaliśmy —",
     project_web_zpn_iter3_p2_bold:
-      "trzecia mówiona, ekspercka rolka osiągnęła ponad 275 tys. wyświetleń",
+      "trzecia mówiona, ekspercka rolka osiągnęła ponad 280 tys. wyświetleń",
     project_web_zpn_iter3_p2_text2:
-      ", podczas gdy nieme materiały wcześniej osiągały maksymalnie ok. 1,5 tys. wyświetleń. Oprócz zasięgu, rolka przyniosła ponad 800 nowych obserwujących — trzykrotnie zwiększając ich liczbę (z ok. 400 do ponad 1200) i otwierając kolejne możliwości przekuwania zaangażowanych odbiorców w klientów marki.",
-    project_web_zpn_stat_ig_views: "275K+",
+      ", podczas gdy nieme materiały wcześniej osiągały maksymalnie ok. 1,6 tys. wyświetleń. Oprócz zasięgu, rolka przyniosła ponad 800 nowych obserwujących — trzykrotnie zwiększając ich liczbę (z ok. 400 do ponad 1200) i otwierając kolejne możliwości przekuwania zaangażowanych odbiorców w klientów marki.",
+    project_web_zpn_stat_ig_views: "280K+",
     project_web_zpn_stat_ig_views_label: "Wyświetleń trzeciej mówionej rolki",
-    project_web_zpn_stat_ig_multiplier: "~183×",
+    project_web_zpn_stat_ig_multiplier: "175×+",
     project_web_zpn_stat_ig_multiplier_label:
-      "Więcej niż przeciętny niemy materiał",
+      "Więcej niż najlepszy wcześniejszy niemy materiał",
     project_web_zpn_stat_ig_followers: "+800",
     project_web_zpn_stat_ig_followers_label:
       "Nowych obserwujących (3× wzrost)",
     project_web_zpn_caption_instagram:
-      "275 tys. wyświetleń rolki na tle pozostałych materiałów (nawet 180× więcej)",
+      "Rolka na tle pozostałych materiałów - dziś ma ponad 280 tys. wyświetleń",
 
     project_web_zpn_iter4_heading:
       "Redesign strony głównej — koniec duplikacji treści",
@@ -1210,14 +1210,14 @@ const translations = {
     project_web_zpn_final_p_3:
       "✅ Uporządkowałem treść strony głównej i podstrony „O Nas”, eliminując zduplikowane sekcje „o mnie” i chaotyczną listę doświadczenia.",
     project_web_zpn_final_p_4:
-      "✅ Wsparłem strategię social media, która przyniosła pierwszy viral — ponad 275 tys. wyświetleń i +800 nowych obserwujących (3× wzrost).",
+      "✅ Wsparłem strategię social media, która przyniosła pierwszy viral — ponad 280 tys. wyświetleń i +800 nowych obserwujących (3× wzrost).",
     project_web_zpn_final_p_5:
       "✅ Zapewniłem pełną zgodność cookies z RODO oraz poprawki dostępności, budując większe zaufanie i bezpieczeństwo użytkowników.",
     project_web_zpn_stat_hosting_cost_2: "-66%",
     project_web_zpn_stat_hosting_cost_label_2: "Roczny koszt hostingu",
     project_web_zpn_stat_perf_2: "do +43 pkt",
     project_web_zpn_stat_perf_label_2: "Performance Lighthouse, mobile (42→85)",
-    project_web_zpn_stat_ig_views_2: "275K+",
+    project_web_zpn_stat_ig_views_2: "280K+",
     project_web_zpn_stat_ig_views_label_2: "Wyświetleń pierwszego virala",
     project_web_zpn_stat_ig_followers_2: "+800",
     project_web_zpn_stat_ig_followers_label_2: "Nowych obserwujących na IG",
@@ -2776,7 +2776,7 @@ const translations = {
     project_web_planetroad_media_21: "Taking the first photo for the company",
     project_web_planetroad_media_22: "Taking the second photo for the company",
     project_web_zpn_media_1: "Instagram Reels",
-    project_web_zpn_media_2: "Instagram Reels - one with 275k views next to the others",
+    project_web_zpn_media_2: "Instagram Reels - one clearly more popular than the others",
     project_web_zpn_media_3: "Home page - before",
     project_web_zpn_media_4: "Home page - after",
     project_web_zpn_media_5: "About Us - before",
@@ -3021,7 +3021,7 @@ const translations = {
     cv_proj4_tag: "UX Audit · E-commerce",
     cv_proj5_title: "Z Psiego Na Nasze - Website & Growth Strategy",
     cv_proj5_desc:
-      "Redesign and optimization of a dog-behaviorist brand's website - hosting migration and a 3x cost cut, a site rebuild focused on usability, aesthetics, and a new color palette, performance gains (Lighthouse mobile 42→85), and support for a social media strategy that landed its first viral hit.",
+      "Redesign and optimization of a dog-behaviorist brand's website - hosting migration and a 3x cost cut, a site rebuild focused on usability, aesthetics, and a new color palette, performance gains (Lighthouse mobile 42→85), and support for a social media strategy that landed its first viral hit - a Reel with over 280K views, up from a previous best of 1.6K.",
     cv_proj5_tag: "UX Design · Web Performance · Growth",
     cv_proj6_title: "mWords - Vocabulary Learning App",
     cv_proj6_desc:
@@ -3647,18 +3647,18 @@ const translations = {
     project_web_zpn_iter3_p1_text2: "instead of silent-only content.",
     project_web_zpn_iter3_p2_text1: "The payoff came faster than expected —",
     project_web_zpn_iter3_p2_bold:
-      "the third spoken, expert-style Reel reached over 275K views",
+      "the third spoken, expert-style Reel reached over 280K views",
     project_web_zpn_iter3_p2_text2:
-      ", while silent content had previously topped out at around 1,500 views. Beyond reach, the Reel brought in over 800 new followers — tripling the account (from around 400 to over 1,200) and opening up new ways to turn engaged viewers into clients.",
-    project_web_zpn_stat_ig_views: "275K+",
+      ", while silent content had previously topped out at around 1,600 views. Beyond reach, the Reel brought in over 800 new followers — tripling the account (from around 400 to over 1,200) and opening up new ways to turn engaged viewers into clients.",
+    project_web_zpn_stat_ig_views: "280K+",
     project_web_zpn_stat_ig_views_label: "Views on the third spoken Reel",
-    project_web_zpn_stat_ig_multiplier: "~183×",
+    project_web_zpn_stat_ig_multiplier: "175×+",
     project_web_zpn_stat_ig_multiplier_label:
-      "More than the average silent video",
+      "More than the best earlier silent video",
     project_web_zpn_stat_ig_followers: "+800",
     project_web_zpn_stat_ig_followers_label: "New followers (3× growth)",
     project_web_zpn_caption_instagram:
-      "275K views on one Reel against the rest of the account (up to 180× more)",
+      "The Reel next to the rest of the account - it now has over 280K views",
 
     project_web_zpn_iter4_heading:
       "Homepage redesign — the end of duplicated content",
@@ -3831,14 +3831,14 @@ const translations = {
     project_web_zpn_final_p_3:
       "✅ Organized the homepage and \"About Us\" content, removing duplicated \"about me\" sections and the chaotic experience list.",
     project_web_zpn_final_p_4:
-      "✅ Supported a social media strategy that landed the first viral hit — over 275K views and +800 new followers (3× growth).",
+      "✅ Supported a social media strategy that landed the first viral hit — over 280K views and +800 new followers (3× growth).",
     project_web_zpn_final_p_5:
       "✅ Delivered full GDPR cookie compliance and accessibility fixes, building more trust and safety for users.",
     project_web_zpn_stat_hosting_cost_2: "-66%",
     project_web_zpn_stat_hosting_cost_label_2: "Annual hosting cost",
     project_web_zpn_stat_perf_2: "up to +43 pts",
     project_web_zpn_stat_perf_label_2: "Lighthouse Performance, mobile (42→85)",
-    project_web_zpn_stat_ig_views_2: "275K+",
+    project_web_zpn_stat_ig_views_2: "280K+",
     project_web_zpn_stat_ig_views_label_2: "Views on the first viral Reel",
     project_web_zpn_stat_ig_followers_2: "+800",
     project_web_zpn_stat_ig_followers_label_2: "New Instagram followers",

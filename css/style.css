@@ -650,6 +650,14 @@ main:focus {
   transform: none;
 }
 
+/* element fixed powtarza się w druku na każdej kartce i "wypływał"
+   na dole poprzedniej strony PDF-a (np. w CV) */
+@media print {
+  .skipLink {
+    display: none !important;
+  }
+}
+
 /* stopka jest ciemna w obu motywach, więc ma jaśniejszą szarość */
 footer {
   --text-muted: #949494;

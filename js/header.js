@@ -74,7 +74,8 @@
     });
 
     // "Przejdź do treści": widoczny dopiero po naciśnięciu Tab
-    const main = document.querySelector("main");
+    // Strona z data-no-skip-link (CV, z którego eksportuje się PDF) go nie dostaje.
+    const main = document.querySelector("main:not([data-no-skip-link])");
     if (main) {
       if (!main.id) main.id = "content";
       main.setAttribute("tabindex", "-1");

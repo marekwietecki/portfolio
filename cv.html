@@ -471,11 +471,11 @@
         font-size: 18px;
         line-height: 1.25;
         color: #5c5c5c;
-        margin: 0 0 6px;
+        margin: 0 0 2px;
       }
 
       .entry ul {
-        margin: 0 0 6px;
+        margin: 0;
         padding-left: 21px;
         color: var(--cv-text-body);
       }
@@ -487,6 +487,7 @@
       }
 
       .entry-date {
+        margin-bottom: 8px;
         font-size: 14px;
         color: var(--cv-text-muted);
       }
@@ -733,6 +734,15 @@
         #zainteresowania {
           break-inside: avoid;
         }
+        /* projekt i certyfikat to kilka linijek, więc zostają w całości;
+           nazwa stanowiska nie zostaje na dole strony bez daty i treści */
+        .cert-item {
+          break-inside: avoid;
+        }
+        .entry-title,
+        .entry-date {
+          break-after: avoid;
+        }
       }
     </style>
     <script src="/js/translations.js"></script>
@@ -865,7 +875,7 @@
     </header>
     <section class="spaceX" id="spaceX"></section>
 
-    <main class="cvPageWrapper">
+    <main class="cvPageWrapper" data-no-skip-link>
       <div class="cvActions">
         <button class="downloadCvBtn" onclick="window.print()">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1013,6 +1023,9 @@
                 <h3 class="entry-title" data-i18n="cv_exp1_title">
                   UX Designer (Freelance)
                 </h3>
+                <div class="entry-date" data-i18n="cv_exp1_date">
+                  Czerwiec 2025 - Obecnie
+                </div>
                 <ul>
                   <li data-i18n="cv_exp1_item1">
                     Kompleksowe projektowanie i wdrażanie stron internetowych
@@ -1040,9 +1053,6 @@
                     produktu.
                   </li>
                 </ul>
-                <div class="entry-date" data-i18n="cv_exp1_date">
-                  Czerwiec 2025 - Obecnie
-                </div>
               </div>
               <div class="entry-location" data-i18n="cv_exp1_location">
                 Warszawa
@@ -1054,6 +1064,9 @@
                 <h3 class="entry-title" data-i18n="cv_exp2_title">
                   UX &amp; Web Designer (niepełny etat), PlanetRoad
                 </h3>
+                <div class="entry-date" data-i18n="cv_exp2_date">
+                  Maj 2024 - Obecnie
+                </div>
                 <ul>
                   <li data-i18n="cv_exp2_item1">
                     Analiza konkurencji, określanie grup docelowych, analiza
@@ -1089,9 +1102,6 @@
                     wsparcie graficzne firmy.
                   </li>
                 </ul>
-                <div class="entry-date" data-i18n="cv_exp2_date">
-                  Maj 2024 - Obecnie
-                </div>
               </div>
               <div class="entry-location" data-i18n="cv_exp2_location">
                 Warszawa
@@ -1104,6 +1114,9 @@
                   Prowadzenie indywidualnych zajęć edukacyjnych (Matematyka, j.
                   Angielski i Informatyka)
                 </h3>
+                <div class="entry-date" data-i18n="cv_exp3_date">
+                  Listopad 2023 - Obecnie
+                </div>
                 <ul>
                   <li data-i18n="cv_exp3_item1">
                     Rozwijanie umiejętności przystępnego tłumaczenia
@@ -1118,9 +1131,6 @@
                     słuchania.
                   </li>
                 </ul>
-                <div class="entry-date" data-i18n="cv_exp3_date">
-                  Listopad 2023 - Obecnie
-                </div>
               </div>
               <div class="entry-location" data-i18n="cv_exp3_location">
                 Łomianki
@@ -1148,8 +1158,7 @@
                 migracja hostingu i 3-krotna redukcja kosztów, przebudowa
                 strony internetowej pod kątem użyteczności, estetyki oraz
                 nowej kolorystyki, poprawa wydajności (Lighthouse mobile 42→85) oraz
-                wsparcie strategii social media, która przyniosła pierwszy
-                viral.
+                wsparcie strategii social media, która przyniosła pierwszy viral - rolka z ponad 280 tys. wyświetleń przy wcześniejszym maksimum 1,6 tys.
               </p>
               <p class="cert-date" data-i18n="cv_proj5_tag">
                 UX Design · Web Performance · Growth
@@ -1299,14 +1308,14 @@
                 <h3 class="entry-title" data-i18n="cv_edu3_title">
                   Magister Informatyki, PJATK
                 </h3>
+                <div class="entry-date" data-i18n="cv_edu3_date">
+                  Październik 2026 - Obecnie
+                </div>
                 <ul>
                   <li data-i18n="cv_edu3_item1">
                     Specjalizacja Interaktywne Media.
                   </li>
                 </ul>
-                <div class="entry-date" data-i18n="cv_edu3_date">
-                  Październik 2026 - Obecnie
-                </div>
               </div>
               <div class="entry-location" data-i18n="cv_edu3_location">
                 Warszawa
@@ -1318,6 +1327,9 @@
                 <h3 class="entry-title" data-i18n="cv_edu1_title">
                   Inżynier Informatyki, Uniwersytet Vizja
                 </h3>
+                <div class="entry-date" data-i18n="cv_edu1_date">
+                  Październik 2022 - Lipiec 2026
+                </div>
                 <ul>
                   <li data-i18n="cv_edu1_item1">
                     Specjalizacja User Experience &amp; Zarządzanie
@@ -1327,9 +1339,6 @@
                     Specjalizacja Projektowanie Aplikacji Mobilnych.
                   </li>
                 </ul>
-                <div class="entry-date" data-i18n="cv_edu1_date">
-                  Październik 2022 - Lipiec 2026
-                </div>
               </div>
               <div class="entry-location" data-i18n="cv_edu1_location">
                 Warszawa
@@ -1341,14 +1350,14 @@
                 <h3 class="entry-title" data-i18n="cv_edu2_title">
                   Wykształcenie Średnie, LO im. Króla Jana III Sobieskiego
                 </h3>
+                <div class="entry-date" data-i18n="cv_edu2_date">
+                  Wrzesień 2019 - Maj 2022
+                </div>
                 <ul>
                   <li data-i18n="cv_edu2_item1">
                     Rozszerzona Matematyka i j. Angielski.
                   </li>
                 </ul>
-                <div class="entry-date" data-i18n="cv_edu2_date">
-                  Wrzesień 2019 - Maj 2022
-                </div>
               </div>
               <div class="entry-location" data-i18n="cv_edu2_location">
                 Warszawa
