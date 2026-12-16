@@ -497,6 +497,11 @@ html[data-audience="recruiter"] .headerCta {
   gap: clamp(16px, 3vw, 40px);
 }
 
+/* bez tego "O mnie" łamało się na dwie linijki na tabletach i laptopach */
+.headerLinks > a {
+  white-space: nowrap;
+}
+
 /* Link-wrapper wokół loga w headerze — ciasno oplata obrazek */
 .headerNav > a.headerLink:first-child {
   display: inline-block;
