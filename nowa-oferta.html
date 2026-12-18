@@ -1,0 +1,3042 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <!-- Google Tag Manager 
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-KP2BLH2V');
+    </script>
+     End Google Tag Manager -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-5WEZ1GN7W6"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      // Zgoda: domyślnie brak, chyba że odwiedzający zaakceptował ją wcześniej.
+      // Odczyt jest tu (przed gtag("config")), żeby pierwszy page_view miał
+      // właściwy stan zgody. Kliknięcia banera obsługuje js/cookie.js.
+      var savedConsent = "denied";
+      try {
+        if (localStorage.getItem("cookieConsent") === "accepted") {
+          savedConsent = "granted";
+        }
+      } catch (e) {}
+      gtag("consent", "default", {
+        ad_storage: savedConsent,
+        analytics_storage: savedConsent,
+        ad_user_data: savedConsent,
+        ad_personalization: savedConsent,
+      });
+
+      gtag("js", new Date());
+
+      // GA4
+      gtag("config", "G-5WEZ1GN7W6");
+
+      // Google Ads
+      gtag("config", "AW-17997930573");
+    </script>
+    <!-- CLARITY (wyłączone: brak sygnału zgody; przy przywróceniu dodać clarity("consentv2") w cookie.js)
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "xpif7gh2qb");
+    </script>
+    -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oferta | Marek Wietecki</title>
+    <meta name="description" content="Przekształcam pomysły w dochodowe produkty cyfrowe: projekty UX poparte analityką, interaktywne prototypy i wdrożenie stron na serwer." />
+    <!-- wersja robocza: dostępna pod adresem, ale poza wyszukiwarkami i mapą strony -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href="https://marekwietecki.pl/nowa-oferta.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Marek Wietecki" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="Oferta | Marek Wietecki" />
+    <meta property="og:description" content="Przekształcam pomysły w dochodowe produkty cyfrowe: projekty UX poparte analityką, interaktywne prototypy i wdrożenie stron na serwer." />
+    <meta property="og:url" content="https://marekwietecki.pl/nowa-oferta.html" />
+    <meta property="og:image" content="https://marekwietecki.pl/assets/og/default.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oferta Marka Wieteckiego - UX &amp; Product Designer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oferta | Marek Wietecki" />
+    <meta name="twitter:description" content="Przekształcam pomysły w dochodowe produkty cyfrowe: projekty UX poparte analityką, interaktywne prototypy i wdrożenie stron na serwer." />
+    <meta name="twitter:image" content="https://marekwietecki.pl/assets/og/default.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/brand/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/brand/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/brand/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content="MW Design" />
+    <link rel="manifest" href="/assets/brand/site.webmanifest" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      /* ==========================================================================
+   PAGE SPECIFIC STYLES — OFFER & CONTACT (OFFER PAGE)
+   ========================================================================== */
+
+      /* --- BREADCRUMBS --- */
+      .arrow {
+        font-size: smaller;
+        color: var(--text-muted);
+      }
+
+      .breadcrumbs {
+        color: var(--text-secondary);
+        margin-left: 6vw;
+        cursor: pointer;
+        transition: color 0.2s ease;
+      }
+
+      .breadcrumbs:hover {
+        color: var(--text-heading);
+        text-decoration: underline;
+        text-decoration-color: var(--accent);
+      }
+
+      .currentCard {
+        color: var(--text-muted);
+      }
+
+      .breadcrumbsWrapper {
+        padding-top: 1%;
+      }
+
+      /* --- INNER CONTENT & GALLERY --- */
+      .titleWrapper {
+        display: flex;
+        padding-left: 6vw;
+        margin-top: 4vw;
+      }
+
+      .galleryWrapper {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 8vw 6vw;
+        padding: 0vw 4vw 2vw 4vw;
+      }
+
+      .galleryItem {
+        display: flex;
+        justify-content: center;
+      }
+
+      .itemContainer {
+        text-align: center;
+        max-width: 100%;
+      }
+
+      .itemContainer img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 16px;
+        border: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-header);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+      }
+
+      .itemContainer img:hover {
+        transform: scale(1.05);
+        box-shadow: var(--shadow-header-scrolled);
+      }
+
+      .itemContainer p {
+        margin-top: 1rem;
+        font-size: 1rem;
+        color: var(--text-secondary);
+      }
+
+      /* ========================================================
+   STYLE DLA STRONY OFERTA (MINIMAL & PRODUCT DESIGN LOOK)
+   ======================================================== */
+      .offerPage {
+        width: 100%;
+        margin-top: 2vh;
+        padding-bottom: 60px;
+        box-sizing: border-box;
+      }
+
+      .offerHero {
+        box-sizing: border-box;
+        padding: 8vh 6vw 4vh 6vw;
+        max-width: 1100px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .badge {
+        display: inline-block;
+        background-color: rgba(30, 110, 214, 0.12);
+        color: var(--accent-text);
+        font-size: 13px;
+        font-weight: 700;
+        padding: 6px 16px;
+        border-radius: 30px;
+        margin-bottom: 16px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .offerHeading {
+        font-size: clamp(1.75rem, 4vw, 2.75rem);
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--text-heading);
+        margin: 16px 0;
+        text-align: left;
+      }
+
+      .heroSubtext {
+        font-size: clamp(1rem, 1.2vw, 1.25rem);
+        font-weight: 400;
+        color: var(--text-secondary);
+        line-height: 1.5;
+        max-width: 800px;
+        margin: 16px 0;
+      }
+
+      /* ========================================================
+   PAKIETY (tabela porównawcza nad ofertą)
+   ======================================================== */
+      .packagesSection {
+        box-sizing: border-box;
+        padding: 2vh 6vw 4vh;
+        max-width: 1100px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .packagesSection h2 {
+        font-family: inherit;
+        line-height: normal;
+        font-size: clamp(1.4rem, 2.4vw, 1.75rem);
+        font-weight: 700;
+        color: var(--text-heading);
+        margin: 0 0 20px;
+      }
+
+      .packagesScroll {
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 28px;
+        box-shadow: var(--shadow-header);
+        overflow-x: auto;
+        /* ukryte teksty (pkgSr) są absolutne, bez tego wypychają stronę w bok */
+        position: relative;
+      }
+
+      .packagesTable {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: separate;
+        border-spacing: 0;
+        text-align: left;
+      }
+
+      .packagesTable th,
+      .packagesTable td {
+        padding: 16px 20px;
+        border-top: 1px solid var(--border-subtle);
+        vertical-align: middle;
+      }
+
+      .packagesTable thead th {
+        border-top: 0;
+        vertical-align: top;
+        padding-top: 24px;
+        padding-bottom: 24px;
+      }
+
+      .packagesTable tbody th {
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        background: var(--bg-card);
+        width: 36%;
+        font-size: 14.5px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: var(--text-primary);
+      }
+
+      .packagesTable tbody th small {
+        display: block;
+        margin-top: 2px;
+        font-size: 13px;
+        font-weight: 400;
+        color: var(--text-secondary);
+      }
+
+      .packagesTable td {
+        text-align: center;
+        width: 21.33%;
+      }
+
+      /* kolumna polecana */
+      .packagesTable .isFeatured {
+        background: color-mix(in srgb, var(--accent) 6%, var(--bg-card));
+      }
+
+      .pkgBadgeSlot {
+        display: block;
+        min-height: 30px;
+        margin-bottom: 6px;
+      }
+
+      .pkgBadge {
+        display: inline-block;
+        padding: 5px 14px;
+        border-radius: 30px;
+        font-size: 12.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        background: var(--accent-fill);
+        color: #fff;
+      }
+
+      .pkgBadge.isOutline {
+        background: transparent;
+        color: var(--accent-text);
+        border: 1px solid var(--accent);
+      }
+
+      .pkgName {
+        display: block;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 1.2;
+        color: var(--text-heading);
+      }
+
+      .pkgSub {
+        display: block;
+        min-height: 1.4em;
+        margin-top: 2px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--accent-text);
+      }
+
+      .pkgTag {
+        display: block;
+        margin-top: 8px;
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 1.4;
+        color: var(--text-secondary);
+      }
+
+      .pkgCheck {
+        width: 22px;
+        height: 22px;
+        color: var(--accent);
+        vertical-align: middle;
+      }
+
+      .pkgNo {
+        color: var(--text-muted);
+      }
+
+      .pkgSr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
+      /* telefon: węższa kolumna z opisami, żeby obok niej było widać pakiet */
+      @media (max-width: 640px) {
+        .packagesSection {
+          padding-left: 4vw;
+          padding-right: 4vw;
+        }
+
+        .packagesTable {
+          min-width: 600px;
+          table-layout: fixed;
+        }
+
+        .packagesTable th,
+        .packagesTable td {
+          padding: 14px 12px;
+        }
+
+        .packagesTable tbody th {
+          width: 150px;
+          font-size: 13.5px;
+        }
+
+        .packagesTable tbody th small {
+          font-size: 12.5px;
+        }
+
+        .packagesTable td {
+          width: auto;
+        }
+
+        .pkgName {
+          font-size: 18px;
+        }
+      }
+
+      .packagesScroll:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        outline-offset: 3px;
+      }
+
+      /* ========================================================
+   GRID Z KARTAMI OFERTY
+   ======================================================== */
+      .servicesGrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 24px;
+        box-sizing: border-box;
+        padding: 4vh 6vw;
+        max-width: 1100px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .serviceCard {
+        background: var(--bg-card);
+        border-radius: 28px;
+        padding: 32px;
+        box-shadow: var(--shadow-header);
+        border: 1px solid var(--border-subtle);
+        display: flex;
+        position: relative;
+        will-change: transform;
+        flex-direction: column;
+        transition: transform 0.3s ease, box-shadow 0.3s ease,
+          border-color 0.3s ease, background-color 0.25s ease;
+        box-sizing: border-box;
+        width: 100%;
+      }
+
+      .serviceCard:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+        box-shadow: var(--shadow-header-scrolled);
+      }
+
+      /* ========================================================
+   KARTA 1: Paleta 🎨 — baza i mikroanimacje
+   ======================================================== */
+      .serviceCard:nth-child(1) .serviceIcon {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        z-index: 10;
+        overflow: visible;
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+
+      .serviceCard:nth-child(1) .serviceIcon::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(121, 40, 202, 0.15) 0%,
+          rgba(255, 0, 123, 0.15) 50%,
+          transparent 70%
+        );
+        transform: translate(-50%, -50%) scale(0);
+        z-index: -1;
+        pointer-events: none;
+        transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+
+      .serviceCard:nth-child(1) .serviceIcon .drop {
+        position: absolute;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 20;
+        opacity: 0;
+      }
+
+      @media (hover: hover) {
+        .serviceCard:hover:nth-child(1) .serviceIcon::before {
+          transform: translate(-50%, -50%) scale(1.5);
+          opacity: 0.4;
+          animation: gradientBreath 4s linear infinite;
+        }
+
+        .serviceCard:hover:nth-child(1) .serviceIcon {
+          animation: floatPalette 2.2s ease-in-out infinite alternate;
+        }
+
+        .serviceCard:hover:nth-child(1) .serviceIcon .drop {
+          animation: dropFly var(--dur) var(--delay) ease-out infinite;
+        }
+      }
+
+      .serviceCard:nth-child(1).is-visible .serviceIcon::before {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0.4;
+        animation: gradientBreath 4s linear infinite;
+      }
+
+      .serviceCard:nth-child(1).is-visible .serviceIcon {
+        animation: floatPalette 2.2s ease-in-out infinite alternate;
+      }
+
+      .serviceCard:nth-child(1).is-visible .serviceIcon .drop {
+        animation: dropFly var(--dur) var(--delay) ease-out infinite;
+      }
+
+      @keyframes floatPalette {
+        0% {
+          transform: translateY(0px) rotate(-5deg) scale(1);
+        }
+        50% {
+          transform: translateY(-10px) rotate(4deg) scale(1.12);
+        }
+        100% {
+          transform: translateY(-14px) rotate(7deg) scale(1.15);
+        }
+      }
+
+      @keyframes dropFly {
+        0% {
+          opacity: 0.85;
+          transform: translate(0, 0) scale(1);
+        }
+        100% {
+          opacity: 0;
+          transform: translate(var(--tx), var(--ty)) scale(0.25);
+        }
+      }
+
+      /* ========================================================
+   KARTA 2: Lupa 🔍 — baza i skanowanie
+   ======================================================== */
+      .serviceCard:nth-child(2) .serviceIcon {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        z-index: 10;
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+
+      .serviceCard:nth-child(2),
+      .serviceCard:nth-child(2) .serviceHeader {
+        overflow: visible;
+      }
+
+      .serviceCard:nth-child(2) .serviceIcon::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(255, 215, 0, 0.12) 0%,
+          rgba(255, 140, 0, 0.12) 40%,
+          transparent 70%
+        );
+        transform: translate(-50%, -50%) scale(0);
+        z-index: -1;
+        pointer-events: none;
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+
+      @media (hover: hover) {
+        .serviceCard:hover:nth-child(2) .serviceIcon::before {
+          transform: translate(-50%, -50%) scale(1.4);
+        }
+
+        .serviceCard:hover:nth-child(2) .serviceIcon {
+          animation: bigScan 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+      }
+
+      .serviceCard:nth-child(2).is-visible .serviceIcon::before {
+        transform: translate(-50%, -50%) scale(1.4);
+      }
+
+      .serviceCard:nth-child(2).is-visible .serviceIcon {
+        animation: bigScan 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+
+      @keyframes bigScan {
+        0% {
+          transform: translate(0, 0) scale(1) rotate(0deg);
+        }
+        15% {
+          transform: translate(-30px, -25px) scale(1.25) rotate(-12deg);
+        }
+        30% {
+          transform: translate(45px, -35px) scale(1.3) rotate(15deg);
+        }
+        45% {
+          transform: translate(55px, 20px) scale(1.2) rotate(-8deg);
+        }
+        60% {
+          transform: translate(-25px, 40px) scale(1.15) rotate(20deg);
+        }
+        75% {
+          transform: translate(-45px, 10px) scale(1.25) rotate(-5deg);
+        }
+        90% {
+          transform: translate(10px, -15px) scale(1.1) rotate(8deg);
+        }
+        100% {
+          transform: translate(0, 0) scale(1) rotate(0deg);
+        }
+      }
+
+      /* ========================================================
+   KARTA 3: Zębatka ⚙️ — obrót
+   ======================================================== */
+      .serviceCard:nth-child(3) .serviceIcon {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        z-index: 1;
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+
+      .serviceCard:nth-child(3) .serviceIcon::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(0, 223, 216, 0.12) 0%,
+          rgba(0, 122, 255, 0.1) 45%,
+          transparent 70%
+        );
+        transform: translate(-50%, -50%) scale(0);
+        z-index: -1;
+        pointer-events: none;
+        transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+
+      @media (hover: hover) {
+        .serviceCard:hover:nth-child(3) .serviceIcon::before {
+          transform: translate(-50%, -50%) scale(1.6);
+        }
+
+        .serviceCard:hover:nth-child(3) .serviceIcon {
+          animation: spinGear 3.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+      }
+
+      .serviceCard:nth-child(3).is-visible .serviceIcon::before {
+        transform: translate(-50%, -50%) scale(1.4);
+      }
+
+      .serviceCard:nth-child(3).is-visible .serviceIcon {
+        animation: spinGear 3.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+
+      @keyframes spinGear {
+        0% {
+          transform: rotate(0deg) scale(1);
+        }
+        50% {
+          transform: rotate(180deg) scale(1.1);
+        }
+        100% {
+          transform: rotate(360deg) scale(1);
+        }
+      }
+
+      /* --- NAGŁÓWKI I OPISY KART --- */
+      .serviceHeader {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+
+      .serviceIcon {
+        font-size: 24px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 14px;
+        flex-shrink: 0;
+      }
+
+      .serviceCard h2 {
+        font-family: inherit;
+        line-height: normal;
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--text-heading);
+        margin: 0;
+      }
+
+      .serviceDesc {
+        font-size: 14px;
+        font-weight: 400;
+        color: var(--text-secondary);
+        line-height: 1.4;
+        margin-bottom: 20px;
+      }
+
+      .serviceList {
+        list-style: none;
+        padding: 0;
+        margin: auto 0 0 0;
+        border-top: 1px solid var(--border-subtle);
+        padding-top: 20px;
+      }
+
+      .serviceList li {
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--text-secondary);
+        margin-bottom: 10px;
+        position: relative;
+        padding-left: 20px;
+      }
+
+      .serviceList li::before {
+        content: "•";
+        color: var(--accent);
+        font-weight: bold;
+        position: absolute;
+        left: 5px;
+        top: -1px;
+      }
+
+      .serviceProject {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+
+      .serviceProject span {
+        color: var(--text-body);
+        font-size: 12px;
+      }
+
+      .serviceProject a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 12px;
+      }
+
+      .serviceProject a:hover {
+        text-decoration: underline;
+      }
+
+      .serviceCta {
+        align-self: stretch;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 20px;
+        padding: 10px 16px;
+        white-space: nowrap;
+        border: 1px solid var(--accent);
+        border-radius: 40px;
+        color: var(--accent);
+        font-size: 13.5px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+      }
+
+      .serviceCta:hover {
+        background: color-mix(in srgb, var(--accent) 12%, transparent);
+        transform: translateY(-1px);
+      }
+
+      .serviceCta:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        outline-offset: 3px;
+      }
+
+      #form {
+        scroll-margin-top: 90px;
+      }
+
+      /* =========================
+   PROCESS SECTION
+========================= */
+
+      .processSection {
+        width: 100%;
+        padding: 6vh 6vw;
+        /* padding: clamp(80px, 10vw, 140px) 0; */
+      }
+
+      /* Duże ekrany: węższa kolumna (Jak pracuję + Project Hub), łatwiej się czyta */
+      @media (min-width: 1000px) {
+        .processSection {
+          padding-inline: max(9vw, calc((100% - 1200px) / 2));
+        }
+      }
+
+      .processHeader {
+        max-width: 820px;
+        margin-bottom: clamp(40px, 6vw, 72px);
+      }
+
+      .processHeader h2 {
+        max-width: 780px;
+        margin: 14px 0 20px;
+        font-family: "Unbounded", sans-serif;
+        font-size: clamp(2rem, 4.5vw, 4.25rem);
+        font-weight: 650;
+        line-height: 1.08;
+        letter-spacing: -0.04em;
+        color: var(--text-heading);
+      }
+
+      .processHeader p {
+        max-width: 700px;
+        margin: 0;
+        font-size: clamp(1rem, 1.5vw, 1.2rem);
+        line-height: 1.7;
+        color: var(--text-body);
+      }
+
+      /* Badge */
+
+      .sectionBadge {
+        display: inline-flex;
+        align-items: center;
+        width: fit-content;
+        padding: 7px 12px;
+        border: 1px solid var(--border-subtle);
+        border-radius: 999px;
+        background: var(--bg-card);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      /* =========================
+   PROCESS CARDS
+========================= */
+
+      .processGrid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .processCard {
+        position: relative;
+        min-height: 230px;
+        padding: clamp(24px, 3vw, 36px);
+        overflow: hidden;
+        border: 1px solid var(--border-subtle);
+        border-radius: 24px;
+        background: var(--bg-card);
+        transition: transform 0.25s ease, border-color 0.25s ease,
+          background-color 0.25s ease;
+      }
+      .processCard {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.6s ease, transform 0.6s ease,
+          border-color 0.25s ease, background-color 0.25s ease;
+      }
+
+      .processGrid.is-visible .processCard {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .processGrid .processCard:nth-child(1) {
+        transition-delay: 0s;
+      }
+      .processGrid .processCard:nth-child(2) {
+        transition-delay: 0.15s;
+      }
+      .processGrid .processCard:nth-child(3) {
+        transition-delay: 0.3s;
+      }
+      .processGrid .processCard:nth-child(4) {
+        transition-delay: 0.45s;
+      }
+      .processGrid .processCard:nth-child(5) {
+        transition-delay: 0.6s;
+      }
+      .processGrid .processCard:nth-child(6) {
+        transition-delay: 0.75s;
+      }
+      .processGrid .processCard:nth-child(7) {
+        transition-delay: 0.9s;
+      }
+
+      .processCard::after {
+        content: "";
+        position: absolute;
+        right: -70px;
+        bottom: -90px;
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        background: var(--accent);
+        filter: blur(80px);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+
+      .processCard:hover {
+        transform: translateY(-5px);
+        border-color: var(--accent);
+      }
+
+      .processCard:hover::after {
+        opacity: 0.16;
+      }
+
+      .processNumber {
+        display: block;
+        margin-bottom: 32px;
+        color: var(--accent);
+        font-family: "Unbounded", sans-serif;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+
+      .processCard h3 {
+        position: relative;
+        z-index: 1;
+        margin: 0 0 12px;
+        font-size: clamp(1.15rem, 2vw, 1.5rem);
+        line-height: 1.25;
+        color: var(--text-heading);
+      }
+
+      .processCard p {
+        position: relative;
+        z-index: 1;
+        max-width: 520px;
+        margin: 0;
+        color: var(--text-body);
+        font-size: 0.98rem;
+        line-height: 1.65;
+      }
+
+      .processCardPayment {
+        grid-column: 1 / -1;
+      }
+
+      @media (max-width: 700px) {
+        .processCardPayment {
+          grid-column: auto;
+        }
+      }
+
+      /* =========================
+   PROJECT HUB
+========================= */
+
+      .projectHubCard {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+        gap: clamp(32px, 6vw, 80px);
+        align-items: center;
+        margin-top: 24px;
+        padding: clamp(30px, 5vw, 64px);
+        overflow: hidden;
+        border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+        border-radius: 28px;
+        background: linear-gradient(
+          135deg,
+          color-mix(in srgb, var(--accent) 14%, var(--bg-card)),
+          var(--bg-card)
+        );
+      }
+
+      .projectHubCard::before {
+        content: "";
+        position: absolute;
+        top: -180px;
+        right: -100px;
+        width: 400px;
+        height: 400px;
+        border-radius: 50%;
+        background: var(--accent);
+        filter: blur(140px);
+        opacity: 0.16;
+        pointer-events: none;
+      }
+
+      .projectHubContent,
+      .projectHubList {
+        position: relative;
+        z-index: 1;
+      }
+
+      .projectHubContent h3 {
+        max-width: 600px;
+        margin: 18px 0 16px;
+        font-family: "Unbounded", sans-serif;
+        font-size: clamp(1.6rem, 3vw, 2.7rem);
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        color: var(--text-heading);
+      }
+
+      .projectHubContent p {
+        max-width: 620px;
+        margin: 0;
+        color: var(--text-body);
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+
+      .projectHubList {
+        display: grid;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .projectHubList li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        padding: 13px 16px;
+        border: 1px solid var(--border-subtle);
+        border-radius: 12px;
+        background: color-mix(in srgb, var(--bg-card) 82%, transparent);
+        color: var(--text-heading);
+        font-size: 0.94rem;
+        line-height: 1.4;
+
+        /* Stan początkowy */
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.55s ease, transform 0.55s ease;
+        transition-delay: calc(var(--item-index) * 0.2s);
+      }
+
+      .projectHubList.is-visible li {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .projectHubList li::before {
+        content: "✓";
+        flex: 0 0 auto;
+        color: var(--accent);
+        font-weight: 800;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .projectHubList li {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+      }
+
+      /* =========================
+   RESPONSIVE
+========================= */
+
+      @media (max-width: 900px) {
+        .projectHubCard {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .processGrid {
+          grid-template-columns: 1fr;
+        }
+
+        .processCard {
+          min-height: auto;
+          border-radius: 20px;
+        }
+
+        .processNumber {
+          margin-bottom: 24px;
+        }
+
+        .projectHubCard {
+          padding: 26px 20px;
+          border-radius: 22px;
+        }
+      }
+
+      /* Ograniczenie animacji dla dostępności */
+
+      @media (prefers-reduced-motion: reduce) {
+        .processCard {
+          transition: none;
+        }
+
+        .processCard:hover {
+          transform: none;
+        }
+      }
+
+      /* ========================================================
+   SEKCJA TESTIMONIALS (REKOMENDACJE)
+   ======================================================== */
+      .testimonials-section {
+        padding: 80px 20px;
+        margin: 40px auto;
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
+        overflow: hidden;
+        background-color: transparent;
+      }
+
+      .testimonials-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .testimonials-title {
+        text-align: center;
+        font-size: 1.875rem;
+        font-weight: 700;
+        color: var(--text-heading);
+        margin: 0 0 8px 0;
+      }
+
+      .testimonials-subtitle {
+        text-align: center;
+        font-size: 1rem;
+        color: var(--text-secondary);
+        margin: 0 0 40px 0;
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 24px;
+      }
+
+      .testimonial-card {
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: var(--shadow-header);
+        transition: transform 0.2s ease, box-shadow 0.2s ease,
+          border-color 0.2s ease, background-color 0.25s ease;
+      }
+
+      .testimonial-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+        box-shadow: var(--shadow-header-scrolled);
+      }
+
+      .testimonial-stars {
+        color: #f59e0b;
+        font-size: 1.1rem;
+        margin-bottom: 14px;
+        letter-spacing: 2px;
+      }
+
+      .testimonial-text {
+        font-size: 0.975rem;
+        line-height: 1.6;
+        color: var(--text-secondary);
+        margin: 0 0 24px 0;
+        font-style: italic;
+      }
+
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .author-avatar {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background-color: var(--border-subtle);
+        color: var(--text-heading);
+        font-weight: 600;
+        font-size: 0.875rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .author-info {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .author-info strong {
+        font-size: 0.95rem;
+        color: var(--text-heading);
+        font-weight: 600;
+      }
+
+      .author-info span {
+        font-size: 0.825rem;
+        color: var(--text-muted);
+      }
+
+      @media (max-width: 640px) {
+        .testimonials-title {
+          font-size: 1.5rem;
+        }
+        .testimonials-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ========================================================
+   SEKCJA CTA EXTRALINK
+   ======================================================== */
+      .offerCta {
+        margin: 6vh auto;
+        border-radius: 32px;
+        padding: 48px;
+        text-align: center;
+        max-width: 1100px;
+        box-sizing: border-box;
+        width: calc(100% - 12vw);
+      }
+
+      .ctaContainer {
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .offerCta h2 {
+        font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+        font-weight: 600;
+        color: var(--text-heading);
+        margin-bottom: 12px;
+      }
+
+      .offerCta p {
+        font-size: 14px;
+        font-weight: 400;
+        color: var(--text-secondary);
+        text-align: center;
+        margin-bottom: 28px;
+      }
+
+      .ctaButtons {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .btnPrimary {
+        background-color: var(--accent-fill);
+        color: #ffffff !important;
+        padding: 14px 28px;
+        border-radius: 48px;
+        font-weight: 600;
+        font-size: 15px;
+        transition: transform 0.2s ease, background-color 0.3s ease;
+        box-shadow: 0 4px 12px rgba(30, 110, 214, 0.25);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .btnPrimary:hover {
+        background-color: var(--accent-hover, #145cb3);
+        transform: scale(1.03);
+        color: #ffffff !important;
+      }
+
+      .btnSecondary {
+        background-color: var(--bg-card);
+        color: var(--text-heading) !important;
+        padding: 14px 28px;
+        border-radius: 48px;
+        font-weight: 600;
+        font-size: 15px;
+        border: 1px solid var(--border-subtle);
+        transition: background-color 0.3s ease, transform 0.2s ease,
+          border-color 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .btnSecondary:hover {
+        background-color: var(--border-subtle);
+        transform: scale(1.03);
+      }
+
+      @media (max-width: 740px) {
+        .offerPage {
+          margin-top: 4vh;
+        }
+        .offerCta {
+          padding: 32px 20px;
+          margin: 4vh auto;
+          width: calc(100% - 8vw);
+        }
+        .ctaButtons {
+          flex-direction: column;
+          width: 100%;
+        }
+        .btnPrimary,
+        .btnSecondary {
+          width: 100%;
+          box-sizing: border-box;
+          text-align: center;
+        }
+      }
+
+      /* ========================================================
+   FORMULARZ KONTAKTOWY Z MIKRO-INTERAKCJĄ PIŁKARSKĄ
+   ======================================================== */
+      .spaceX {
+        width: 100%;
+        padding-top: 0px;
+      }
+
+      .formWrapper {
+        padding: clamp(24px, 5vh, 56px) 6vw clamp(48px, 10vh, 120px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      form {
+        max-width: 540px;
+        width: 100%;
+        margin: auto;
+        background: var(--bg-card);
+        padding: 44px 48px;
+        border-radius: 32px;
+        border: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-header);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        transition: background-color 0.25s ease, border-color 0.25s ease;
+      }
+
+      .formHeading {
+        margin-top: 0;
+        margin-bottom: 24px;
+        font-size: 28px;
+        align-self: flex-start;
+        color: var(--text-heading);
+      }
+
+      .form-contrast {
+        color: var(--text-muted);
+      }
+
+      /* Piłkarska animacja */
+      .football-pitch {
+        display: inline-block;
+        width: 50px;
+        height: 32px;
+        position: relative;
+        vertical-align: middle;
+      }
+
+      .form-ball {
+        font-size: 12px;
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        z-index: 2;
+        transition: transform 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+          left 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        margin-top: 2px;
+      }
+
+      .form-goal {
+        font-size: 28px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        transition: transform 0.2s ease, filter 0.2s ease;
+        z-index: 1;
+        padding-bottom: 8px;
+      }
+
+      @media (max-width: 480px) {
+        form {
+          padding: 32px 24px;
+        }
+        .formHeading {
+          font-size: 20px;
+        }
+        .football-pitch {
+          width: 40px;
+          height: 20px;
+        }
+        .form-ball {
+          font-size: 9px;
+        }
+        .form-goal {
+          font-size: 20px;
+        }
+      }
+
+      form:focus-within .form-ball {
+        left: 72%;
+        transform: translateY(-50%) rotate(360deg);
+      }
+
+      form:focus-within .form-goal {
+        transform: translateY(-50%) scale(1.1) translateX(2px);
+        filter: drop-shadow(0 0 6px rgba(30, 110, 214, 0.4));
+      }
+
+      .headingWrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-self: center;
+        justify-content: center;
+        margin-bottom: 0px;
+      }
+
+      .settlements {
+        font-size: 0.6em;
+        font-weight: 400;
+        color: var(--text-muted);
+        margin-bottom: 40px;
+      }
+
+      label {
+        font-weight: 500;
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+        margin-bottom: 4px;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px 16px;
+        background: var(--bg-card);
+        color: var(--text-heading);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        box-sizing: border-box;
+        font-size: 1rem;
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+        transition: border-color 0.3s ease, box-shadow 0.3s ease,
+          background-color 0.25s ease;
+        margin-bottom: 16px;
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: var(--accent);
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(30, 110, 214, 0.2);
+      }
+
+      input::placeholder,
+      textarea::placeholder {
+        color: var(--text-muted);
+        opacity: 1;
+      }
+
+      .form-button {
+        display: inline-flex;
+        align-items: center;
+        align-self: center;
+        justify-content: center;
+        gap: 10px;
+
+        max-width: 80%;
+        padding: 12px 24px;
+        margin-top: 16px;
+
+        background-color: var(--accent-fill);
+        color: #fff;
+        border: 1px solid var(--accent-fill);
+        border-radius: 40px;
+        box-shadow: 0 4px 12px rgba(30, 110, 214, 0.25);
+
+        font-family: inherit;
+        font-size: 1rem;
+        font-weight: 600;
+
+        cursor: pointer;
+        overflow: hidden;
+
+        transition: transform 0.2s ease, background-color 0.2s ease,
+          border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .form-button:hover {
+        transform: translateY(-2px);
+        background-color: var(--accent-hover);
+        border-color: var(--accent-hover);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      }
+
+      .form-button:active {
+        transform: translateY(0);
+      }
+
+      .form-button:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 30%, transparent);
+        outline-offset: 3px;
+      }
+
+      .form-button-plane {
+        flex-shrink: 0;
+        transition: transform 0.25s ease;
+      }
+
+      .form-button:hover .form-button-plane {
+        animation: sendPlane 0.7s ease-in-out;
+      }
+
+      @keyframes sendPlane {
+        0% {
+          opacity: 1;
+          transform: translate(0, 0) rotate(0);
+        }
+
+        45% {
+          opacity: 1;
+          transform: translate(-4px, 3px) rotate(-6deg);
+        }
+
+        100% {
+          opacity: 0;
+          transform: translate(34px, -24px) rotate(8deg);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .form-button,
+        .form-button-plane {
+          transition: none;
+        }
+
+        .form-button:hover .form-button-plane {
+          animation: none;
+        }
+      }
+
+      /* ---------- FORMULARZ WIELOETAPOWY ---------- */
+      .form-lead {
+        margin: -20px 0 24px;
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+
+      fieldset.form-step {
+        border: 0;
+        margin: 0;
+        padding: 0;
+        min-width: 0;
+        outline: none;
+      }
+
+      .form-step legend {
+        padding: 0;
+        margin-bottom: 14px;
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--text-heading);
+      }
+
+      /* Podpisy pól: więcej oddechu między podpisem a ramką inputa */
+      .form-step > label[for] {
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      /* Z JS pokazujemy jeden krok naraz; bez JS wszystkie są widoczne i
+         formularz wysyła się zwykłym POST-em. */
+      .is-stepped .form-step {
+        display: none;
+      }
+
+      .is-stepped .form-step.is-active {
+        display: block;
+        animation: stepIn 0.3s ease both;
+      }
+
+      @keyframes stepIn {
+        from {
+          opacity: 0;
+          transform: translateX(12px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      .form-step + .form-step {
+        margin-top: 24px;
+      }
+
+      .is-stepped .form-step + .form-step {
+        margin-top: 0;
+      }
+
+      [data-js-only] {
+        display: none;
+      }
+
+      .is-stepped [data-js-only] {
+        display: flex;
+      }
+
+      .form-progress {
+        margin-bottom: 20px;
+      }
+
+      .stepper {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+      }
+
+      .stepper span {
+        height: 4px;
+        border-radius: 4px;
+        background: var(--border-subtle);
+        transition: background-color 0.3s ease;
+      }
+
+      .stepper span.is-done {
+        background: var(--accent);
+      }
+
+      .step-count {
+        margin: 8px 0 0;
+        font-size: 0.8rem;
+        color: var(--text-secondary);
+      }
+
+      /* Kafelki wyboru (radio) */
+      .choice-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .choice-grid-row {
+        grid-template-columns: 1fr;
+      }
+
+      .choice-wide {
+        grid-column: 1 / -1;
+      }
+
+      .choice {
+        position: relative;
+        display: block;
+        margin: 0;
+        cursor: pointer;
+      }
+
+      .choice input[type="radio"] {
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        pointer-events: none;
+      }
+
+      .choice-text {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: 100%;
+        padding: 12px 14px;
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        background: var(--bg-card);
+        color: var(--text-primary);
+        font-size: 0.95rem;
+        font-weight: 500;
+        line-height: 1.3;
+        transition: border-color 0.2s ease, background-color 0.2s ease,
+          transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .choice:hover .choice-text {
+        border-color: var(--accent);
+        transform: translateY(-1px);
+      }
+
+      .choice input:checked + .choice-text {
+        border-color: var(--accent);
+        background: color-mix(in srgb, var(--accent) 9%, var(--bg-card));
+        color: var(--text-heading);
+        box-shadow: 0 0 0 1px var(--accent);
+      }
+
+      .choice input:focus-visible + .choice-text {
+        outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        outline-offset: 2px;
+      }
+
+      .choice-emoji {
+        font-size: 1.25rem;
+        line-height: 1;
+        flex-shrink: 0;
+      }
+
+      .form-actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 8px;
+      }
+
+      .form-actions-end {
+        justify-content: flex-end;
+      }
+
+      .form-actions .form-button {
+        margin-top: 0;
+        max-width: none;
+        align-self: auto;
+      }
+
+      .form-back {
+        background: none;
+        border: 0;
+        padding: 12px 8px;
+        font: inherit;
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        cursor: pointer;
+        border-radius: 12px;
+      }
+
+      .form-back:hover {
+        color: var(--text-heading);
+        text-decoration: underline;
+        text-decoration-color: var(--accent);
+      }
+
+      .form-back:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        outline-offset: 2px;
+      }
+
+      .form-consent {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin: 4px 0 8px;
+        font-size: 0.85rem;
+        font-weight: 400;
+        line-height: 1.5;
+        color: var(--text-secondary);
+        cursor: pointer;
+      }
+
+      .form-consent input[type="checkbox"] {
+        flex: none;
+        width: 20px;
+        height: 20px;
+        min-width: 20px;
+        margin: 1px 0 0;
+        padding: 0;
+        box-shadow: none;
+        accent-color: var(--accent);
+        cursor: pointer;
+      }
+
+      .form-consent input[type="checkbox"]:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        outline-offset: 2px;
+      }
+
+      .form-consent a,
+      .form-error a {
+        color: var(--accent);
+        text-decoration: underline;
+      }
+
+      /* link w zgodzie tą samą czcionką co reszta zdania */
+      .form-consent span,
+      .form-consent a {
+        font-family: inherit;
+        font-size: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+      }
+
+      .form-error {
+        margin: 12px 0 0;
+        padding: 12px 16px;
+        border-radius: 14px;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        color: var(--text-heading);
+        background: color-mix(in srgb, #d4402a 12%, var(--bg-card));
+        border: 1px solid color-mix(in srgb, #d4402a 45%, var(--border-subtle));
+      }
+
+      .form-trap {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+      }
+
+      .form-done {
+        text-align: center;
+        padding: 24px 0 8px;
+        outline: none;
+        animation: stepIn 0.4s ease both;
+      }
+
+      .form-done-emoji {
+        font-size: 2.6rem;
+        margin: 0 0 8px;
+      }
+
+      .form-done h3 {
+        margin: 0 0 8px;
+        font-size: 1.3rem;
+        color: var(--text-heading);
+      }
+
+      .form-done p {
+        margin: 0;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+
+      form.is-sent > :not(.form-done):not(.headingWrapper) {
+        display: none;
+      }
+
+      form.is-sent .form-lead {
+        display: none;
+      }
+
+      form.is-sending .form-button[type="submit"] {
+        opacity: 0.65;
+        pointer-events: none;
+      }
+
+      @media (max-width: 480px) {
+        .choice-grid {
+          grid-template-columns: 1fr;
+        }
+        .form-lead {
+          margin-top: -24px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .is-stepped .form-step.is-active,
+        .form-done {
+          animation: none;
+        }
+        .choice-text,
+        .stepper span {
+          transition: none;
+        }
+      }
+
+      @media (max-width: 740px) {
+        .titleWrapper {
+          margin-top: 8vw;
+        }
+      }
+    </style>
+    <script src="/js/translations.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/audience.js"></script>
+  </head>
+  <body>
+    <!-- HEADER (NAV) -->
+    <header>
+      <div class="headerNav">
+        <a class="headerLink" href="index.html">
+          <!-- marekwietecki           style="font-size: clamp(0.6rem, calc(0.75vw + 1.05rem), 1.65rem)"
+-->
+          <img
+            src="assets/brand/mw_logo_2.0.png"
+            alt="Logo MW Design - Marek Wietecki"
+            class="logo"
+          />
+        </a>
+        <button class="menuToggle" id="menuToggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+      <div class="headerLinks">
+        <a class="headerLink" href="oferta.html" data-i18n="nav_offer" data-business-href="oferta.html" data-recruiter-href="index.html#projects"
+          >Oferta</a
+        >
+        <a class="headerLink" href="o-mnie.html" data-i18n="nav_about"
+          >O Mnie</a
+        >
+        <a class="headerCta" href="/oferta.html#form" data-i18n="nav_cta"
+          >Umów konsultację</a
+        >
+        <div class="settings-dropdown-wrapper">
+          <!-- Przycisk z wybraną przez Ciebie ikonką -->
+          <button
+            class="settings-toggle-btn"
+            id="settingsToggle"
+            data-i18n="[aria-label]common_settings_aria"
+            aria-label="Ustawienia"
+            aria-expanded="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-settings2-icon lucide-settings-2"
+            >
+              <path d="M14 17H5" />
+              <path d="M19 7h-9" />
+              <circle cx="17" cy="17" r="3" />
+              <circle cx="7" cy="7" r="3" />
+            </svg>
+          </button>
+
+          <!-- Rozwijana chmurka ze starymi komponentami -->
+          <div class="settings-dropdown" id="settingsDropdown">
+            <!-- 1. Twoje flagi -->
+            <div class="lang-switcher">
+              <button
+                class="lang-btn"
+                data-lang="pl"
+                onclick="switchLanguage('pl')"
+              >
+                🇵🇱
+              </button>
+              <button
+                class="lang-btn"
+                data-lang="en"
+                onclick="switchLanguage('en')"
+              >
+                🇬🇧
+              </button>
+            </div>
+
+            <div class="settings-divider"></div>
+
+            <!-- Twoja ścieżka: dla firm / dla rekrutera -->
+            <div class="audience-switcher">
+              <button
+                class="audience-btn"
+                data-audience="business"
+                data-i18n="settings_audience_business"
+                onclick="setAudience('business')"
+              >
+                Dla biznesu
+              </button>
+              <button
+                class="audience-btn"
+                data-audience="recruiter"
+                data-i18n="settings_audience_recruiter"
+                onclick="setAudience('recruiter')"
+              >
+                Dla rekrutera
+              </button>
+            </div>
+
+            <div class="settings-divider"></div>
+
+            <!-- 2. Twój przełącznik motywu -->
+            <label class="theme-switch" data-i18n="[aria-label]common_theme_aria" aria-label="Przełącz motyw">
+              <input type="checkbox" id="themeToggle" />
+              <span class="theme-switch-track">
+                <span class="theme-switch-thumb">
+                  <svg class="icon-sun" viewBox="0 0 24 24">
+                    <path
+                      d="M12 4V2M12 22v-2M4 12H2m20 0h-2M6.34 6.34 4.93 4.93m14.14 14.14-1.41-1.41M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      fill="none"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <svg class="icon-moon" viewBox="0 0 24 24">
+                    <path
+                      d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="spaceX" id="spaceX"></section>
+
+    <!-- Breadcrumbsy -->
+    <div class="breadcrumbsWrapper">
+      <a
+        href="index.html"
+        class="breadcrumbs"
+        style="text-decoration: underline"
+        data-i18n="offer_breadcrumbs_main"
+        >Strona Główna</a
+      >
+      <span class="arrow">&nbsp;/&nbsp;</span>
+      <span class="currentCard" data-i18n="offer_breadcrumbs_current"
+        >Oferta</span
+      >
+    </div>
+    <!-- <div class="titleWrapper">
+      <h1>Oferta</h1>
+    </div> -->
+
+    <main class="offerPage">
+      <section class="offerHero">
+        <div class="heroContent">
+          <span class="badge" data-i18n="offer_badge"
+            >W czym mogę Ci pomóc? 🤝</span
+          >
+          <h1 class="offerHeading" data-i18n="offer_heading">
+            Przekształcam pomysły w dochodowe produkty cyfrowe.
+          </h1>
+          <p class="heroSubtext" data-i18n="offer_subtext">
+            Nie tylko tworzę ładne ekrany. Projektuję doświadczenia poparte
+            analityką, buduję interaktywne prototypy i wdrażam gotowe strony na
+            serwer. Kompleksowo.
+          </p>
+        </div>
+      </section>
+
+      <section class="packagesSection" aria-labelledby="pkgTitle">
+        <h2 id="pkgTitle" data-i18n="offer_pkg_title">Pakiety</h2>
+        <div class="packagesScroll" tabindex="0">
+          <table class="packagesTable" aria-labelledby="pkgTitle">
+            <thead>
+              <tr>
+                <th scope="col"><span class="pkgSr" data-i18n="offer_pkg_scope">Zakres pakietu</span></th>
+                <th scope="col">
+                  <span class="pkgBadgeSlot"></span>
+                  <span class="pkgName" data-i18n="offer_pkg_start_name">Start</span>
+                  <span class="pkgSub"></span>
+                  <span class="pkgTag" data-i18n="offer_pkg_start_tag">Twoja firma rusza z pasa: strona gotowa do lotu.</span>
+                </th>
+                <th scope="col" class="isFeatured">
+                  <span class="pkgBadgeSlot"><span class="pkgBadge" data-i18n="offer_pkg_vis_badge">Najczęściej wybierany</span></span>
+                  <span class="pkgName" data-i18n="offer_pkg_vis_name">Widoczność</span>
+                  <span class="pkgSub"></span>
+                  <span class="pkgTag" data-i18n="offer_pkg_vis_tag">Widać Cię z daleka: w Google, na Mapach i na Twojej stronie.</span>
+                </th>
+                <th scope="col">
+                  <span class="pkgBadgeSlot"><span class="pkgBadge isOutline" data-i18n="offer_pkg_auto_badge">Pierwsza klasa</span></span>
+                  <span class="pkgName" data-i18n="offer_pkg_auto_name">Autopilot</span>
+                  <span class="pkgSub" data-i18n="offer_pkg_auto_sub">Wszystko z Widoczności +</span>
+                  <span class="pkgTag" data-i18n="offer_pkg_auto_tag">Ty robisz swoje, a system prowadzi klienta od zapytania po opinię.</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f1">Strona albo landing page (do X podstron)</span></th>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td class="isFeatured"><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f2">Wersja mobilna, formularz kontaktowy</span></th>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td class="isFeatured"><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f3">Podpięcie domeny i publikacja</span></th>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td class="isFeatured"><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f4">Profil Firmy w Google i Apple Business Connect</span></th>
+              <td><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td class="isFeatured"><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f5">Podstawowe SEO lokalne</span></th>
+              <td><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td class="isFeatured"><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f6">Analityka, żeby było widać, skąd przychodzą klienci</span></th>
+              <td><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td class="isFeatured"><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f7">Zapytania z formularza trafiają do arkusza albo CRM</span></th>
+              <td><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td class="isFeatured"><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f8">Automatyczne potwierdzenie i przypomnienie o wizycie</span></th>
+              <td><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td class="isFeatured"><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span data-i18n="offer_pkg_f9">Po usłudze prośba o opinię w Google</span>
+                <small data-i18n="offer_pkg_f9_note">Opinie wzmacniają wizytówkę, więc obie części się napędzają.</small></th>
+              <td><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td class="isFeatured"><span class="pkgNo" aria-hidden="true">–</span><span class="pkgSr" data-i18n="offer_pkg_no">Nie wchodzi w skład</span></td>
+              <td><svg class="pkgCheck" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="pkgSr" data-i18n="offer_pkg_yes">Wchodzi w skład</span></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="servicesGrid container">
+        <div class="serviceCard">
+          <div class="serviceHeader">
+            <div class="serviceIcon">
+              🎨
+              <span
+                class="drop"
+                style="
+                  width: 6px;
+                  height: 6px;
+                  background: #ff007b;
+                  top: 8px;
+                  left: 32px;
+                  --tx: -16px;
+                  --ty: -24px;
+                  --dur: 2s;
+                  --delay: 0s;
+                "
+              ></span>
+              <span
+                class="drop"
+                style="
+                  width: 4px;
+                  height: 4px;
+                  background: #7928ca;
+                  top: 6px;
+                  left: 12px;
+                  --tx: 10px;
+                  --ty: -26px;
+                  --dur: 2.3s;
+                  --delay: 0.4s;
+                "
+              ></span>
+              <span
+                class="drop"
+                style="
+                  width: 5px;
+                  height: 5px;
+                  background: #00dfd8;
+                  top: 32px;
+                  left: 38px;
+                  --tx: 20px;
+                  --ty: -12px;
+                  --dur: 2.1s;
+                  --delay: 0.7s;
+                "
+              ></span>
+              <span
+                class="drop"
+                style="
+                  width: 3px;
+                  height: 3px;
+                  background: #ff6b35;
+                  top: 36px;
+                  left: 8px;
+                  --tx: -12px;
+                  --ty: -18px;
+                  --dur: 2.4s;
+                  --delay: 0.2s;
+                "
+              ></span>
+              <span
+                class="drop"
+                style="
+                  width: 5px;
+                  height: 5px;
+                  background: #7928ca;
+                  top: 14px;
+                  left: 42px;
+                  --tx: 18px;
+                  --ty: 14px;
+                  --dur: 2.2s;
+                  --delay: 0.9s;
+                "
+              ></span>
+            </div>
+            <h2 data-i18n="offer_interfaces_header">
+              Projektowanie Interfejsów - UX/UI
+            </h2>
+          </div>
+          <p class="serviceDesc" data-i18n="offer_interfaces_description">
+            Tworzę intuicyjne systemy dedykowane dla web i mobile. Dbam o każdy
+            krok użytkownika, eliminując błędy poznawcze.
+          </p>
+          <ul class="serviceList">
+            <li data-i18n="offer_interfaces_list_1">
+              Aplikacje mobilne i webowe
+            </li>
+            <li data-i18n="offer_interfaces_list_2">
+              Landing pages zoptymalizowane pod konwersję
+            </li>
+            <li data-i18n="offer_interfaces_list_4">
+              Interaktywne, klikalne prototypy high-fidelity
+            </li>
+            <li data-i18n="offer_interfaces_list_3">
+              Praca na Design Systemach
+            </li>
+          </ul>
+          <div class="serviceProject">
+            <span data-i18n="offer_example_label">Przykładowy projekt:</span>
+            <a
+              href="/projects/aplikacja-mobilna-monexo.html"
+              data-i18n="offer_interfaces_example"
+              >Aplikacja Mobilna Monexo ➚</a
+            >
+          </div>
+          <a class="serviceCta" href="#form" data-service="Tworzenie / redesign strony">
+            <span data-i18n="form_button">Umów darmową konsultację</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="serviceCard">
+          <div class="serviceHeader">
+            <div class="serviceIcon">🔍</div>
+            <h2 data-i18n="offer_strategy_header">Audyty, Strategia & CJM</h2>
+          </div>
+          <p class="serviceDesc" data-i18n="offer_strategy_description">
+            Twoja strona nie zarabia, a użytkownicy uciekają? Mapuję ich ścieżki
+            i znajduje krytyczne wąskie gardła w procesie.
+          </p>
+          <ul class="serviceList">
+            <li data-i18n="offer_strategy_list_1">
+              Profesjonalne audyty UX / UI
+            </li>
+            <li data-i18n="offer_strategy_list_2">
+              Mapowanie Customer Journey (CJM)
+            </li>
+            <li data-i18n="offer_strategy_list_3">
+              Projektowanie procesów biznesowych
+            </li>
+            <li data-i18n="offer_strategy_list_4">
+              Identyfikacja wizualna i spójny branding
+            </li>
+          </ul>
+          <div class="serviceProject">
+            <span data-i18n="offer_example_label">Przykładowy projekt:</span>
+            <a
+              href="/projects/customer-journey-betfan.html"
+              data-i18n="offer_strategy_example"
+              >Customer Journey Betfan ➚</a
+            >
+          </div>
+          <a class="serviceCta" href="#form" data-service="Audyt UX / badania">
+            <span data-i18n="form_button">Umów darmową konsultację</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="serviceCard">
+          <div class="serviceHeader">
+            <div class="serviceIcon">⚙️</div>
+            <h2 data-i18n="offer_analitycs_header">Wdrożenie & Analityka</h2>
+          </div>
+          <p class="serviceDesc" data-i18n="offer_analitycs_description">
+            Zamykam proces tam, gdzie inni designerzy kończą pracę. Dostarczam
+            działający produkt z podpiętą analityką.
+          </p>
+          <ul class="serviceList">
+            <li data-i18n="offer_analitycs_list_1">
+              Wdrożenie stron na serwer i konfiguracja domen
+            </li>
+            <li data-i18n="offer_analitycs_list_2">
+              Podpięcie analityki (Google Analitycs (GA4), tagi, konwersje)
+            </li>
+            <li data-i18n="offer_analitycs_list_3">
+              Przygotowanie assetów i prostej grafiki
+            </li>
+            <li data-i18n="offer_analitycs_list_4">
+              Optymalizacja stron pod SEO i wydajność
+            </li>
+          </ul>
+          <div class="serviceProject">
+            <span data-i18n="offer_example_label">Przykładowy projekt:</span>
+            <a
+              href="/projects/strona-internetowa-PlanetRoad.html"
+              data-i18n="offer_analitycs_example"
+              >Strona Internetowa PlanetRoad ➚</a
+            >
+          </div>
+          <a class="serviceCta" href="#form" data-service="Google Ads i SEO">
+            <span data-i18n="form_button">Umów darmową konsultację</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+      <section id="proces-wspolpracy" class="processSection">
+        <div class="processHeader">
+          <span class="sectionBadge" data-i18n="offer_process_badge"
+            >Jak pracuję?</span
+          >
+
+          <h2 data-i18n="offer_process_title">
+            Wiesz, co dzieje się z projektem na każdym etapie
+          </h2>
+
+          <p data-i18n="offer_process_desc">
+            Stawiam na otwartą komunikację, jasno określone etapy i regularne
+            podsumowania. Od początku wiesz, nad czym aktualnie pracuję, jakie
+            decyzje zostały podjęte i co wydarzy się dalej. Dzięki temu wspólnie
+            rozwijamy projekt bez chaosu, niejasności i rozproszonej
+            komunikacji.
+          </p>
+        </div>
+
+        <div class="processGrid">
+          <article class="processCard">
+            <span class="processNumber">01</span>
+            <h3 data-i18n="offer_process_step1_title">Poznajemy cele</h3>
+            <p data-i18n="offer_process_step1_desc">
+              Rozmawiamy o Twoim biznesie, użytkownikach i oczekiwanych
+              efektach. Ustalamy zakres, priorytety oraz sposób mierzenia
+              sukcesu projektu.
+            </p>
+          </article>
+
+          <article class="processCard">
+            <span class="processNumber">02</span>
+            <h3 data-i18n="offer_process_step2_title">
+              Ustalamy zasady współpracy
+            </h3>
+            <p data-i18n="offer_process_step2_desc">
+              Określamy harmonogram, sposób komunikacji, terminy spotkań oraz
+              momenty, w których potrzebny będzie Twój feedback.
+            </p>
+          </article>
+
+          <article class="processCard">
+            <span class="processNumber">03</span>
+            <h3 data-i18n="offer_process_step3_title">
+              Badam i definiuję kierunek
+            </h3>
+            <p data-i18n="offer_process_step3_desc">
+              Analizuję potrzeby użytkowników, rynek i konkurencję. Wnioski
+              przekładam na strategię oraz konkretne założenia projektowe.
+            </p>
+          </article>
+
+          <article class="processCard">
+            <span class="processNumber">04</span>
+            <h3 data-i18n="offer_process_step4_title">
+              Projektuję i testuję
+            </h3>
+            <p data-i18n="offer_process_step4_desc">
+              Tworzę architekturę, makiety i interaktywny prototyp. Prezentuję
+              postępy, zbieram feedback i sprawdzam kluczowe rozwiązania.
+            </p>
+          </article>
+
+          <article class="processCard">
+            <span class="processNumber">05</span>
+            <h3 data-i18n="offer_process_step5_title">
+              Dopracowujemy rozwiązanie
+            </h3>
+            <p data-i18n="offer_process_step5_desc">
+              Wspólnie analizujemy projekt i podejmujemy decyzje na podstawie
+              celów, danych oraz potrzeb użytkowników.
+            </p>
+          </article>
+
+          <article class="processCard">
+            <span class="processNumber">06</span>
+            <h3 data-i18n="offer_process_step6_title">Wspieram wdrożenie</h3>
+            <p data-i18n="offer_process_step6_desc">
+              Przygotowuję pliki, komponenty i dokumentację. Wspieram
+              implementację oraz weryfikuję zgodność produktu z projektem.
+            </p>
+          </article>
+
+          <article class="processCard processCardPayment">
+            <span class="processNumber">07</span>
+            <h3 data-i18n="offer_process_step7_title">
+              Rozliczamy się bezpiecznie
+            </h3>
+            <p data-i18n="offer_process_step7_desc">
+              Rozliczam się w pełni bezpiecznie przez platformę Useme. Wystawiam
+              fakturę VAT, a cały proces jest uporządkowany i pozbawiony ryzyka
+              dla obydwu stron.
+            </p>
+          </article>
+        </div>
+
+        <aside class="projectHubCard">
+          <div class="projectHubContent">
+            <span class="sectionBadge" data-i18n="offer_projecthub_badge"
+              >Project Hub</span
+            >
+
+            <h3 data-i18n="offer_projecthub_title">
+              Cały projekt w jednym miejscu
+            </h3>
+
+            <p data-i18n="offer_projecthub_desc">
+              Współpracę organizuję w dedykowanym Project Hubie. Masz stały
+              dostęp do postępów, materiałów, terminów i podjętych decyzji, bez
+              przeszukiwania wiadomości oraz załączników.
+            </p>
+          </div>
+
+          <ul class="projectHubList">
+            <li data-i18n="offer_projecthub_item1">
+              Aktualny status i następne działania
+            </li>
+            <li data-i18n="offer_projecthub_item2">
+              Zakres, cele i mierniki sukcesu
+            </li>
+            <li data-i18n="offer_projecthub_item3">
+              Harmonogram i kamienie milowe
+            </li>
+            <li data-i18n="offer_projecthub_item4">
+              Materiały, prototypy i linki do Figmy
+            </li>
+            <li data-i18n="offer_projecthub_item5">
+              Feedback oraz rejestr decyzji
+            </li>
+            <li data-i18n="offer_projecthub_item6">
+              Podsumowania spotkań i dokumentacja
+            </li>
+          </ul>
+        </aside>
+      </section>
+      <!--
+        <section>
+        JAK DZIAŁAM - KROKI POSTĘPOWANIA
+          <p class="settlements">
+            <span data-i18n="offer_cta_p1"
+              >Rozliczam się w pełni bezpiecznie przez platformę</span
+            >
+            <strong>Useme</strong>
+            <span data-i18n="offer_cta_p2"
+              >(wystawiam fakturę VAT, brak ryzyka dla obydwu stron).</span
+            >
+          </p>
+        </section>
+      -->
+      <section class="testimonials-section">
+        <div class="testimonials-container">
+          <h2 class="testimonials-title" data-i18n="offer_testimonials_title">
+            Zobacz, co mówią o współpracy ze mną moi klienci
+          </h2>
+          <p
+            class="testimonials-subtitle"
+            data-i18n="offer_testimonials_subtitle"
+          >
+            Opinie osób i firm, z którymi miałem przyjemność pracować
+          </p>
+
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text" data-i18n="offer_testimonial1_text">
+                „Polecam współpracę z <b>Markiem Wieteckim</b>. Komunikacja była
+                sprawna, a wszelkie poprawki zostały niezwłocznie opracowane z
+                należytą starannością oraz zgodnie z oczekiwaniami
+                zamawiającego.”
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">TK</div>
+                <div class="author-info">
+                  <strong>Tomasz K.</strong>
+                  <span data-i18n="offer_testimonial1_role"
+                    >Prezes Fundacji Fair</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text" data-i18n="offer_testimonial2_text">
+                „Rzetelny fachowiec z świetnym podejściem do klienta. Bardzo
+                dobrze zrozumiał nasze potrzeby biznesowe i doradził
+                rozwiązania, na które sami byśmy nie wpadli.”
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">ZW</div>
+                <div class="author-info">
+                  <strong>Zbigniew W.</strong>
+                  <span data-i18n="offer_testimonial2_role"
+                    >CEO PlanetRoad</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text" data-i18n="offer_testimonial3_text">
+                „Bardzo polecam współpracę z Markiem! Marek pomógł mi zmniejszyć
+                koszta prowadzenia mojej strony oraz zupełnie ją przebudował,
+                dzięki czemu lepiej odpowiada potrzebom mojej marki.
+                Współpraca z Markiem to czysta przyjemność, był zawsze
+                dostępny, pomocny i rozumiejący. Polecam każdemu kto potrzebuje
+                pomocy w zakresie Google Ads, SEO, budowania strony
+                internetowej i identyfikacji wizualnej marki ❤️”
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">KK</div>
+                <div class="author-info">
+                  <strong>Kasia K.</strong>
+                  <span data-i18n="offer_testimonial3_role"
+                    >Właścicielka Z Psiego Na Nasze</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORM -->
+      <section id="form">
+        <div class="formWrapper">
+          <form
+            id="consultForm"
+            action="https://formspree.io/f/mzzeyjbd"
+            method="POST"
+          >
+            <div class="headingWrapper">
+              <h2 class="formHeading">
+                <span data-i18n="form_title">Masz pomysł na projekt?</span>
+                <br />
+                <span class="form-contrast" data-i18n="form_subtitle"
+                  >Zobaczmy, czy gramy do jednej bramki</span
+                ><span class="football-pitch"
+                  ><span class="form-ball">⚽️</span
+                  ><span class="form-goal">🥅</span></span
+                >
+              </h2>
+              <p class="form-lead" data-i18n="form_lead">
+                Darmowa, 20-minutowa konsultacja online. Odpowiem w ciągu 24
+                godzin.
+              </p>
+            </div>
+
+            <div class="form-progress" id="formProgress" hidden>
+              <div class="stepper" aria-hidden="true">
+                <span class="is-done"></span><span></span><span></span>
+              </div>
+              <p class="step-count">
+                <span data-i18n="form_step">Krok</span>
+                <span id="stepNow">1</span>
+                <span data-i18n="form_step_of">z</span> 3
+              </p>
+            </div>
+
+            <!-- Pole przeciw botom (Formspree ignoruje wiadomości z wypełnionym _gotcha) -->
+            <input
+              type="text"
+              name="_gotcha"
+              tabindex="-1"
+              autocomplete="off"
+              class="form-trap"
+              aria-hidden="true"
+            />
+            <input
+              type="hidden"
+              name="_subject"
+              value="Zapytanie o darmową konsultację (marekwietecki.pl)"
+            />
+
+            <!-- KROK 1: czego potrzebujesz -->
+            <fieldset class="form-step is-active" data-step="1" data-step-name="service" tabindex="-1">
+              <legend data-i18n="form_step1_title">Czego potrzebujesz?</legend>
+              <div class="choice-grid">
+                <label class="choice">
+                  <input type="radio" name="service" value="Tworzenie / redesign strony" required />
+                  <span class="choice-text"
+                    ><span class="choice-emoji" aria-hidden="true">🌐</span
+                    ><span data-i18n="form_service_web">Tworzenie / redesign strony</span></span
+                  >
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="Google Ads i SEO" />
+                  <span class="choice-text"
+                    ><span class="choice-emoji" aria-hidden="true">📈</span
+                    ><span data-i18n="form_service_ads">Google Ads i SEO</span></span
+                  >
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="Audyt UX / badania" />
+                  <span class="choice-text"
+                    ><span class="choice-emoji" aria-hidden="true">🔍</span
+                    ><span data-i18n="form_service_ux">Audyt UX / badania</span></span
+                  >
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="Identyfikacja wizualna" />
+                  <span class="choice-text"
+                    ><span class="choice-emoji" aria-hidden="true">🎨</span
+                    ><span data-i18n="form_service_brand">Identyfikacja wizualna</span></span
+                  >
+                </label>
+                <label class="choice choice-wide">
+                  <input type="radio" name="service" value="Coś innego" />
+                  <span class="choice-text"
+                    ><span class="choice-emoji" aria-hidden="true">💬</span
+                    ><span data-i18n="form_service_other">Coś innego</span></span
+                  >
+                </label>
+              </div>
+              <div class="form-actions form-actions-end" data-js-only>
+                <button type="button" class="form-button" data-next>
+                  <span data-i18n="form_next">Dalej</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- KROK 2: termin i szczegóły (opcjonalne) -->
+            <fieldset class="form-step" data-step="2" data-step-name="details" tabindex="-1">
+              <legend data-i18n="form_step2_title">Kiedy chcesz zacząć?</legend>
+              <div class="choice-grid choice-grid-row">
+                <label class="choice">
+                  <input type="radio" name="timeline" value="Jak najszybciej" />
+                  <span class="choice-text"
+                    ><span data-i18n="form_time_asap">Jak najszybciej</span></span
+                  >
+                </label>
+                <label class="choice">
+                  <input type="radio" name="timeline" value="W ciągu tygodnia" />
+                  <span class="choice-text"
+                    ><span data-i18n="form_time_week">W ciągu tygodnia</span></span
+                  >
+                </label>
+                <label class="choice">
+                  <input type="radio" name="timeline" value="Jeszcze się rozglądam" />
+                  <span class="choice-text"
+                    ><span data-i18n="form_time_later">Jeszcze się rozglądam</span></span
+                  >
+                </label>
+              </div>
+
+              <label for="message" data-i18n="form_message_optional"
+                >Opisz krótko, o co chodzi (opcjonalnie):</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                data-i18n="[placeholder]form_message_placeholder"
+                placeholder="Chciał(a)bym zlecić projekt strony internetowej dla mojej firmy..."
+              ></textarea>
+              <div class="form-actions" data-js-only>
+                <button type="button" class="form-back" data-back>
+                  <span data-i18n="form_back">Wstecz</span>
+                </button>
+                <button type="button" class="form-button" data-next>
+                  <span data-i18n="form_next">Dalej</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- KROK 3: kontakt -->
+            <fieldset class="form-step" data-step="3" data-step-name="contact" tabindex="-1">
+              <legend data-i18n="form_step3_title">Gdzie mam odpowiedzieć?</legend>
+
+              <label for="name" data-i18n="form_name">Imię / Nazwa:</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                data-i18n="[placeholder]form_name_placeholder"
+                placeholder="Jan Kowalski"
+                required
+              />
+
+              <label for="email" data-i18n="form_email">Adres e-mail:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                data-i18n="[placeholder]form_email_placeholder"
+                placeholder="jan.kowalski@example.com"
+                required
+              />
+
+              <label class="form-consent">
+                <input type="checkbox" name="consent" value="Tak" required />
+                <span>
+                  <span data-i18n="form_consent">Wyrażam zgodę na przetwarzanie podanych danych w celu odpowiedzi na moje zapytanie.</span>
+                  <a href="polityka-prywatnosci.html" target="_blank" rel="noopener" data-i18n="form_privacy_link">Polityka prywatności</a>
+                </span>
+              </label>
+
+              <div class="form-actions">
+                <button type="button" class="form-back" data-back data-js-only>
+                  <span data-i18n="form_back">Wstecz</span>
+                </button>
+                <button class="form-button" type="submit">
+                  <span data-i18n="form_button">Umów darmową konsultację</span>
+
+                  <svg
+                    class="form-button-plane"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M22 2 11 13"></path>
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+
+            <p class="form-error" id="formError" role="alert" hidden>
+              <span data-i18n="form_error">Nie udało się wysłać formularza. Spróbuj jeszcze raz albo napisz na</span>
+              <a href="mailto:kontakt@marekwietecki.pl">kontakt@marekwietecki.pl</a>
+            </p>
+
+            <div class="form-done" id="formDone" role="status" tabindex="-1" hidden>
+              <p class="form-done-emoji" aria-hidden="true">⚽️</p>
+              <h3 data-i18n="form_done_title">Gol! Wiadomość doleciała.</h3>
+              <p data-i18n="form_done_text">
+                Dzięki! Odpowiem w ciągu 24 godzin i zaproponuję termin
+                20-minutowej konsultacji.
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="cookie-banner" class="cookie-banner">
+      <div class="cookie-text" data-i18n="cookies_text">
+        🍪 Używam cookies do analizy ruchu i ciągłego ulepszania działania
+        strony.
+        <!--<a href="/privacy">Polityka prywatności</a>-->
+      </div>
+
+      <div class="cookie-buttons">
+        <button
+          id="accept-cookies"
+          class="cookie-btn primary"
+          data-i18n="cookies_primary_button"
+        >
+          Akceptuję
+        </button>
+        <button
+          id="decline-cookies"
+          class="cookie-btn secondary"
+          data-i18n="cookies_secondary_button"
+        >
+          Odrzucam
+        </button>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="logoWithLinks">
+        <a href="index.html" class="logo-link">
+          <img
+            src="./assets/brand/mw_logo_white_2.0.png"
+            class="logo-monogram"
+            alt="Marek Wietecki Design Logo"
+          />
+        </a>
+        <div class="social-links">
+          <a
+            href="https://www.linkedin.com/in/marekwietecki/"
+            target="_blank"
+            class="social-icon" aria-label="LinkedIn"
+          >
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.behance.net/marekwietecki"
+            target="_blank"
+            class="social-icon" aria-label="Behance"
+          >
+            <i class="fab fa-behance" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.youtube.com/@marekwietecki"
+            target="_blank"
+            class="social-icon" aria-label="YouTube"
+          >
+            <i class="fab fa-youtube" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footerLinks">
+        <a class="navLinks" href="index.html#top">
+          <span data-i18n="footer_link_main">&nbsp;Strona Główna</span>
+        </a>
+
+        <a class="navLinks" href="index.html#projects">
+          <span data-i18n="footer_link_projects">&nbsp;Projekty</span>
+        </a>
+
+        <a class="navLinks" href="creative.html">
+          <span data-i18n="footer_link_playground">&nbsp;Creative</span>
+        </a>
+
+        <a class="navLinks" href="index.html#contact">
+          <span data-i18n="footer_link_contact">&nbsp;Kontakt</span>
+        </a>
+
+        <a
+          href="cv.html"
+          class="navLinks"
+        >
+          <span data-i18n="footer_link_cv">CV</span>
+        </a>
+        <a class="navLinks" href="polityka-prywatnosci.html">
+          <span data-i18n="footer_link_privacy">Polityka Prywatności</span>
+        </a>
+        <!-- testimonials -->
+      </div>
+      <div class="footerTexts">
+        <p class="footerText" data-i18n="footer_copyright">
+          © Marek Wietecki 2026. Treści chronione prawem autorskim.
+        </p>
+      </div>
+    </footer>
+    <!-- animacje ikon: desktop = hover, ekrany dotykowe = jedna karta naraz,
+         ta najbliżej 40% wysokości ekranu (jak kafelki na głównej) -->
+    <script>
+      (function () {
+        const touch = window.matchMedia("(hover: none)");
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        );
+        const cards = [...document.querySelectorAll(".servicesGrid .serviceCard")];
+        if (!cards.length) return;
+
+        function pickActive() {
+          if (!touch.matches || reduceMotion.matches) return null;
+          const vh = window.innerHeight;
+          let best = null;
+          let bestDistance = Infinity;
+
+          cards.forEach((card) => {
+            const rect = card.getBoundingClientRect();
+            // karty w jednym rzędzie dostają kolejkę: od lewej do prawej
+            const row = cards.filter((c) => c.offsetTop === card.offsetTop);
+            const shift = (row.indexOf(card) - (row.length - 1) / 2) * 90;
+            // punkt odniesienia: okolice ikony i opisu, nie środek wysokiej karty
+            const anchor = rect.top + Math.min(rect.height / 2, 150) + shift;
+            if (anchor < vh * 0.1 || anchor > vh * 0.75) return;
+
+            const distance = Math.abs(anchor - vh * 0.4);
+            if (distance < bestDistance) {
+              best = card;
+              bestDistance = distance;
+            }
+          });
+
+          return best;
+        }
+
+        let queued = false;
+        function update() {
+          if (queued) return;
+          queued = true;
+          requestAnimationFrame(() => {
+            queued = false;
+            const active = pickActive();
+            cards.forEach((card) =>
+              card.classList.toggle("is-visible", card === active)
+            );
+          });
+        }
+
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        window.addEventListener("load", update);
+        update();
+      })();
+    </script>
+    <!-- Scroll Reveal (fade-in przy wjeżdżaniu na ekran) -->
+    <!-- UWAGA: celowo bez .serviceCard -- ma już własny IntersectionObserver
+         wyżej, który przełącza .is-visible dla animacji ikon. -->
+    <script src="js/reveal-elements.js"></script>
+    <script>
+      initRevealElements(
+        [
+          ".offerHero .heroContent > .badge",
+          ".offerHero .heroContent > h1",
+          ".offerHero .heroContent > p",
+          ".testimonials-section .testimonial-card",
+        ],
+        [".testimonials-section .testimonial-card"]
+      );
+    </script>
+    <!-- reveal project hub list items -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const projectHubLists = document.querySelectorAll(
+          ".projectHubList, .processGrid"
+        );
+
+        const observer = new IntersectionObserver(
+          (entries, observerInstance) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+
+              entry.target.classList.add("is-visible");
+              observerInstance.unobserve(entry.target);
+            });
+          },
+          {
+            threshold: 0.25,
+          }
+        );
+
+        projectHubLists.forEach((list) => {
+          const items = list.querySelectorAll("li");
+
+          items.forEach((item, index) => {
+            item.style.setProperty("--item-index", index);
+          });
+
+          observer.observe(list);
+        });
+      });
+    </script>
+    <script src="js/consult-form.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/settings.js"></script>
+    <script src="js/cursor.js"></script>
+  </body>
+  <script src="js/cookie.js"></script>
+</html>

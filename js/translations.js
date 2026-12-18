@@ -1377,6 +1377,52 @@ const translations = {
     // OFFER
     offer_breadcrumbs_main: "Strona Główna",
     offer_breadcrumbs_current: "Oferta",
+    offer_pkg_title:
+      "Pakiety",
+    offer_pkg_scope:
+      "Zakres pakietu",
+    offer_pkg_yes:
+      "Wchodzi w skład",
+    offer_pkg_no:
+      "Nie wchodzi w skład",
+    offer_pkg_start_name:
+      "Start",
+    offer_pkg_start_tag:
+      "Twoja firma rusza z pasa: strona gotowa do lotu.",
+    offer_pkg_vis_name:
+      "Widoczność",
+    offer_pkg_vis_badge:
+      "Najczęściej wybierany",
+    offer_pkg_vis_tag:
+      "Widać Cię z daleka: w Google, na Mapach i na Twojej stronie.",
+    offer_pkg_auto_name:
+      "Autopilot",
+    offer_pkg_auto_badge:
+      "Pierwsza klasa",
+    offer_pkg_auto_sub:
+      "Wszystko z Widoczności +",
+    offer_pkg_auto_tag:
+      "Ty robisz swoje, a system prowadzi klienta od zapytania po opinię.",
+    offer_pkg_f1:
+      "Strona albo landing page (do X podstron)",
+    offer_pkg_f2:
+      "Wersja mobilna, formularz kontaktowy",
+    offer_pkg_f3:
+      "Podpięcie domeny i publikacja",
+    offer_pkg_f4:
+      "Profil Firmy w Google i Apple Business Connect",
+    offer_pkg_f5:
+      "Podstawowe SEO lokalne",
+    offer_pkg_f6:
+      "Analityka, żeby było widać, skąd przychodzą klienci",
+    offer_pkg_f7:
+      "Zapytania z formularza trafiają do arkusza albo CRM",
+    offer_pkg_f8:
+      "Automatyczne potwierdzenie i przypomnienie o wizycie",
+    offer_pkg_f9:
+      "Po usłudze prośba o opinię w Google",
+    offer_pkg_f9_note:
+      "Opinie wzmacniają wizytówkę, więc obie części się napędzają.",
     offer_badge: "W czym mogę Ci pomóc?",
     offer_heading: "Przekształcam pomysły w dochodowe produkty cyfrowe.",
     offer_subtext:
@@ -3996,6 +4042,52 @@ const translations = {
     // OFFER
     offer_breadcrumbs_main: "Main Page",
     offer_breadcrumbs_current: "Offer",
+    offer_pkg_title:
+      "Packages",
+    offer_pkg_scope:
+      "Package scope",
+    offer_pkg_yes:
+      "Included",
+    offer_pkg_no:
+      "Not included",
+    offer_pkg_start_name:
+      "Start",
+    offer_pkg_start_tag:
+      "Your business leaves the runway: a website ready to fly.",
+    offer_pkg_vis_name:
+      "Visibility",
+    offer_pkg_vis_badge:
+      "Most popular",
+    offer_pkg_vis_tag:
+      "Visible from afar: on Google, on Maps and on your own website.",
+    offer_pkg_auto_name:
+      "Autopilot",
+    offer_pkg_auto_badge:
+      "First class",
+    offer_pkg_auto_sub:
+      "Everything in Visibility +",
+    offer_pkg_auto_tag:
+      "You do your thing while the system guides the client from enquiry to review.",
+    offer_pkg_f1:
+      "A website or landing page (up to X subpages)",
+    offer_pkg_f2:
+      "Mobile version and contact form",
+    offer_pkg_f3:
+      "Domain connection and publishing",
+    offer_pkg_f4:
+      "Business Profile on Google and Apple Business Connect",
+    offer_pkg_f5:
+      "Basic local SEO",
+    offer_pkg_f6:
+      "Analytics, so you can see where clients come from",
+    offer_pkg_f7:
+      "Form enquiries go to a spreadsheet or CRM",
+    offer_pkg_f8:
+      "Automatic confirmation and appointment reminder",
+    offer_pkg_f9:
+      "After the service, a request for a Google review",
+    offer_pkg_f9_note:
+      "Reviews strengthen the listing, so the two parts feed each other.",
     offer_badge: "How can i help You?",
     offer_heading: "I turn ideas into profitable digital products.",
     offer_subtext:
